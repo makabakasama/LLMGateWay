@@ -1,0 +1,31 @@
+name: agent-gateway-baseline
+services:
+  gateway:
+    image: calciumion/new-api:v0.13.2
+    ports: ["127.0.0.1:13801:3000"]
+    environment:
+      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway
+      REDIS_CONN_STRING: redis://cache:6379
+    depends_on:
+      db: {condition: service_healthy}
+      cache: {condition: service_started}
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: gateway
+      POSTGRES_USER: gateway
+      POSTGRES_PASSWORD: local-baseline
+    volumes: ["dbdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "gateway"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  cache:
+    image: redis:7-alpine
+  mock:
+    image: python:3.12-alpine
+    volumes: ["./mock.py:/mock.py:ro"]
+    command: ["python", "/mock.py"]
+volumes:
+  dbdata:

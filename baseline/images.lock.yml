@@ -1,0 +1,68 @@
+name: agent-gateway-baseline
+services:
+  cache:
+    image: docker.io/library/redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    networks:
+      default: null
+  db:
+    environment:
+      POSTGRES_DB: gateway
+      POSTGRES_PASSWORD: local-baseline
+      POSTGRES_USER: gateway
+    image: docker.io/library/postgres:15@sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd
+    networks:
+      default: null
+    volumes:
+      - type: volume
+        source: dbdata
+        target: /var/lib/postgresql/data
+        volume: {}
+    healthcheck:
+      test:
+        - CMD
+        - pg_isready
+        - -U
+        - gateway
+      timeout: 2s
+      interval: 2s
+      retries: 30
+  gateway:
+    environment:
+      REDIS_CONN_STRING: redis://cache:6379
+      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway
+    image: docker.io/calciumion/new-api:v0.13.2@sha256:0c6aa7afce4747f0fc4fab9c7934d7c2e4b69fda6844065acca6a5e1bf258506
+    networks:
+      default: null
+    depends_on:
+      cache:
+        condition: service_started
+        required: true
+      db:
+        condition: service_healthy
+        required: true
+    ports:
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 3000
+        published: "13801"
+        protocol: tcp
+  mock:
+    command:
+      - python
+      - /mock.py
+    image: docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+    networks:
+      default: null
+    volumes:
+      - type: bind
+        source: ./mock.py
+        target: /mock.py
+        read_only: true
+        bind: {}
+networks:
+  default:
+    name: agent-gateway-baseline_default
+volumes:
+  dbdata:
+    name: agent-gateway-baseline_dbdata
+
