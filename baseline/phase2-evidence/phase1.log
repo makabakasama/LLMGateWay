@@ -1,0 +1,15 @@
+preferred model: HTTP 200, upstream {'gpt-4.1-mini': 1}
+tools in request: HTTP 200, upstream {'gpt-4.1': 1}
+tools in task: HTTP 200, upstream {'gpt-4.1': 1}
+context with reserved output: HTTP 200, upstream {'gpt-4.1': 1}
+long input: HTTP 200, upstream {'gpt-4.1': 1}
+no context fit: HTTP 422, upstream {}
+allowed by token: HTTP 200, upstream {'gpt-4.1-mini': 1}
+tool model denied by token: HTTP 422, upstream {}
+wrong token for same owner: HTTP 403, upstream {}
+wrong owner for registered token: HTTP 403, upstream {}
+unknown task: HTTP 403, upstream {}
+unauthenticated request: HTTP 401, upstream {}
+streaming rejected: HTTP 400, upstream {}
+ordinary request: HTTP 200, upstream {'gpt-4o-mini': 1}
+same model and body on retry: HTTP 500, upstream {'gpt-4.1-mini': 2}

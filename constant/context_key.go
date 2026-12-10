@@ -9,6 +9,7 @@ const (
 
 	ContextKeyOriginalModel    ContextKey = "original_model"
 	ContextKeyAgentTask        ContextKey = "agent_task_context"
+	ContextKeyAgentBudget      ContextKey = "agent_budget_context"
 	ContextKeyRequestStartTime ContextKey = "request_start_time"
 
 	/* token related keys */

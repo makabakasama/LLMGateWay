@@ -10,3 +10,4 @@ docs
 /web/node_modules
 /baseline/.local-password
 /baseline/.phase1
+/baseline/.phase2

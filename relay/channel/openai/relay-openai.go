@@ -200,6 +200,7 @@ func OpenaiHandler(c *gin.Context, info *relaycommon.RelayInfo, resp *http.Respo
 	if err != nil {
 		return nil, types.NewOpenAIError(err, types.ErrorCodeReadResponseBodyFailed, http.StatusInternalServerError)
 	}
+	providerBody := responseBody
 	if common.DebugEnabled {
 		println("upstream response body:", string(responseBody))
 	}
@@ -294,6 +295,7 @@ func OpenaiHandler(c *gin.Context, info *relaycommon.RelayInfo, resp *http.Respo
 		responseBody = geminiRespStr
 	}
 
+	service.RecordAgentCompletion(c, providerBody, simpleResponse.Usage.CompletionTokens)
 	service.IOCopyBytesGracefully(c, resp, responseBody)
 
 	return &simpleResponse.Usage, nil

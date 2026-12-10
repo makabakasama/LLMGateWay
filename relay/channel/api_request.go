@@ -12,6 +12,7 @@ import (
 	"time"
 
 	common2 "github.com/QuantumNous/new-api/common"
+	constantkey "github.com/QuantumNous/new-api/constant"
 	"github.com/QuantumNous/new-api/logger"
 	"github.com/QuantumNous/new-api/relay/common"
 	"github.com/QuantumNous/new-api/relay/constant"
@@ -515,6 +516,17 @@ func doRequest(c *gin.Context, req *http.Request, info *common.RelayInfo) (*http
 		}
 	}
 
+	if _, budgeted := common2.GetContextKey(c, constantkey.ContextKeyAgentBudget); budgeted {
+		// One recorded attempt covers one dispatch. Redirects and transport body replays are disabled.
+		budgetClient := *client
+		budgetClient.CheckRedirect = func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }
+		client = &budgetClient
+		req = req.WithContext(c.Request.Context())
+		req.GetBody = nil
+		if budgetErr := service.BeginAgentDispatch(c, info.OriginModelName, info.ChannelId); budgetErr != nil {
+			return nil, budgetErr
+		}
+	}
 	resp, err := client.Do(req)
 	if err != nil {
 		logger.LogError(c, "do request failed: "+err.Error())

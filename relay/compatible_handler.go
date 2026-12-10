@@ -2,6 +2,7 @@ package relay
 
 import (
 	"bytes"
+	"errors"
 	"fmt"
 	"io"
 	"net/http"
@@ -193,8 +194,13 @@ func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types
 	}
 
 	var httpResp *http.Response
+	defer service.FinishAgentDispatch(c)
 	resp, err := adaptor.DoRequest(c, info, requestBody)
 	if err != nil {
+		var budgetErr *types.NewAPIError
+		if _, budgeted := common.GetContextKey(c, constant.ContextKeyAgentBudget); budgeted && errors.As(err, &budgetErr) && types.IsSkipRetryError(budgetErr) {
+			return budgetErr
+		}
 		return types.NewOpenAIError(err, types.ErrorCodeDoRequestFailed, http.StatusInternalServerError)
 	}
 
@@ -208,6 +214,10 @@ func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types
 			// reset status code 重置状态码
 			service.ResetStatusCode(newApiErr, statusCodeMappingStr)
 			return newApiErr
+		}
+		if _, budgeted := common.GetContextKey(c, constant.ContextKeyAgentBudget); budgeted && info.IsStream {
+			service.CloseResponseBodyGracefully(httpResp)
+			return types.NewErrorWithStatusCode(fmt.Errorf("unexpected stream on Agent chat channel"), types.ErrorCodeBadResponse, http.StatusBadGateway, types.ErrOptionWithSkipRetry())
 		}
 	}
 

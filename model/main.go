@@ -203,6 +203,9 @@ func InitDB() (err error) {
 		}
 		common.SysLog("database migration started")
 		err = migrateDB()
+		if err == nil && common.UsingPostgreSQL && os.Getenv("AGENT_ROUTING_CONFIG") != "" {
+			err = DB.AutoMigrate(&AgentTask{}, &AgentAttempt{})
+		}
 		return err
 	} else {
 		common.FatalLog(err)

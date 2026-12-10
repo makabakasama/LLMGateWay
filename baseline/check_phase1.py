@@ -6,8 +6,8 @@ from pathlib import Path
 import requests
 
 
-BASE = "http://127.0.0.1:13802"
-MOCK = "http://127.0.0.1:13803"
+BASE = os.environ.get("BASELINE_GATEWAY_URL", "http://127.0.0.1:13802")
+MOCK = os.environ.get("BASELINE_MOCK_URL", "http://127.0.0.1:13803")
 SMALL, LARGE = "gpt-4.1-mini", "gpt-4.1"
 MODELS = (SMALL, LARGE)
 client = requests.Session()

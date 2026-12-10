@@ -1,11 +1,13 @@
 package middleware
 
 import (
+	"context"
 	"encoding/json"
 	"fmt"
 	"io"
 	"net/http"
 	"strings"
+	"time"
 
 	"github.com/QuantumNous/new-api/common"
 	"github.com/QuantumNous/new-api/constant"
@@ -14,6 +16,7 @@ import (
 	"github.com/QuantumNous/new-api/service"
 	"github.com/QuantumNous/new-api/setting/ratio_setting"
 	"github.com/gin-gonic/gin"
+	"github.com/google/uuid"
 )
 
 type agentModelCapability struct {
@@ -29,6 +32,7 @@ type agentTaskContext struct {
 	Candidates          []string `json:"candidates"`
 	RequiresToolCalling bool     `json:"requires_tool_calling"`
 	ReservedOutput      uint     `json:"reserved_output_tokens"`
+	BudgetTokens        int64    `json:"budget_tokens"`
 }
 
 // AgentRouting must run after TokenAuth and before Distribute.
@@ -49,8 +53,9 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 		}
 		capabilities[capability.Model] = capability
 	}
+	hasBudget := false
 	for id, task := range config.Tasks {
-		if id == "" || strings.TrimSpace(id) != id || task.UserID <= 0 || task.TokenID <= 0 || task.ReservedOutput == 0 || len(task.Candidates) == 0 {
+		if id == "" || len(id) > 255 || strings.TrimSpace(id) != id || task.UserID <= 0 || task.TokenID <= 0 || task.ReservedOutput == 0 || len(task.Candidates) == 0 || task.BudgetTokens < 0 {
 			return nil, fmt.Errorf("invalid agent task configuration for %q", id)
 		}
 		for _, candidate := range task.Candidates {
@@ -60,6 +65,26 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 		}
 		task.ID = id
 		config.Tasks[id] = task
+		if task.BudgetTokens > 0 {
+			if !common.UsingPostgreSQL {
+				return nil, fmt.Errorf("Agent task budgets require PostgreSQL")
+			}
+			ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+			err := model.InitAgentTask(ctx, model.AgentTask{ID: id, UserID: task.UserID, TokenID: task.TokenID, BudgetTokens: task.BudgetTokens})
+			cancel()
+			if err != nil {
+				return nil, fmt.Errorf("initialize Agent task %q: %w", id, err)
+			}
+			hasBudget = true
+		}
+	}
+	if hasBudget {
+		ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+		stale := max(1, common.GetEnvOrDefault("AGENT_ATTEMPT_STALE_SECONDS", 300))
+		if err := model.RecoverAgentAttempts(ctx, time.Now().Add(-time.Duration(stale)*time.Second)); err != nil {
+			common.SysError("Agent attempt recovery: " + err.Error())
+		}
+		cancel()
 	}
 	return func(c *gin.Context) {
 		taskHeaders := c.Request.Header.Values("X-Agent-Task-ID")
@@ -110,6 +135,32 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 		if err := replaceAgentRequestBody(c, request); err != nil {
 			abortWithOpenAiMessage(c, http.StatusInternalServerError, "Unable to prepare Agent request", "agent_request_preparation_failed")
 			return
+		}
+		budgeted := task.BudgetTokens > 0
+		if !budgeted && common.UsingPostgreSQL {
+			ctx, cancel := context.WithTimeout(c.Request.Context(), 5*time.Second)
+			persisted, err := model.FindAgentTask(ctx, task.ID)
+			cancel()
+			if err != nil {
+				abortWithOpenAiMessage(c, http.StatusServiceUnavailable, "Agent budget storage unavailable", "agent_budget_unavailable")
+				return
+			}
+			budgeted = persisted != nil
+		}
+		if budgeted {
+			requestID := uuid.New()
+			if headers := c.Request.Header.Values("X-Agent-Request-ID"); len(headers) > 0 {
+				id, err := uuid.Parse(headers[0])
+				if len(headers) != 1 || err != nil || id == uuid.Nil {
+					abortWithOpenAiMessage(c, http.StatusBadRequest, "X-Agent-Request-ID must be a UUID", "invalid_agent_request")
+					return
+				}
+				requestID = id
+			}
+			common.SetContextKey(c, constant.ContextKeyAgentBudget, &service.AgentBudgetRequest{
+				Owner:     model.AgentTask{ID: task.ID, UserID: task.UserID, TokenID: task.TokenID},
+				RequestID: requestID, ReserveTokens: int64(input) + int64(output), PromptEstimate: int64(input),
+			})
 		}
 		common.SetContextKey(c, constant.ContextKeyAgentTask, task)
 		c.Next()

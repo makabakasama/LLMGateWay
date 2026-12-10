@@ -1,4 +1,5 @@
 import json
+import time
 from collections import Counter, defaultdict, deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock
@@ -32,9 +33,12 @@ class Mock(BaseHTTPRequestHandler):
         with counts_lock:
             counts[model] += 1
             recent_requests[model].append({"call": counts[model], "body": request})
-        if request["messages"][-1]["content"] == "phase1-mock-error":
+        text = request["messages"][-1]["content"]
+        if text in ("phase1-mock-error", "phase2-retry"):
             self.send_error(500)
             return
+        if text in ("phase2-timeout", "phase2-crash"):
+            time.sleep(20)
         result = {
             "id": "chatcmpl-baseline", "object": "chat.completion",
             "model": request["model"], "created": 1,
@@ -42,6 +46,11 @@ class Mock(BaseHTTPRequestHandler):
                          "message": {"role": "assistant", "content": "mock-ok"}}],
             "usage": {"prompt_tokens": 8, "completion_tokens": 2, "total_tokens": 10},
         }
+        if text in ("phase2-100k", "phase2-overage"):
+            total = 100_000 if text == "phase2-100k" else 350_000
+            result["usage"] = {"prompt_tokens": total - 2, "completion_tokens": 2, "total_tokens": total}
+        elif text == "phase2-missing-usage":
+            del result["usage"]
         self.write_json(result)
 
     def write_json(self, value):
