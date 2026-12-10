@@ -45,9 +45,9 @@ type AgentAttempt struct {
 	UsageSource     string `gorm:"size:16;not null;default:''"`
 	ProviderUsage   string `gorm:"type:text"`
 	EstimatedTokens *int64
-	CreatedAt       time.Time
-	DispatchedAt    *time.Time
-	UpdatedAt       time.Time
+	CreatedAt       time.Time  `gorm:"index:idx_agent_reserved_scan,priority:1,where:state = 'RESERVED'"`
+	DispatchedAt    *time.Time `gorm:"index:idx_agent_dispatched_scan,priority:1,where:state = 'DISPATCHED' AND actual_tokens IS NULL"`
+	UpdatedAt       time.Time  `gorm:"index:idx_agent_receipt_scan,priority:1,where:(state = 'DISPATCHED' OR state = 'UNKNOWN') AND actual_tokens IS NOT NULL"`
 }
 
 func InitAgentTask(ctx context.Context, task AgentTask) error {
@@ -80,7 +80,7 @@ func ReserveAgentAttempt(ctx context.Context, owner AgentTask, attempt AgentAtte
 		return false, ErrAgentAttempt
 	}
 	created := false
-	err := DB.WithContext(ctx).Transaction(func(tx *gorm.DB) error {
+	err := agentBudgetTransaction(ctx, "reserve", func(tx *gorm.DB) error {
 		var task AgentTask
 		if err := tx.First(&task, "id = ? AND user_id = ? AND token_id = ?", owner.ID, owner.UserID, owner.TokenID).Error; err != nil {
 			if errors.Is(err, gorm.ErrRecordNotFound) {
@@ -88,8 +88,11 @@ func ReserveAgentAttempt(ctx context.Context, owner AgentTask, attempt AgentAtte
 			}
 			return err
 		}
-		attempt.State = AgentReserved
-		insert := tx.Clauses(clause.OnConflict{DoNothing: true}).Create(&attempt)
+		insert := tx.Model(&AgentAttempt{}).Clauses(clause.OnConflict{DoNothing: true}).Create(map[string]any{
+			"id": attempt.ID, "task_id": attempt.TaskID, "model_name": attempt.ModelName,
+			"channel_id": attempt.ChannelID, "state": AgentReserved, "reserved_tokens": attempt.ReservedTokens,
+			"created_at": gorm.Expr("CURRENT_TIMESTAMP"), "updated_at": gorm.Expr("CURRENT_TIMESTAMP"),
+		})
 		if insert.Error != nil || insert.RowsAffected == 0 {
 			return insert.Error
 		}
@@ -106,11 +109,17 @@ func ReserveAgentAttempt(ctx context.Context, owner AgentTask, attempt AgentAtte
 		created = true
 		return nil
 	})
+	if created && err == nil {
+		agentBudgetMetrics.reserved.Add(1)
+	}
+	if errors.Is(err, ErrAgentBudget) {
+		agentBudgetMetrics.denied.Add(1)
+	}
 	return created && err == nil, err
 }
 
 func DispatchAgentAttempt(ctx context.Context, id string) error {
-	return DB.WithContext(ctx).Transaction(func(tx *gorm.DB) error {
+	err := agentBudgetTransaction(ctx, "dispatch", func(tx *gorm.DB) error {
 		var attempt AgentAttempt
 		if err := tx.Clauses(clause.Locking{Strength: "UPDATE"}).First(&attempt, "id = ?", id).Error; err != nil {
 			return err
@@ -125,8 +134,12 @@ func DispatchAgentAttempt(ctx context.Context, id string) error {
 		if task.OverBudget {
 			return ErrAgentBudget
 		}
-		return tx.Model(&attempt).Updates(map[string]any{"state": AgentDispatched, "dispatched_at": time.Now()}).Error
+		return tx.Model(&attempt).Updates(map[string]any{"state": AgentDispatched, "dispatched_at": gorm.Expr("CURRENT_TIMESTAMP")}).Error
 	})
+	if errors.Is(err, ErrAgentBudget) {
+		agentBudgetMetrics.denied.Add(1)
+	}
+	return err
 }
 
 func ReleaseAgentAttempt(ctx context.Context, id string) error {
@@ -134,19 +147,27 @@ func ReleaseAgentAttempt(ctx context.Context, id string) error {
 }
 
 func MarkAgentAttemptUnknown(ctx context.Context, id string) error {
-	return DB.WithContext(ctx).Model(&AgentAttempt{}).
+	result := DB.WithContext(ctx).Model(&AgentAttempt{}).
 		Where("id = ? AND state = ? AND usage_source = ?", id, AgentDispatched, "").
-		Updates(map[string]any{"state": AgentUnknown, "usage_source": "unknown"}).Error
+		Updates(map[string]any{"state": AgentUnknown, "usage_source": "unknown"})
+	if result.Error == nil && result.RowsAffected == 1 {
+		agentBudgetMetrics.unknown.Add(1)
+	}
+	return result.Error
 }
 
 // RecordAgentUsage commits the receipt separately so a failed settlement can be replayed.
 func RecordAgentUsage(ctx context.Context, id, raw string, actual *int64, estimate int64) error {
-	return DB.WithContext(ctx).Transaction(func(tx *gorm.DB) error {
+	becameUnknown := false
+	err := agentBudgetTransaction(ctx, "receipt", func(tx *gorm.DB) error {
 		var attempt AgentAttempt
 		if err := tx.Clauses(clause.Locking{Strength: "UPDATE"}).First(&attempt, "id = ?", id).Error; err != nil {
 			return err
 		}
-		if attempt.ActualTokens != nil || attempt.State == AgentSettled {
+		if attempt.ActualTokens != nil {
+			if actual != nil && *actual != *attempt.ActualTokens {
+				return ErrAgentAttempt
+			}
 			return nil
 		}
 		if attempt.State != AgentDispatched && attempt.State != AgentUnknown {
@@ -156,6 +177,7 @@ func RecordAgentUsage(ctx context.Context, id, raw string, actual *int64, estima
 		if actual == nil {
 			updates["state"] = AgentUnknown
 			updates["usage_source"] = "estimated"
+			becameUnknown = attempt.State != AgentUnknown
 		} else {
 			if *actual < 0 {
 				return ErrAgentAttempt
@@ -171,6 +193,10 @@ func RecordAgentUsage(ctx context.Context, id, raw string, actual *int64, estima
 		}
 		return tx.Model(&attempt).Updates(updates).Error
 	})
+	if err == nil && becameUnknown {
+		agentBudgetMetrics.unknown.Add(1)
+	}
+	return err
 }
 
 func SettleAgentAttempt(ctx context.Context, id string) error {
@@ -178,7 +204,11 @@ func SettleAgentAttempt(ctx context.Context, id string) error {
 }
 
 func closeAgentAttempt(ctx context.Context, id string, settle bool) error {
-	return DB.WithContext(ctx).Transaction(func(tx *gorm.DB) error {
+	operation := "release"
+	if settle {
+		operation = "settle"
+	}
+	return agentBudgetTransaction(ctx, operation, func(tx *gorm.DB) error {
 		var attempt AgentAttempt
 		if err := tx.Clauses(clause.Locking{Strength: "UPDATE"}).First(&attempt, "id = ?", id).Error; err != nil {
 			return err
@@ -203,35 +233,22 @@ func closeAgentAttempt(ctx context.Context, id string, settle bool) error {
 			used = *attempt.ActualTokens
 			next = AgentSettled
 		}
-		update := tx.Model(&AgentTask{}).Where("id = ? AND held_tokens >= ?", attempt.TaskID, attempt.ReservedTokens).
-			UpdateColumns(map[string]any{
-				"held_tokens": gorm.Expr("held_tokens - ?", attempt.ReservedTokens),
-				"used_tokens": gorm.Expr("used_tokens + ?", used),
-			})
-		if update.Error != nil {
-			return update.Error
-		}
-		if update.RowsAffected != 1 {
-			return ErrAgentAttempt
-		}
-		return tx.Model(&attempt).Update("state", next).Error
+		return closeLockedAgentAttempt(tx, &attempt, next, used)
 	})
 }
 
-// RecoverAgentAttempts replays durable receipts and marks interrupted calls without releasing their hold.
-func RecoverAgentAttempts(ctx context.Context, staleBefore time.Time) error {
-	db := DB.WithContext(ctx)
-	if err := db.Model(&AgentAttempt{}).Where("state = ? AND dispatched_at < ? AND usage_source = ?", AgentDispatched, staleBefore, "").
-		Updates(map[string]any{"state": AgentUnknown, "usage_source": "unknown"}).Error; err != nil {
-		return err
+// closeLockedAgentAttempt requires the caller to hold the attempt row lock in tx.
+func closeLockedAgentAttempt(tx *gorm.DB, attempt *AgentAttempt, next string, used int64) error {
+	update := tx.Model(&AgentTask{}).Where("id = ? AND held_tokens >= ?", attempt.TaskID, attempt.ReservedTokens).
+		UpdateColumns(map[string]any{
+			"held_tokens": gorm.Expr("held_tokens - ?", attempt.ReservedTokens),
+			"used_tokens": gorm.Expr("used_tokens + ?", used),
+		})
+	if update.Error != nil {
+		return update.Error
 	}
-	var ids []string
-	if err := db.Model(&AgentAttempt{}).Where("state IN ? AND actual_tokens IS NOT NULL", []string{AgentDispatched, AgentUnknown}).Pluck("id", &ids).Error; err != nil {
-		return err
+	if update.RowsAffected != 1 {
+		return ErrAgentAttempt
 	}
-	var err error
-	for _, id := range ids {
-		err = errors.Join(err, SettleAgentAttempt(ctx, id))
-	}
-	return err
+	return tx.Model(attempt).Update("state", next).Error
 }

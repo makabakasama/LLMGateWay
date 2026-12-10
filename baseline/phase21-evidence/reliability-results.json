@@ -1,0 +1,1448 @@
+{
+  "crash_before_dispatch_commit": {
+    "reserved": {
+      "task": {
+        "id": "2.1-reserved-crash",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "d6afceadb6894547b2be1e96b7875dccc1d6ad246f649ca4ab63e473ea877331",
+          "task_id": "2.1-reserved-crash",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RESERVED",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:12:09.425729+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:09.425729+00:00"
+        }
+      ]
+    },
+    "released": {
+      "task": {
+        "id": "2.1-reserved-crash",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 0,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "d6afceadb6894547b2be1e96b7875dccc1d6ad246f649ca4ab63e473ea877331",
+          "task_id": "2.1-reserved-crash",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:12:09.425729+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:13.105607+00:00"
+        }
+      ]
+    },
+    "outcome": {
+      "instance": 2,
+      "status": null,
+      "connection_error": "ConnectionError"
+    },
+    "replay": {
+      "instance": 1,
+      "elapsed_ms": 6.9,
+      "status": 409,
+      "body": {
+        "error": {
+          "message": "agent attempt already exists or has changed state (request id: 202612100712137894890668268d9d6KOqiJ1LT)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_attempt_conflict"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "postgres_blocked_pid": 525,
+    "postgres_cancel_after_kill": "t",
+    "upstream_delta": 0
+  },
+  "dispatch_races_recovery": {
+    "locked": {
+      "task": {
+        "id": "2.1-dispatch-race",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "5ff1dbecce4ff539a704c97e1040d8b27e6a7b5773bb8194695471ca14a46e4a",
+          "task_id": "2.1-dispatch-race",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RESERVED",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:12:15.467118+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:15.467118+00:00"
+        }
+      ]
+    },
+    "postgres_blocked_pid": 671,
+    "response": {
+      "instance": 2,
+      "elapsed_ms": 3641.0,
+      "status": 200,
+      "body": {
+        "id": "chatcmpl-baseline",
+        "object": "chat.completion",
+        "model": "gpt-4o-mini",
+        "created": 1,
+        "choices": [
+          {
+            "index": 0,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "mock-ok"
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 8,
+          "completion_tokens": 2,
+          "total_tokens": 10
+        }
+      },
+      "attempt_id": "5ff1dbecce4ff539a704c97e1040d8b27e6a7b5773bb8194695471ca14a46e4a",
+      "budget_status": "settled"
+    },
+    "settled": {
+      "task": {
+        "id": "2.1-dispatch-race",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 0,
+        "used_tokens": 10,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "5ff1dbecce4ff539a704c97e1040d8b27e6a7b5773bb8194695471ca14a46e4a",
+          "task_id": "2.1-dispatch-race",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "estimated_tokens": 143,
+          "created_at": "2026-12-10T07:12:15.467118+00:00",
+          "dispatched_at": "2026-12-10T07:12:15.496639+00:00",
+          "updated_at": "2026-12-10T07:12:19.047725+00:00"
+        }
+      ]
+    },
+    "upstream_delta": 1
+  },
+  "settlement_recovers_without_restart": {
+    "pending": {
+      "task": {
+        "id": "2.1-live-settle",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "90ac8e72a6f18ccd35edcac8f0e53a92a82fef2c117f677b7f6e674674b44a16",
+          "task_id": "2.1-live-settle",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "DISPATCHED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "estimated_tokens": 143,
+          "created_at": "2026-12-10T07:12:20.983957+00:00",
+          "dispatched_at": "2026-12-10T07:12:21.048398+00:00",
+          "updated_at": "2026-12-10T07:12:21.083856+00:00"
+        }
+      ]
+    },
+    "settled": {
+      "task": {
+        "id": "2.1-live-settle",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 0,
+        "used_tokens": 10,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "90ac8e72a6f18ccd35edcac8f0e53a92a82fef2c117f677b7f6e674674b44a16",
+          "task_id": "2.1-live-settle",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "estimated_tokens": 143,
+          "created_at": "2026-12-10T07:12:20.983957+00:00",
+          "dispatched_at": "2026-12-10T07:12:21.048398+00:00",
+          "updated_at": "2026-12-10T07:12:23.024249+00:00"
+        }
+      ]
+    },
+    "response": {
+      "instance": 1,
+      "elapsed_ms": 165.8,
+      "status": 200,
+      "body": {
+        "id": "chatcmpl-baseline",
+        "object": "chat.completion",
+        "model": "gpt-4o-mini",
+        "created": 1,
+        "choices": [
+          {
+            "index": 0,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "mock-ok"
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 8,
+          "completion_tokens": 2,
+          "total_tokens": 10
+        }
+      },
+      "attempt_id": "90ac8e72a6f18ccd35edcac8f0e53a92a82fef2c117f677b7f6e674674b44a16",
+      "budget_status": "pending_settlement"
+    },
+    "started_before_and_after": {
+      "gateway": "2026-12-10T07:10:47.751753322Z",
+      "gateway2": "2026-12-10T07:12:14.492213087Z"
+    },
+    "monitoring_while_pending": [
+      {
+        "budget_denials": 4,
+        "pending_settlement": 1,
+        "recovered_released": 1,
+        "recovered_settled": 0,
+        "recovered_unknown": 0,
+        "recovery_failed": 1,
+        "recovery_succeeded": 1,
+        "reservations_succeeded": 12,
+        "transactions": {
+          "dispatch": {
+            "count": 12,
+            "errors": 1,
+            "total_ms": 463.334933,
+            "max_ms": 107.291362
+          },
+          "receipt": {
+            "count": 7,
+            "errors": 0,
+            "total_ms": 336.89933,
+            "max_ms": 90.636865
+          },
+          "recover": {
+            "count": 224,
+            "errors": 1,
+            "total_ms": 320.32790800000004,
+            "max_ms": 26.523579
+          },
+          "release": {
+            "count": 1,
+            "errors": 0,
+            "total_ms": 22.702784,
+            "max_ms": 22.702784
+          },
+          "reserve": {
+            "count": 18,
+            "errors": 5,
+            "total_ms": 1087.5667530000003,
+            "max_ms": 188.363862
+          },
+          "settle": {
+            "count": 6,
+            "errors": 2,
+            "total_ms": 293.957117,
+            "max_ms": 100.933563
+          }
+        },
+        "unknown_transitions": 5
+      },
+      {
+        "budget_denials": 0,
+        "pending_settlement": 1,
+        "recovered_released": 0,
+        "recovered_settled": 0,
+        "recovered_unknown": 0,
+        "recovery_failed": 0,
+        "recovery_succeeded": 0,
+        "reservations_succeeded": 1,
+        "transactions": {
+          "dispatch": {
+            "count": 1,
+            "errors": 0,
+            "total_ms": 3524.392878,
+            "max_ms": 3524.392878
+          },
+          "receipt": {
+            "count": 1,
+            "errors": 0,
+            "total_ms": 23.693722,
+            "max_ms": 23.693722
+          },
+          "recover": {
+            "count": 21,
+            "errors": 0,
+            "total_ms": 27.262388,
+            "max_ms": 6.801369
+          },
+          "reserve": {
+            "count": 1,
+            "errors": 0,
+            "total_ms": 29.528314,
+            "max_ms": 29.528314
+          },
+          "settle": {
+            "count": 1,
+            "errors": 0,
+            "total_ms": 25.05248,
+            "max_ms": 25.05248
+          }
+        },
+        "unknown_transitions": 0
+      }
+    ],
+    "upstream_delta": 1
+  },
+  "receipt_failure_and_controlled_reconciliation": {
+    "response": {
+      "instance": 1,
+      "elapsed_ms": 61.0,
+      "status": 200,
+      "body": {
+        "id": "chatcmpl-baseline",
+        "object": "chat.completion",
+        "model": "gpt-4o-mini",
+        "created": 1,
+        "choices": [
+          {
+            "index": 0,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "mock-ok"
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 8,
+          "completion_tokens": 2,
+          "total_tokens": 10
+        }
+      },
+      "attempt_id": "41267d2ad3f15f9c8a0a69600a33abb3d777f4d712623004416e5f1723613f29",
+      "budget_status": "receipt_unconfirmed"
+    },
+    "duplicate": {
+      "instance": 2,
+      "elapsed_ms": 22.7,
+      "status": 409,
+      "body": {
+        "error": {
+          "message": "agent attempt already exists or has changed state (request id: 202612100712263629126558268d9d6kSxkWYeB)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_attempt_conflict"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "denied": {
+      "instance": 2,
+      "elapsed_ms": 4.8,
+      "status": 429,
+      "body": {
+        "error": {
+          "message": "agent token budget unavailable (request id: 202612100712263699446238268d9d69aFAQ0Np)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_budget_exhausted"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "unknown": {
+      "task": {
+        "id": "2.1-receipt-error",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "41267d2ad3f15f9c8a0a69600a33abb3d777f4d712623004416e5f1723613f29",
+          "task_id": "2.1-receipt-error",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "UNKNOWN",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "unknown",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:12:24.871117+00:00",
+          "dispatched_at": "2026-12-10T07:12:24.896168+00:00",
+          "updated_at": "2026-12-10T07:12:25.221019+00:00"
+        }
+      ]
+    },
+    "unauthenticated": {
+      "status": 401,
+      "body": {
+        "message": "Unauthorized, not logged in and no access token provided",
+        "success": false
+      },
+      "instance": 1
+    },
+    "missing_evidence": {
+      "status": 400,
+      "body": {
+        "message": "Attempt ID, actual token usage, evidence and reason are required",
+        "success": false
+      },
+      "instance": 1
+    },
+    "reconciliation": [
+      {
+        "status": 200,
+        "body": {
+          "data": {
+            "applied": true,
+            "state": "SETTLED"
+          },
+          "message": "",
+          "success": true
+        },
+        "instance": 1
+      },
+      {
+        "status": 200,
+        "body": {
+          "data": {
+            "applied": false,
+            "state": "SETTLED"
+          },
+          "message": "",
+          "success": true
+        },
+        "instance": 2
+      }
+    ],
+    "conflict": {
+      "status": 409,
+      "body": {
+        "message": "Agent attempt cannot be reconciled with this evidence",
+        "success": false
+      },
+      "instance": 1
+    },
+    "audit": [
+      {
+        "attempt_id": "41267d2ad3f15f9c8a0a69600a33abb3d777f4d712623004416e5f1723613f29",
+        "operator_id": 1,
+        "actual_tokens": 10,
+        "evidence": "mock-usage/export/confirmed-001",
+        "reason": "confirmed from the Mock provider usage export",
+        "created_at": "2026-12-10T07:12:26.792809+00:00"
+      }
+    ],
+    "settled": {
+      "task": {
+        "id": "2.1-receipt-error",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 0,
+        "used_tokens": 10,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "41267d2ad3f15f9c8a0a69600a33abb3d777f4d712623004416e5f1723613f29",
+          "task_id": "2.1-receipt-error",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "reconciled",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:12:24.871117+00:00",
+          "dispatched_at": "2026-12-10T07:12:24.896168+00:00",
+          "updated_at": "2026-12-10T07:12:26.792558+00:00"
+        }
+      ]
+    },
+    "upstream_delta": 1
+  },
+  "concurrent_recovery": {
+    "database": {
+      "task": {
+        "id": "2.1-recovery-batch",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 1200000,
+        "held_tokens": 0,
+        "used_tokens": 120,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000001",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:29.082225+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000002",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:29.136994+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000003",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:29.188398+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000004",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:29.214129+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000005",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:30.154041+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000006",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:30.203934+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000007",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:30.228832+00:00"
+        },
+        {
+          "id": "000000000000000000000000000000000000000000000000000000000000000d",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:29.025856+00:00"
+        },
+        {
+          "id": "000000000000000000000000000000000000000000000000000000000000000e",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:29.056899+00:00"
+        },
+        {
+          "id": "000000000000000000000000000000000000000000000000000000000000000f",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:29.11261+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000010",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:29.162413+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000011",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:30.026343+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000012",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:30.100245+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000013",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:30.128668+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000014",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:30.17882+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000008",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:30.257783+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000015",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:31.024202+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000016",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:31.055672+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000009",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:31.08098+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000017",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:31.104068+00:00"
+        },
+        {
+          "id": "000000000000000000000000000000000000000000000000000000000000000a",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:31.128598+00:00"
+        },
+        {
+          "id": "0000000000000000000000000000000000000000000000000000000000000018",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 50000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": "2026-12-10T07:11:28.285569+00:00",
+          "updated_at": "2026-12-10T07:12:31.154025+00:00"
+        },
+        {
+          "id": "000000000000000000000000000000000000000000000000000000000000000b",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:31.179846+00:00"
+        },
+        {
+          "id": "000000000000000000000000000000000000000000000000000000000000000c",
+          "task_id": "2.1-recovery-batch",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "RELEASED",
+          "reserved_tokens": 50000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:28.285569+00:00",
+          "dispatched_at": null,
+          "updated_at": "2026-12-10T07:12:31.205444+00:00"
+        }
+      ]
+    },
+    "transition_trace": [
+      {
+        "attempt_id": "000000000000000000000000000000000000000000000000000000000000000d",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:29.027592+00:00"
+      },
+      {
+        "attempt_id": "000000000000000000000000000000000000000000000000000000000000000e",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:29.057246+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000001",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:29.082768+00:00"
+      },
+      {
+        "attempt_id": "000000000000000000000000000000000000000000000000000000000000000f",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:29.113746+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000002",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:29.137416+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000010",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:29.163031+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000003",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:29.188634+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000004",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:29.214504+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000011",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:30.026891+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000012",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:30.100678+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000013",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:30.129181+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000005",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:30.154463+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000014",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:30.179382+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000006",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:30.204429+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000007",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:30.229667+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000008",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:30.258221+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000015",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:31.024469+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000016",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:31.055941+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000009",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:31.08132+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000017",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:31.104476+00:00"
+      },
+      {
+        "attempt_id": "000000000000000000000000000000000000000000000000000000000000000a",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway2",
+        "changed_at": "2026-12-10T07:12:31.129019+00:00"
+      },
+      {
+        "attempt_id": "0000000000000000000000000000000000000000000000000000000000000018",
+        "final_state": "SETTLED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:31.15444+00:00"
+      },
+      {
+        "attempt_id": "000000000000000000000000000000000000000000000000000000000000000b",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:31.18004+00:00"
+      },
+      {
+        "attempt_id": "000000000000000000000000000000000000000000000000000000000000000c",
+        "final_state": "RELEASED",
+        "gateway": "agent21-gateway1",
+        "changed_at": "2026-12-10T07:12:31.205625+00:00"
+      }
+    ],
+    "upstream_delta": 0
+  },
+  "balanced_budget_admission": {
+    "responses": [
+      {
+        "instance": 1,
+        "elapsed_ms": 1227.0,
+        "status": 200,
+        "body": {
+          "id": "chatcmpl-baseline",
+          "object": "chat.completion",
+          "model": "gpt-4o-mini",
+          "created": 1,
+          "choices": [
+            {
+              "index": 0,
+              "finish_reason": "stop",
+              "message": {
+                "role": "assistant",
+                "content": "mock-ok"
+              }
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 99998,
+            "completion_tokens": 2,
+            "total_tokens": 100000
+          }
+        },
+        "attempt_id": "e207e0fab13c6eee3eb817c9411a8be7419800c8d63cef73b5d60269d36f794e",
+        "budget_status": "settled"
+      },
+      {
+        "instance": 2,
+        "elapsed_ms": 1251.7,
+        "status": 200,
+        "body": {
+          "id": "chatcmpl-baseline",
+          "object": "chat.completion",
+          "model": "gpt-4o-mini",
+          "created": 1,
+          "choices": [
+            {
+              "index": 0,
+              "finish_reason": "stop",
+              "message": {
+                "role": "assistant",
+                "content": "mock-ok"
+              }
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 99998,
+            "completion_tokens": 2,
+            "total_tokens": 100000
+          }
+        },
+        "attempt_id": "72067fe070e72eac7d995b1b9ecd06a2a8baf5c568a286d6541904dae8cc9f73",
+        "budget_status": "settled"
+      },
+      {
+        "instance": 1,
+        "elapsed_ms": 29.5,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233635053168268d9d65RocofGv)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      },
+      {
+        "instance": 2,
+        "elapsed_ms": 32.0,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233613830688268d9d6Mp2zooHC)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      },
+      {
+        "instance": 1,
+        "elapsed_ms": 27.6,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233685281168268d9d6S6XTvrbF)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      },
+      {
+        "instance": 2,
+        "elapsed_ms": 29.2,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233679664458268d9d6Yn2wzVzl)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      },
+      {
+        "instance": 1,
+        "elapsed_ms": 31.5,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233648149158268d9d6TFVzVvCK)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      },
+      {
+        "instance": 2,
+        "elapsed_ms": 1161.9,
+        "status": 200,
+        "body": {
+          "id": "chatcmpl-baseline",
+          "object": "chat.completion",
+          "model": "gpt-4o-mini",
+          "created": 1,
+          "choices": [
+            {
+              "index": 0,
+              "finish_reason": "stop",
+              "message": {
+                "role": "assistant",
+                "content": "mock-ok"
+              }
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 99998,
+            "completion_tokens": 2,
+            "total_tokens": 100000
+          }
+        },
+        "attempt_id": "05a16a98b8b12ab48ba0fdeb0fa17f77462e2beed73bd9c7d0c6cb7f56dcfe04",
+        "budget_status": "settled"
+      },
+      {
+        "instance": 1,
+        "elapsed_ms": 25.7,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233687326558268d9d66r0YSKvY)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      },
+      {
+        "instance": 2,
+        "elapsed_ms": 26.0,
+        "status": 429,
+        "body": {
+          "error": {
+            "message": "agent token budget unavailable (request id: 20261210071233686592898268d9d6gOtwYt9r)",
+            "type": "new_api_error",
+            "param": "",
+            "code": "agent_budget_exhausted"
+          }
+        },
+        "attempt_id": null,
+        "budget_status": null
+      }
+    ],
+    "database": {
+      "task": {
+        "id": "2.1-balanced",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 300000,
+        "held_tokens": 0,
+        "used_tokens": 300000,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "e207e0fab13c6eee3eb817c9411a8be7419800c8d63cef73b5d60269d36f794e",
+          "task_id": "2.1-balanced",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 100000,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+          "estimated_tokens": 155,
+          "created_at": "2026-12-10T07:12:32.850141+00:00",
+          "dispatched_at": "2026-12-10T07:12:32.878999+00:00",
+          "updated_at": "2026-12-10T07:12:34.013609+00:00"
+        },
+        {
+          "id": "72067fe070e72eac7d995b1b9ecd06a2a8baf5c568a286d6541904dae8cc9f73",
+          "task_id": "2.1-balanced",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 100000,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+          "estimated_tokens": 155,
+          "created_at": "2026-12-10T07:12:32.851137+00:00",
+          "dispatched_at": "2026-12-10T07:12:32.904597+00:00",
+          "updated_at": "2026-12-10T07:12:34.061969+00:00"
+        },
+        {
+          "id": "05a16a98b8b12ab48ba0fdeb0fa17f77462e2beed73bd9c7d0c6cb7f56dcfe04",
+          "task_id": "2.1-balanced",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 100000,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+          "estimated_tokens": 155,
+          "created_at": "2026-12-10T07:12:33.05835+00:00",
+          "dispatched_at": "2026-12-10T07:12:33.087309+00:00",
+          "updated_at": "2026-12-10T07:12:34.164989+00:00"
+        }
+      ]
+    },
+    "upstream_delta": 3
+  },
+  "monitoring": [
+    {
+      "budget_denials": 8,
+      "pending_settlement": 0,
+      "recovered_released": 7,
+      "recovered_settled": 6,
+      "recovered_unknown": 0,
+      "recovery_failed": 2,
+      "recovery_succeeded": 13,
+      "reservations_succeeded": 14,
+      "transactions": {
+        "dispatch": {
+          "count": 14,
+          "errors": 1,
+          "total_ms": 539.220642,
+          "max_ms": 107.291362
+        },
+        "receipt": {
+          "count": 9,
+          "errors": 1,
+          "total_ms": 420.95734,
+          "max_ms": 90.636865
+        },
+        "reconcile": {
+          "count": 2,
+          "errors": 1,
+          "total_ms": 32.462056,
+          "max_ms": 31.109875
+        },
+        "recover": {
+          "count": 270,
+          "errors": 2,
+          "total_ms": 800.753731,
+          "max_ms": 51.73348
+        },
+        "release": {
+          "count": 1,
+          "errors": 0,
+          "total_ms": 22.702784,
+          "max_ms": 22.702784
+        },
+        "reserve": {
+          "count": 24,
+          "errors": 9,
+          "total_ms": 1202.6876020000004,
+          "max_ms": 188.363862
+        },
+        "settle": {
+          "count": 7,
+          "errors": 2,
+          "total_ms": 344.02969099999996,
+          "max_ms": 100.933563
+        }
+      },
+      "unknown_transitions": 6
+    },
+    {
+      "budget_denials": 4,
+      "pending_settlement": 0,
+      "recovered_released": 6,
+      "recovered_settled": 7,
+      "recovered_unknown": 0,
+      "recovery_failed": 1,
+      "recovery_succeeded": 13,
+      "reservations_succeeded": 3,
+      "transactions": {
+        "dispatch": {
+          "count": 3,
+          "errors": 0,
+          "total_ms": 3599.159573,
+          "max_ms": 3524.392878
+        },
+        "receipt": {
+          "count": 3,
+          "errors": 0,
+          "total_ms": 153.10218700000001,
+          "max_ms": 81.082373
+        },
+        "reconcile": {
+          "count": 1,
+          "errors": 0,
+          "total_ms": 55.808521,
+          "max_ms": 55.808521
+        },
+        "recover": {
+          "count": 68,
+          "errors": 1,
+          "total_ms": 586.015317,
+          "max_ms": 73.997674
+        },
+        "reserve": {
+          "count": 8,
+          "errors": 4,
+          "total_ms": 168.95188299999998,
+          "max_ms": 53.456664
+        },
+        "settle": {
+          "count": 3,
+          "errors": 0,
+          "total_ms": 125.533961,
+          "max_ms": 50.375282
+        }
+      },
+      "unknown_transitions": 0
+    }
+  ]
+}

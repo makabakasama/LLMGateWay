@@ -1,0 +1,14 @@
+db-1  | 2026-12-10 07:12:09.465 UTC [525] LOG:  phase21 injection: pausing RESERVED before dispatch commit
+db-1  | 2026-12-10 07:12:15.498 UTC [671] LOG:  phase21 injection: holding dispatch transaction through expiry
+db-1  | 2026-12-10 07:12:21.113 UTC [576] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-10 07:12:22.024 UTC [711] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-10 07:12:22.104 UTC [576] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-10 07:12:24.926 UTC [576] ERROR:  phase21 injection: refusing first provider receipt
+gateway2-1  | 2026/12/10 07:12:22 [31;1m/build/model/agent_budget.go:243 [35;1mERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway2-1  | [SYS] 2026/12/10 - 07:12:22 | Agent budget recovery: Agent recovery scan updated_at: ERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | 2026/12/10 07:12:21 [31;1m/build/model/agent_budget.go:243 [35;1mERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | [ERR] 2026/12/10 - 07:12:21 | 202612100712209777321288268d9d6GTqtzKoX | Agent attempt 90ac8e72a6f18ccd35edcac8f0e53a92a82fef2c117f677b7f6e674674b44a16 settlement pending: ERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | 2026/12/10 07:12:22 [31;1m/build/model/agent_budget.go:243 [35;1mERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | [SYS] 2026/12/10 - 07:12:22 | Agent budget recovery: Agent recovery scan updated_at: ERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | 2026/12/10 07:12:24 [31;1m/build/model/agent_budget.go:194 [35;1mERROR: phase21 injection: refusing first provider receipt (SQLSTATE P0001)
+gateway-1   | [ERR] 2026/12/10 - 07:12:24 | 202612100712248689151138268d9d6uQaPCTpP | Agent attempt 41267d2ad3f15f9c8a0a69600a33abb3d777f4d712623004416e5f1723613f29 receipt could not be stored; reservation retained: ERROR: phase21 injection: refusing first provider receipt (SQLSTATE P0001)

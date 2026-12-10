@@ -26,7 +26,13 @@ x-agent-env: &agent-env
     "retry-blocked":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
     "db-reserve":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
     "db-dispatch":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
-    "db-settle":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000}}}
+    "db-settle":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "2.1-reserved-crash":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "2.1-dispatch-race":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "2.1-receipt-error":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "2.1-live-settle":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "2.1-balanced":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":300000},
+    "2.1-recovery-batch":{"user_id":1,"token_id":2,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":1200000}}}
 
 x-health: &gateway-health
   test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/api/status"]

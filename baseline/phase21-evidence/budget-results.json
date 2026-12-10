@@ -1,0 +1,1006 @@
+{
+  "environment": {
+    "time": "2026-12-10T15:11:39+08:00",
+    "project": "agent-gateway-phase21",
+    "go": "go1.25.1 linux/amd64",
+    "gateway_ports": [
+      13812,
+      13814
+    ],
+    "postgres_version": "15.20 (Debian 15.20-1.pgdg13+1)",
+    "docker_server": "29.9.3",
+    "compose_version": "5.7.0",
+    "gateway_images": {
+      "gateway": "sha256:d697c20f6d889856d9a6d1c02edb54a9e304c405194a96b7c8a95ce06d818a4e",
+      "gateway2": "sha256:d697c20f6d889856d9a6d1c02edb54a9e304c405194a96b7c8a95ce06d818a4e"
+    }
+  },
+  "cases": {
+    "postgres_model_idempotency": "=== RUN   TestAgentBudgetPostgreSQL\n\n2026/12/10 07:11:45 \u001b[31;1m/build/model/agent_budget.go:85 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.230ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM \"agent_tasks\" WHERE id = '14bee544-00ae-4e4f-9779-c1b5dee65dba' AND user_id = 2 AND token_id = 2 ORDER BY \"agent_tasks\".\"id\" LIMIT 1\n--- PASS: TestAgentBudgetPostgreSQL (0.96s)\nPASS",
+    "parallel": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 202.3,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472462069298268d9d6ZxNSRGCn)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 398.2,
+          "status": 200,
+          "body": {
+            "id": "chatcmpl-baseline",
+            "object": "chat.completion",
+            "model": "gpt-4o-mini",
+            "created": 1,
+            "choices": [
+              {
+                "index": 0,
+                "finish_reason": "stop",
+                "message": {
+                  "role": "assistant",
+                  "content": "mock-ok"
+                }
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 99998,
+              "completion_tokens": 2,
+              "total_tokens": 100000
+            }
+          },
+          "attempt_id": "89848eae20377d3a5a312da6a79fb509775d6cb2b94c9d23e229ccaf40176e34",
+          "budget_status": "settled"
+        },
+        {
+          "instance": 1,
+          "elapsed_ms": 202.7,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472468178738268d9d6g4MQSBfk)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 202.7,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472463425728268d9d6ePoIBPtt)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        },
+        {
+          "instance": 1,
+          "elapsed_ms": 375.0,
+          "status": 200,
+          "body": {
+            "id": "chatcmpl-baseline",
+            "object": "chat.completion",
+            "model": "gpt-4o-mini",
+            "created": 1,
+            "choices": [
+              {
+                "index": 0,
+                "finish_reason": "stop",
+                "message": {
+                  "role": "assistant",
+                  "content": "mock-ok"
+                }
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 99998,
+              "completion_tokens": 2,
+              "total_tokens": 100000
+            }
+          },
+          "attempt_id": "e7a75d4f911a5fbc01493ee1fd426b4aa37b1ab613a0bb55765e7cf5ac6e60f1",
+          "budget_status": "settled"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 200.9,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472467925298268d9d6BRdKfp7D)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        },
+        {
+          "instance": 1,
+          "elapsed_ms": 199.5,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472468261778268d9d6z4zkPGyK)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 202.7,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472469322048268d9d6HVxX7cVO)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        },
+        {
+          "instance": 1,
+          "elapsed_ms": 323.8,
+          "status": 200,
+          "body": {
+            "id": "chatcmpl-baseline",
+            "object": "chat.completion",
+            "model": "gpt-4o-mini",
+            "created": 1,
+            "choices": [
+              {
+                "index": 0,
+                "finish_reason": "stop",
+                "message": {
+                  "role": "assistant",
+                  "content": "mock-ok"
+                }
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 99998,
+              "completion_tokens": 2,
+              "total_tokens": 100000
+            }
+          },
+          "attempt_id": "8f1bc62f24a40b616b368c9f7f6c964c491e32232d9a86f460f12184f3bbbb17",
+          "budget_status": "settled"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 145.7,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711472462080138268d9d603Q56WFU)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 3
+      },
+      "database": {
+        "task": {
+          "id": "parallel",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 300000,
+          "held_tokens": 0,
+          "used_tokens": 300000,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "e7a75d4f911a5fbc01493ee1fd426b4aa37b1ab613a0bb55765e7cf5ac6e60f1",
+            "task_id": "parallel",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "SETTLED",
+            "reserved_tokens": 100000,
+            "actual_tokens": 100000,
+            "overage_tokens": 0,
+            "usage_source": "provider",
+            "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+            "estimated_tokens": 150,
+            "created_at": "2026-12-10T07:11:47.250718+00:00",
+            "dispatched_at": "2026-12-10T07:11:47.33297+00:00",
+            "updated_at": "2026-12-10T07:11:47.565017+00:00"
+          },
+          {
+            "id": "8f1bc62f24a40b616b368c9f7f6c964c491e32232d9a86f460f12184f3bbbb17",
+            "task_id": "parallel",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "SETTLED",
+            "reserved_tokens": 100000,
+            "actual_tokens": 100000,
+            "overage_tokens": 0,
+            "usage_source": "provider",
+            "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+            "estimated_tokens": 150,
+            "created_at": "2026-12-10T07:11:47.250725+00:00",
+            "dispatched_at": "2026-12-10T07:11:47.358196+00:00",
+            "updated_at": "2026-12-10T07:11:47.532373+00:00"
+          },
+          {
+            "id": "89848eae20377d3a5a312da6a79fb509775d6cb2b94c9d23e229ccaf40176e34",
+            "task_id": "parallel",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "SETTLED",
+            "reserved_tokens": 100000,
+            "actual_tokens": 100000,
+            "overage_tokens": 0,
+            "usage_source": "provider",
+            "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+            "estimated_tokens": 150,
+            "created_at": "2026-12-10T07:11:47.277465+00:00",
+            "dispatched_at": "2026-12-10T07:11:47.382207+00:00",
+            "updated_at": "2026-12-10T07:11:47.615011+00:00"
+          }
+        ]
+      }
+    },
+    "duplicate_and_surplus": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 220.0,
+          "status": 200,
+          "body": {
+            "id": "chatcmpl-baseline",
+            "object": "chat.completion",
+            "model": "gpt-4o-mini",
+            "created": 1,
+            "choices": [
+              {
+                "index": 0,
+                "finish_reason": "stop",
+                "message": {
+                  "role": "assistant",
+                  "content": "mock-ok"
+                }
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 8,
+              "completion_tokens": 2,
+              "total_tokens": 10
+            }
+          },
+          "attempt_id": "f76659b40884c8d85748f407842204ec3c1d32a491e8ef4eaf468d260c139f6b",
+          "budget_status": "settled"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 7.7,
+          "status": 409,
+          "body": {
+            "error": {
+              "message": "agent attempt already exists or has changed state (request id: 202612100711482935697698268d9d6BTgm5nJs)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_attempt_conflict"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "duplicate",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 300000,
+          "held_tokens": 0,
+          "used_tokens": 10,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "f76659b40884c8d85748f407842204ec3c1d32a491e8ef4eaf468d260c139f6b",
+            "task_id": "duplicate",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "SETTLED",
+            "reserved_tokens": 100000,
+            "actual_tokens": 10,
+            "overage_tokens": 0,
+            "usage_source": "provider",
+            "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+            "estimated_tokens": 143,
+            "created_at": "2026-12-10T07:11:48.073267+00:00",
+            "dispatched_at": "2026-12-10T07:11:48.100592+00:00",
+            "updated_at": "2026-12-10T07:11:48.217434+00:00"
+          }
+        ]
+      }
+    },
+    "missing-usage": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 164.7,
+          "status": 200,
+          "body": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "message": {
+                  "content": "mock-ok",
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1,
+            "id": "chatcmpl-baseline",
+            "model": "gpt-4o-mini",
+            "object": "chat.completion",
+            "usage": {
+              "prompt_tokens": 14,
+              "completion_tokens": 2,
+              "total_tokens": 16,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "text_tokens": 0,
+                "audio_tokens": 0,
+                "image_tokens": 0
+              },
+              "completion_tokens_details": {
+                "text_tokens": 0,
+                "audio_tokens": 0,
+                "image_tokens": 0,
+                "reasoning_tokens": 0
+              },
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "input_tokens_details": null,
+              "claude_cache_creation_5_m_tokens": 0,
+              "claude_cache_creation_1_h_tokens": 0
+            }
+          },
+          "attempt_id": "8937e13d90689bba769a0cc60d0a92c59787f978f980d3de9e5b4c5fbec7e918",
+          "budget_status": "unknown"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 16.5,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711488951629438268d9d6c4qlRvIA)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "missing-usage",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 100000,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "8937e13d90689bba769a0cc60d0a92c59787f978f980d3de9e5b4c5fbec7e918",
+            "task_id": "missing-usage",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "UNKNOWN",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "estimated",
+            "provider_usage": "",
+            "estimated_tokens": 159,
+            "created_at": "2026-12-10T07:11:48.745194+00:00",
+            "dispatched_at": "2026-12-10T07:11:48.78169+00:00",
+            "updated_at": "2026-12-10T07:11:48.858472+00:00"
+          }
+        ]
+      }
+    },
+    "timeout": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 4088.2,
+          "status": 500,
+          "body": {
+            "error": {
+              "message": "upstream error: do request failed (request id: 202612100711493216335238268d9d6KhP9aS5J)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "do_request_failed"
+            }
+          },
+          "attempt_id": "2d54ce84ae08d099ef34a405a55a4b7de0a551d8e31fbb50bf448b38a38e80e3",
+          "budget_status": "unknown"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 8.1,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711534117133348268d9d63WT0eAqE)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "timeout",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 100000,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "2d54ce84ae08d099ef34a405a55a4b7de0a551d8e31fbb50bf448b38a38e80e3",
+            "task_id": "timeout",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "UNKNOWN",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "unknown",
+            "provider_usage": null,
+            "estimated_tokens": null,
+            "created_at": "2026-12-10T07:11:49.323245+00:00",
+            "dispatched_at": "2026-12-10T07:11:49.348757+00:00",
+            "updated_at": "2026-12-10T07:11:53.374855+00:00"
+          }
+        ]
+      }
+    },
+    "forbidden": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 3.6,
+          "status": 403,
+          "body": {
+            "error": {
+              "code": "agent_task_forbidden",
+              "message": "Agent task is unavailable to this token (request id: 202612100711538367215208268d9d6FjgllQia)",
+              "type": "new_api_error"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {},
+      "database": {
+        "task": {
+          "id": "overage",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 300000,
+          "held_tokens": 0,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": []
+      }
+    },
+    "overage": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 157.0,
+          "status": 200,
+          "body": {
+            "id": "chatcmpl-baseline",
+            "object": "chat.completion",
+            "model": "gpt-4o-mini",
+            "created": 1,
+            "choices": [
+              {
+                "index": 0,
+                "finish_reason": "stop",
+                "message": {
+                  "role": "assistant",
+                  "content": "mock-ok"
+                }
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 349998,
+              "completion_tokens": 2,
+              "total_tokens": 350000
+            }
+          },
+          "attempt_id": "f4c8e3a917cb8db6f4917a19b0adc179ec46a507179e5c44a7c9e91ab2c1cbec",
+          "budget_status": "settled"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 5.3,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711544354910788268d9d6eYrklI2g)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "overage",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 300000,
+          "held_tokens": 0,
+          "used_tokens": 350000,
+          "over_budget": true
+        },
+        "attempts": [
+          {
+            "id": "f4c8e3a917cb8db6f4917a19b0adc179ec46a507179e5c44a7c9e91ab2c1cbec",
+            "task_id": "overage",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "SETTLED",
+            "reserved_tokens": 100000,
+            "actual_tokens": 350000,
+            "overage_tokens": 250000,
+            "usage_source": "provider",
+            "provider_usage": "{\"prompt_tokens\": 349998, \"completion_tokens\": 2, \"total_tokens\": 350000}",
+            "estimated_tokens": 153,
+            "created_at": "2026-12-10T07:11:54.297158+00:00",
+            "dispatched_at": "2026-12-10T07:11:54.339161+00:00",
+            "updated_at": "2026-12-10T07:11:54.40126+00:00"
+          }
+        ]
+      }
+    },
+    "retry": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 169.5,
+          "status": 500,
+          "body": {
+            "error": {
+              "message": "openai_error",
+              "type": "bad_response_status_code",
+              "param": "",
+              "code": "bad_response_status_code"
+            }
+          },
+          "attempt_id": "56e4f3d75709fa82079aef613921c289366ba16727d64539893c4e9901bca8d9",
+          "budget_status": "unknown"
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 2
+      },
+      "database": {
+        "task": {
+          "id": "retry",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 200000,
+          "held_tokens": 200000,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "a0566b454c4efc745e56bf767099df46c954a2d72860c1eba23275d7723093ba",
+            "task_id": "retry",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "UNKNOWN",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "unknown",
+            "provider_usage": null,
+            "estimated_tokens": null,
+            "created_at": "2026-12-10T07:11:54.898822+00:00",
+            "dispatched_at": "2026-12-10T07:11:54.922651+00:00",
+            "updated_at": "2026-12-10T07:11:54.951426+00:00"
+          },
+          {
+            "id": "56e4f3d75709fa82079aef613921c289366ba16727d64539893c4e9901bca8d9",
+            "task_id": "retry",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "UNKNOWN",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "unknown",
+            "provider_usage": null,
+            "estimated_tokens": null,
+            "created_at": "2026-12-10T07:11:54.981553+00:00",
+            "dispatched_at": "2026-12-10T07:11:55.006448+00:00",
+            "updated_at": "2026-12-10T07:11:55.034846+00:00"
+          }
+        ]
+      }
+    },
+    "retry-blocked": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 107.8,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100711554954581588268d9d6HJNXjRJf)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": "13a3d0472358f19792630fb58017b5b5f85ba4d85c06df0e8aca8a7348893f32",
+          "budget_status": "unknown"
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "retry-blocked",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 100000,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "13a3d0472358f19792630fb58017b5b5f85ba4d85c06df0e8aca8a7348893f32",
+            "task_id": "retry-blocked",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "UNKNOWN",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "unknown",
+            "provider_usage": null,
+            "estimated_tokens": null,
+            "created_at": "2026-12-10T07:11:55.497386+00:00",
+            "dispatched_at": "2026-12-10T07:11:55.522335+00:00",
+            "updated_at": "2026-12-10T07:11:55.550568+00:00"
+          }
+        ]
+      }
+    },
+    "db-reserve": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 26.9,
+          "status": 503,
+          "body": {
+            "error": {
+              "message": "Agent budget storage unavailable (request id: 202612100711565308589658268d9d6yMMtejjp)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_unavailable"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {},
+      "database": {
+        "task": {
+          "id": "db-reserve",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 0,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": []
+      }
+    },
+    "db-dispatch": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 55.4,
+          "status": 503,
+          "body": {
+            "error": {
+              "message": "Agent budget storage unavailable (request id: 202612100711569609958088268d9d6BGGSzplU)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_unavailable"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {},
+      "database": {
+        "task": {
+          "id": "db-dispatch",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 0,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "3b1aab8718986ed695468b0b1d0bf71204ce1334f7d34adb3d6becc254983c57",
+            "task_id": "db-dispatch",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "RELEASED",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "",
+            "provider_usage": null,
+            "estimated_tokens": null,
+            "created_at": "2026-12-10T07:11:56.962318+00:00",
+            "dispatched_at": null,
+            "updated_at": "2026-12-10T07:11:56.992101+00:00"
+          }
+        ]
+      }
+    },
+    "db-settle-pending": {
+      "http": [
+        {
+          "instance": 1,
+          "elapsed_ms": 122.7,
+          "status": 200,
+          "body": {
+            "id": "chatcmpl-baseline",
+            "object": "chat.completion",
+            "model": "gpt-4o-mini",
+            "created": 1,
+            "choices": [
+              {
+                "index": 0,
+                "finish_reason": "stop",
+                "message": {
+                  "role": "assistant",
+                  "content": "mock-ok"
+                }
+              }
+            ],
+            "usage": {
+              "prompt_tokens": 8,
+              "completion_tokens": 2,
+              "total_tokens": 10
+            }
+          },
+          "attempt_id": "b3182b7e0e983f56f1b074651cd11dde6a646901c729d1c76946459b29cae93d",
+          "budget_status": "pending_settlement"
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "db-settle",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 100000,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "b3182b7e0e983f56f1b074651cd11dde6a646901c729d1c76946459b29cae93d",
+            "task_id": "db-settle",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "DISPATCHED",
+            "reserved_tokens": 100000,
+            "actual_tokens": 10,
+            "overage_tokens": 0,
+            "usage_source": "provider",
+            "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+            "estimated_tokens": 143,
+            "created_at": "2026-12-10T07:11:57.461863+00:00",
+            "dispatched_at": "2026-12-10T07:11:57.499123+00:00",
+            "updated_at": "2026-12-10T07:11:57.535898+00:00"
+          }
+        ]
+      }
+    },
+    "crash_before_restart": {
+      "task": {
+        "id": "crash",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "74bacbb5163f27b7e3b383a7f5a2d57081eb5ab3a1e53a22a4c3bee803faf927",
+          "task_id": "crash",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "DISPATCHED",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-10T07:11:58.485285+00:00",
+          "dispatched_at": "2026-12-10T07:11:58.515028+00:00",
+          "updated_at": "2026-12-10T07:11:58.516437+00:00"
+        }
+      ]
+    },
+    "crash_recovery": {
+      "http": [
+        {
+          "instance": 2,
+          "status": null,
+          "connection_error": "ConnectionError"
+        },
+        {
+          "instance": 2,
+          "elapsed_ms": 24.1,
+          "status": 429,
+          "body": {
+            "error": {
+              "message": "agent token budget unavailable (request id: 202612100712075845778548268d9d6LP0QyBZL)",
+              "type": "new_api_error",
+              "param": "",
+              "code": "agent_budget_exhausted"
+            }
+          },
+          "attempt_id": null,
+          "budget_status": null
+        }
+      ],
+      "upstream_delta": {
+        "gpt-4o-mini": 1
+      },
+      "database": {
+        "task": {
+          "id": "crash",
+          "user_id": 1,
+          "token_id": 2,
+          "budget_tokens": 100000,
+          "held_tokens": 100000,
+          "used_tokens": 0,
+          "over_budget": false
+        },
+        "attempts": [
+          {
+            "id": "74bacbb5163f27b7e3b383a7f5a2d57081eb5ab3a1e53a22a4c3bee803faf927",
+            "task_id": "crash",
+            "model_name": "gpt-4o-mini",
+            "channel_id": 1,
+            "state": "UNKNOWN",
+            "reserved_tokens": 100000,
+            "actual_tokens": null,
+            "overage_tokens": 0,
+            "usage_source": "unknown",
+            "provider_usage": null,
+            "estimated_tokens": null,
+            "created_at": "2026-12-10T07:11:58.485285+00:00",
+            "dispatched_at": "2026-12-10T07:11:58.515028+00:00",
+            "updated_at": "2026-12-10T07:12:06.817712+00:00"
+          }
+        ]
+      }
+    },
+    "db-settle-recovered": {
+      "task": {
+        "id": "db-settle",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 0,
+        "used_tokens": 10,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "b3182b7e0e983f56f1b074651cd11dde6a646901c729d1c76946459b29cae93d",
+          "task_id": "db-settle",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "SETTLED",
+          "reserved_tokens": 100000,
+          "actual_tokens": 10,
+          "overage_tokens": 0,
+          "usage_source": "provider",
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "estimated_tokens": 143,
+          "created_at": "2026-12-10T07:11:57.461863+00:00",
+          "dispatched_at": "2026-12-10T07:11:57.499123+00:00",
+          "updated_at": "2026-12-10T07:11:58.411583+00:00"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+name: agent-gateway-phase21
+x-recovery: &phase21-recovery
+  AGENT_RECOVERY_INTERVAL_SECONDS: "1"
+  AGENT_RECOVERY_BATCH_SIZE: "2"
+  AGENT_RESERVED_STALE_SECONDS: "2"
+  AGENT_ATTEMPT_STALE_SECONDS: "8"
+services:
+  gateway:
+    image: llmgateway-phase21:local
+    environment:
+      <<: *phase21-recovery
+      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent21-gateway1
+  gateway2:
+    image: llmgateway-phase21:local
+    environment:
+      <<: *phase21-recovery
+      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent21-gateway2

@@ -58,6 +58,7 @@ func BeginAgentDispatch(c *gin.Context, modelName string, channelID int) *types.
 	}
 	budget.attemptID = id
 	c.Header("X-Agent-Attempt-ID", id)
+	c.Header("X-Agent-Budget-Status", "unknown")
 	return nil
 }
 
@@ -98,11 +99,14 @@ func FinishAgentDispatch(c *gin.Context) {
 }
 
 // RecordAgentCompletion runs before writing the response and is independent of commercial billing.
-func RecordAgentCompletion(c *gin.Context, originalBody []byte, completionEstimate int) {
+func RecordAgentCompletion(c *gin.Context, upstreamHeaders http.Header, originalBody []byte, completionEstimate int) {
 	budget, ok := common.GetContextKeyType[*AgentBudgetRequest](c, constant.ContextKeyAgentBudget)
 	if !ok || budget.attemptID == "" {
 		return
 	}
+	// The response copier must only forward gateway-authored budget metadata.
+	upstreamHeaders.Del("X-Agent-Attempt-ID")
+	upstreamHeaders.Del("X-Agent-Budget-Status")
 	var response struct {
 		Usage json.RawMessage `json:"usage"`
 	}
@@ -113,16 +117,22 @@ func RecordAgentCompletion(c *gin.Context, originalBody []byte, completionEstima
 	ctx, cancel := context.WithTimeout(context.WithoutCancel(c.Request.Context()), 5*time.Second)
 	defer cancel()
 	if err := model.RecordAgentUsage(ctx, id, string(response.Usage), actual, estimate); err != nil {
+		c.Header("X-Agent-Budget-Status", "receipt_unconfirmed")
 		logger.LogError(c, fmt.Sprintf("Agent attempt %s receipt could not be stored; reservation retained: %v", id, err))
 		return
 	}
 	// The receipt or the UNKNOWN state is durable. Settlement may be retried without dispatching again.
 	budget.attemptID = ""
-	if actual != nil {
-		if err := model.SettleAgentAttempt(ctx, id); err != nil {
-			logger.LogError(c, fmt.Sprintf("Agent attempt %s settlement pending: %v", id, err))
-		}
+	if actual == nil {
+		c.Header("X-Agent-Budget-Status", "unknown")
+		return
 	}
+	if err := model.SettleAgentAttempt(ctx, id); err != nil {
+		c.Header("X-Agent-Budget-Status", "pending_settlement")
+		logger.LogError(c, fmt.Sprintf("Agent attempt %s settlement pending: %v", id, err))
+		return
+	}
+	c.Header("X-Agent-Budget-Status", "settled")
 }
 
 func providerAgentTokens(raw json.RawMessage) *int64 {

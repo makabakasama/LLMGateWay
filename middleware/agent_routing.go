@@ -53,7 +53,6 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 		}
 		capabilities[capability.Model] = capability
 	}
-	hasBudget := false
 	for id, task := range config.Tasks {
 		if id == "" || len(id) > 255 || strings.TrimSpace(id) != id || task.UserID <= 0 || task.TokenID <= 0 || task.ReservedOutput == 0 || len(task.Candidates) == 0 || task.BudgetTokens < 0 {
 			return nil, fmt.Errorf("invalid agent task configuration for %q", id)
@@ -75,16 +74,10 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 			if err != nil {
 				return nil, fmt.Errorf("initialize Agent task %q: %w", id, err)
 			}
-			hasBudget = true
 		}
 	}
-	if hasBudget {
-		ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
-		stale := max(1, common.GetEnvOrDefault("AGENT_ATTEMPT_STALE_SECONDS", 300))
-		if err := model.RecoverAgentAttempts(ctx, time.Now().Add(-time.Duration(stale)*time.Second)); err != nil {
-			common.SysError("Agent attempt recovery: " + err.Error())
-		}
-		cancel()
+	if common.UsingPostgreSQL && len(config.Tasks) > 0 {
+		service.StartAgentBudgetRecovery()
 	}
 	return func(c *gin.Context) {
 		taskHeaders := c.Request.Header.Values("X-Agent-Task-ID")

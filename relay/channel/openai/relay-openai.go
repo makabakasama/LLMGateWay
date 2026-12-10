@@ -295,7 +295,7 @@ func OpenaiHandler(c *gin.Context, info *relaycommon.RelayInfo, resp *http.Respo
 		responseBody = geminiRespStr
 	}
 
-	service.RecordAgentCompletion(c, providerBody, simpleResponse.Usage.CompletionTokens)
+	service.RecordAgentCompletion(c, resp.Header, providerBody, simpleResponse.Usage.CompletionTokens)
 	service.IOCopyBytesGracefully(c, resp, responseBody)
 
 	return &simpleResponse.Usage, nil

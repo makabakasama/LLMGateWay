@@ -46,18 +46,23 @@ class Mock(BaseHTTPRequestHandler):
                          "message": {"role": "assistant", "content": "mock-ok"}}],
             "usage": {"prompt_tokens": 8, "completion_tokens": 2, "total_tokens": 10},
         }
-        if text in ("phase2-100k", "phase2-overage"):
-            total = 100_000 if text == "phase2-100k" else 350_000
+        if text == "phase21-balanced":
+            time.sleep(1)
+        if text in ("phase2-100k", "phase2-overage", "phase21-balanced"):
+            total = 350_000 if text == "phase2-overage" else 100_000
             result["usage"] = {"prompt_tokens": total - 2, "completion_tokens": 2, "total_tokens": total}
         elif text == "phase2-missing-usage":
             del result["usage"]
-        self.write_json(result)
+        self.write_json(result, spoof_budget=text == "phase21-fake-headers")
 
-    def write_json(self, value):
+    def write_json(self, value, spoof_budget=False):
         body = json.dumps(value).encode()
         self.send_response(200)
         self.send_header("Content-Type", "application/json")
         self.send_header("Content-Length", str(len(body)))
+        if spoof_budget:
+            self.send_header("X-Agent-Attempt-ID", "mock-spoof")
+            self.send_header("X-Agent-Budget-Status", "settled")
         self.end_headers()
         self.wfile.write(body)
 

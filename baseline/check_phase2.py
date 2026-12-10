@@ -18,6 +18,8 @@ MOCK = "http://127.0.0.1:13813"
 MODEL = "gpt-4o-mini"
 PROJECT = os.environ.get("COMPOSE_PROJECT_NAME", "agent-gateway-phase2")
 COMPOSE = ["docker", "compose", "-p", PROJECT, "-f", "baseline/compose.yml", "-f", "baseline/phase2.compose.yml"]
+if extra_compose := os.environ.get("AGENT_EXTRA_COMPOSE"):
+    COMPOSE.extend(["-f", extra_compose])
 OUT = Path(os.environ.get("BASELINE_OUTPUT_DIR", "baseline/.phase2"))
 REPORT = {"environment": {}, "cases": {}}
 
@@ -73,7 +75,8 @@ def send(task, token, text="phase2-100k", instance=0, key=None):
                                    json=reserve_payload(text), timeout=18)
             return {"instance": instance + 1, "elapsed_ms": round((time.monotonic() - start) * 1000, 1),
                     "status": response.status_code, "body": response.json(),
-                    "attempt_id": response.headers.get("X-Agent-Attempt-ID")}
+                    "attempt_id": response.headers.get("X-Agent-Attempt-ID"),
+                    "budget_status": response.headers.get("X-Agent-Budget-Status")}
     except requests.ConnectionError as exc:
         return {"instance": instance + 1, "status": None, "connection_error": type(exc).__name__}
 
@@ -166,7 +169,8 @@ def main():
     REPORT["cases"]["postgres_model_idempotency"] = command([
         "docker", "run", "--rm", "--network", PROJECT + "_default",
         "-e", "TEST_AGENT_POSTGRES_DSN=postgres://gateway:local-baseline@db:5432/gateway?sslmode=disable",
-        "llmgateway-phase2-model-test:local", "-test.v", "-test.run", "^TestAgentBudgetPostgreSQL$",
+        os.environ.get("AGENT_MODEL_TEST_IMAGE", "llmgateway-phase2-model-test:local"),
+        "-test.v", "-test.run", "^TestAgentBudgetPostgreSQL$",
     ])
     print("PostgreSQL model idempotency passed", flush=True)
     with session() as admin:
@@ -270,6 +274,8 @@ def main():
         time.sleep(1.1)
         command(COMPOSE + ["up", "-d", "gateway2"])
         wait_secondary()
+        wait_until(lambda: ledger("crash")["attempts"][0]["state"] == "UNKNOWN")
+        wait_until(lambda: ledger("db-settle")["attempts"][0]["state"] == "SETTLED")
         denial = send("crash", owner, instance=1)
         expect_status(denial, 429, "agent_budget_exhausted")
         verify("crash_recovery", "crash", [outcome, denial], before, used=0, held=100_000,
