@@ -27,3 +27,31 @@
 ## 2026-12-10 实测
 
 四个服务启动成功。首次建库时网关尚未就绪，新增渠道后默认 60 秒周期的内存渠道缓存也需要刷新。脚本已分别等待 API 就绪和 Mock 可路由。就绪后的 100/100 次正式采样均返回 mock-ok 和 10 Tokens。串行请求 P50 179.32 ms、P95 226.63 ms、P99 302.84 ms，按请求耗时计算 5.23 请求/秒。日志显示本轮钱包命中信任旁路，预扣为零，随后按实际额度补扣；本轮没有测得非零预扣和失败退款的运行结果。重复对照可使用 docker compose -f baseline/images.lock.yml up -d 固定镜像。任务预算与任务级选模仍处于方案阶段。
+
+## Phase 1 Agent 路由
+
+带有 `X-Agent-Task-ID` 的 `POST /v1/chat/completions` 请求启用 Agent 路由。网关沿用 API 令牌认证，按任务 ID 查服务端环境变量 `AGENT_ROUTING_CONFIG`，匹配已认证的用户 ID 和令牌 ID。候选模型顺序、工具要求和输出预留均在服务端登记。客户端的 `model` 字段由选定模型覆盖。任务配置示例见 [phase1.compose.yml](phase1.compose.yml)，更新配置需要重启网关。
+
+模型依次通过令牌和分组授权、工具能力及容量校验。容量检查按规范化请求的 UTF-8 字节数加对话封装余量估算输入，输出按任务预留与请求上限中较大的一项计算。缺少显式输出上限时，网关把任务预留作为请求上限。估算可能提前拒绝部分原本可容纳的文本，实际提供商的分词与封装开销需单独验证。
+
+Agent 路径当前支持直接 OpenAI 兼容 Chat Completions 渠道、字符串消息内容、函数工具和单个非流式补全。渠道改写模型、注入系统提示、应用参数覆盖或转换到 Responses 时会在派发前失败。请求依次经过 TokenAuth、原有限流、Agent Router 和 Distributor。Agent Router 将重写后的 JSON 写入 BodyStorage，随后 Relay 使用选定模型生成 RelayInfo、计费和执行同模型渠道重试。
+
+在仓库根目录运行以下 PowerShell 命令。首次运行使用独立的 Phase 1 数据库，普通基线结果写入 `baseline/.phase1/result.json`。
+
+Phase 1 Mock 的本机监听地址为 `127.0.0.1:13803`。从 `GET /requests` 可读到按模型累计的调用数和每个模型最近 16 次收到的 JSON 请求体。验收脚本用这份记录核对工具参数、输出上限、被过滤模型的零调用，以及重试前后的上游请求体。
+
+```powershell
+docker build --target builder2 --build-arg GO_BUILDER_IMAGE=golang:1.25.1-alpine -t llmgateway-phase1-builder:local .
+docker run --rm llmgateway-phase1-builder:local go test ./middleware ./router ./relay ./controller
+docker build --build-arg GO_BUILDER_IMAGE=golang:1.25.1-alpine -t llmgateway-phase1:local .
+docker compose -f baseline/compose.yml -f baseline/phase1.compose.yml up -d
+$env:BASELINE_GATEWAY_URL = "http://127.0.0.1:13802"
+$env:BASELINE_OUTPUT_DIR = "baseline/.phase1"
+python baseline/check.py
+python baseline/check_phase1.py
+docker compose -f baseline/compose.yml -f baseline/phase1.compose.yml stop
+```
+
+### Phase 1 验收记录
+
+2026-12-10 使用 Go 1.25.1 从当前源码构建 `llmgateway-phase1:local`。Go 相关包检查通过，普通请求 100/100 次正式采样成功。15 个端到端场景通过，每个成功请求按请求 ID 核对了计费日志中的模型。无工具能力、容量不足或令牌不允许的模型均收到零次请求。开启一次重试后模拟上游 HTTP 500，原模型收到两次相同的请求体，另一模型收到零次。

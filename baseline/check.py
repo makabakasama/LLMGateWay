@@ -1,5 +1,6 @@
 import json
 import math
+import os
 import secrets
 import time
 from pathlib import Path
@@ -7,7 +8,9 @@ from pathlib import Path
 import requests
 
 folder = Path(__file__).resolve().parent
-base = "http://127.0.0.1:13801"
+base = os.environ.get("BASELINE_GATEWAY_URL", "http://127.0.0.1:13801")
+output = Path(os.environ.get("BASELINE_OUTPUT_DIR", folder))
+output.mkdir(parents=True, exist_ok=True)
 client = requests.Session()
 client.trust_env = False
 
@@ -30,7 +33,7 @@ for attempt in range(90):
             raise
         time.sleep(2)
 
-password_file = folder / ".local-password"
+password_file = output / ".local-password"
 if not password_file.exists():
     password_file.write_text(secrets.token_urlsafe(24))
 password = password_file.read_text()
@@ -47,10 +50,11 @@ if not channels:
 elif any(c["base_url"] != "http://mock:8080" for c in channels):
     raise RuntimeError("Expected only the baseline mock channel")
 tokens = api("GET", "token/")["items"]
-if not tokens:
+if not any(token["name"] == "local-mock" for token in tokens):
     api("POST", "token/", name="local-mock", unlimited_quota=True, expired_time=-1)
     tokens = api("GET", "token/")["items"]
-key = api("POST", f"token/{tokens[0]['id']}/key")["key"]
+token_id = next(token["id"] for token in tokens if token["name"] == "local-mock")
+key = api("POST", f"token/{token_id}/key")["key"]
 payload = {"model": "gpt-4o-mini", "messages": [{"role": "user", "content": "ping"}],
            "max_tokens": 8}
 # New channels become routable after the upstream channel cache refreshes.
@@ -80,7 +84,7 @@ report = {"warmup": 5, "success": len(samples), "concurrency": 1, "latency_ms": 
           "qps": 1000 * len(samples) / sum(samples),
           "percentiles_ms": {p: ordered[math.ceil(p * len(samples) / 100) - 1]
                              for p in (50, 95, 99)}}
-(folder / "result.json").write_text(json.dumps(report, indent=2))
+(output / "result.json").write_text(json.dumps(report, indent=2))
 print(report["qps"], report["percentiles_ms"])
 
 

@@ -25,6 +25,10 @@ import (
 
 func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types.NewAPIError) {
 	info.InitChannelMeta(c)
+	_, agentRouting := common.GetContextKey(c, constant.ContextKeyAgentTask)
+	if agentRouting && (info.ChannelType != constant.ChannelTypeOpenAI || info.ChannelSetting.SystemPrompt != "" || len(info.ParamOverride) > 0) {
+		return incompatibleAgentChannel()
+	}
 
 	textReq, ok := info.Request.(*dto.GeneralOpenAIRequest)
 	if !ok {
@@ -43,6 +47,9 @@ func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types
 	err = helper.ModelMappedHelper(c, info, request)
 	if err != nil {
 		return types.NewError(err, types.ErrorCodeChannelModelMappedError, types.ErrOptionWithSkipRetry())
+	}
+	if agentRouting && info.UpstreamModelName != info.OriginModelName {
+		return incompatibleAgentChannel()
 	}
 
 	includeUsage := true
@@ -76,6 +83,9 @@ func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types
 		!passThroughGlobal &&
 		!info.ChannelSetting.PassThroughBodyEnabled &&
 		service.ShouldChatCompletionsUseResponsesGlobal(info.ChannelId, info.ChannelType, info.OriginModelName) {
+		if agentRouting {
+			return incompatibleAgentChannel()
+		}
 		applySystemPromptIfNeeded(c, info, request)
 		usage, newApiErr := chatCompletionsViaResponses(c, info, adaptor, request)
 		if newApiErr != nil {
@@ -110,6 +120,9 @@ func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types
 		convertedRequest, err := adaptor.ConvertOpenAIRequest(c, info, request)
 		if err != nil {
 			return types.NewError(err, types.ErrorCodeConvertRequestFailed, types.ErrOptionWithSkipRetry())
+		}
+		if agentRouting && (request.Model != info.OriginModelName || info.UpstreamModelName != info.OriginModelName) {
+			return incompatibleAgentChannel()
 		}
 		relaycommon.AppendRequestConversionFromRequest(info, convertedRequest)
 
@@ -214,4 +227,8 @@ func TextHelper(c *gin.Context, info *relaycommon.RelayInfo) (newAPIError *types
 		service.PostTextConsumeQuota(c, info, usage.(*dto.Usage), nil)
 	}
 	return nil
+}
+
+func incompatibleAgentChannel() *types.NewAPIError {
+	return types.NewErrorWithStatusCode(fmt.Errorf("selected channel cannot preserve Agent chat constraints"), types.ErrorCodeGetChannelFailed, http.StatusServiceUnavailable, types.ErrOptionWithSkipRetry())
 }

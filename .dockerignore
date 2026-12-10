@@ -8,3 +8,5 @@ docs
 .eslintcache
 .gocache
 /web/node_modules
+/baseline/.local-password
+/baseline/.phase1
