@@ -16,6 +16,7 @@
 需要 Docker Compose、Python 3、`requests`、`httpx`、`matplotlib` 和 `psycopg`。从仓库根目录执行。正式实验串行运行，完整覆盖全部并发档最多需要 126 分钟正式窗口，此外还有预热、容器切换和恢复实验。复用输出目录可以从已完整写入的轮次继续。
 
 ```powershell
+$env:AGENT_LAB_DB_PASSWORD = python -c 'import secrets; print(secrets.token_hex(24))'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 python -m pip install --target baseline/.phase3/deps "psycopg[binary]==3.2.13"
 docker build --build-arg GO_BUILDER_IMAGE=golang:1.25.1-alpine -t llmgateway-phase3:377b2b4 .

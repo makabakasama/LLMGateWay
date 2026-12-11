@@ -4,7 +4,7 @@ services:
     image: calciumion/new-api:v0.13.2
     ports: ["127.0.0.1:13801:3000"]
     environment:
-      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway
       REDIS_CONN_STRING: redis://cache:6379
     depends_on:
       db: {condition: service_healthy}
@@ -14,7 +14,7 @@ services:
     environment:
       POSTGRES_DB: gateway
       POSTGRES_USER: gateway
-      POSTGRES_PASSWORD: local-baseline
+      POSTGRES_PASSWORD: ${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}
     volumes: ["dbdata:/var/lib/postgresql/data"]
     healthcheck:
       test: ["CMD", "pg_isready", "-U", "gateway"]

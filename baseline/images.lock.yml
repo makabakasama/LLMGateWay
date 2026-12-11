@@ -7,7 +7,7 @@ services:
   db:
     environment:
       POSTGRES_DB: gateway
-      POSTGRES_PASSWORD: local-baseline
+      POSTGRES_PASSWORD: ${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}
       POSTGRES_USER: gateway
     image: docker.io/library/postgres:15@sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd
     networks:
@@ -29,7 +29,7 @@ services:
   gateway:
     environment:
       REDIS_CONN_STRING: redis://cache:6379
-      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway
     image: docker.io/calciumion/new-api:v0.13.2@sha256:0c6aa7afce4747f0fc4fab9c7934d7c2e4b69fda6844065acca6a5e1bf258506
     networks:
       default: null

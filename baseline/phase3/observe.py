@@ -1,6 +1,7 @@
 """Collect PostgreSQL and container counters during a benchmark window."""
 
 import json
+import os
 import subprocess
 import sys
 import threading
@@ -15,8 +16,9 @@ from psycopg.rows import dict_row
 
 
 def database():
-    return psycopg.connect("postgresql://gateway:local-benchmark@127.0.0.1:13834/gateway",
-                           autocommit=True, application_name="phase3-observer",
+    return psycopg.connect(host="127.0.0.1", port=13834, dbname="gateway", user="gateway",
+                           password=os.environ["AGENT_LAB_DB_PASSWORD"], autocommit=True,
+                           application_name="phase3-observer",
                            row_factory=dict_row, connect_timeout=5)
 
 

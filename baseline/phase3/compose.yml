@@ -26,7 +26,7 @@ services:
     image: docker.io/calciumion/new-api:v0.13.2@sha256:0c6aa7afce4747f0fc4fab9c7934d7c2e4b69fda6844065acca6a5e1bf258506
     environment:
       <<: *gateway-env
-      SQL_DSN: postgres://gateway:local-benchmark@db:5432/gateway?application_name=benchmark-original
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=benchmark-original
       NODE_TYPE: slave
     ports: ["127.0.0.1:13830:3000"]
   gateway_a:
@@ -36,7 +36,7 @@ services:
     env_file: ["../.phase3/benchmark.env"]
     environment:
       <<: *gateway-env
-      SQL_DSN: postgres://gateway:local-benchmark@db:5432/gateway?application_name=benchmark-a
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=benchmark-a
     ports: ["127.0.0.1:13831:3000"]
   gateway_b:
     <<: *gateway
@@ -45,7 +45,7 @@ services:
     env_file: ["../.phase3/benchmark.env"]
     environment:
       <<: *gateway-env
-      SQL_DSN: postgres://gateway:local-benchmark@db:5432/gateway?application_name=benchmark-b
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=benchmark-b
       NODE_TYPE: slave
     ports: ["127.0.0.1:13832:3000"]
   db:
@@ -65,7 +65,7 @@ services:
     environment:
       POSTGRES_DB: gateway
       POSTGRES_USER: gateway
-      POSTGRES_PASSWORD: local-benchmark
+      POSTGRES_PASSWORD: ${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}
     ports: ["127.0.0.1:13834:5432"]
     volumes: ["dbdata:/var/lib/postgresql/data"]
     healthcheck:

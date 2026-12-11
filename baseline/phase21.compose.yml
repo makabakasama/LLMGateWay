@@ -9,9 +9,9 @@ services:
     image: llmgateway-phase21:local
     environment:
       <<: *phase21-recovery
-      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent21-gateway1
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=agent21-gateway1
   gateway2:
     image: llmgateway-phase21:local
     environment:
       <<: *phase21-recovery
-      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent21-gateway2
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=agent21-gateway2

@@ -17,6 +17,7 @@ B 在同一 PostgreSQL 事务内通过数据修改 CTE 验证所有权、插入�
 从仓库根目录执行。需要 Python 3.12 或更新版本、Docker Compose、`requests`、`httpx`、`matplotlib` 和测试用 `psycopg`。
 
 ```powershell
+$env:AGENT_LAB_DB_PASSWORD = python -c 'import secrets; print(secrets.token_hex(24))'
 $env:PYTHONDONTWRITEBYTECODE='1'
 python -m pip install --target baseline/.phase3/deps "psycopg[binary]==3.2.13"
 New-Item -ItemType Directory -Force baseline/.phase31 | Out-Null

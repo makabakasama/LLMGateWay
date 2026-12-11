@@ -231,9 +231,10 @@ def main():
     report = {'postgres': sql('SHOW server_version;')}
     try:
         check_gateway(key, other, report)
+        worker_dsn = f'postgresql://gateway:{os.environ["AGENT_LAB_DB_PASSWORD"]}@127.0.0.1:13817/phase4_worker'
         subprocess.run([str(args.python), '-m', 'tests.integration_gateway_worker', '--output', str(out / 'worker.json')],
                        cwd=args.agent, check=True, env={**os.environ, 'CODING_AGENT_GATEWAY_API_KEY': 'sk-' + key,
-                           'PHASE4_WORKER_DSN': 'postgresql://gateway:local-baseline@127.0.0.1:13817/phase4_worker'})
+                           'PHASE4_WORKER_DSN': worker_dsn})
         worker = json.loads((out / 'worker.json').read_text(encoding='utf-8'))
         report['worker_ledger'] = correlate(worker)
         observed = mock()

@@ -1,3 +1,79 @@
+# Agent Gateway
+
+**面向 Agent 工作负载的 LLM 网关。** 基于 [QuantumNous / New API](https://github.com/QuantumNous/new-api) 二次开发。多轮 Agent 任务需要让每次模型调用遵守同一个任务预算，并在多个网关实例之间处理重试、超时和用量不明。New API 已提供多模型接入、令牌鉴权、渠道管理、限流、商业计费和管理界面，本项目沿用这些能力，在调用链中加入任务路由与独立的 Token 账本。
+
+## V1.0 能力
+
+| 模块 | 行为 |
+| --- | --- |
+| Agent-aware Routing | 按服务端登记的任务归属、模型权限、函数工具和上下文容量筛选候选模型，再复用 New API 的 Distributor 与 Relay。 [路由源码](middleware/agent_routing.go) |
+| PostgreSQL 分布式预算 | 多实例共用任务账本。单个事务校验归属、创建唯一 Attempt、条件更新预算并授权派发。只有网关收到提交成功确认，才开始上游调用。 [授权源码](model/agent_budget_authorize.go) |
+| 幂等与恢复 | 每次独立调用用一个请求 UUID，内部重试有各自的 Attempt。收据和结算各自提交。恢复 Worker 重放已持久化收据，回收过期旧 `RESERVED`，用量不明保留为 `UNKNOWN`，支持受控对账。 [账本](model/agent_budget.go) · [恢复](model/agent_budget_recovery.go) |
+| Coding-Agent 接入 | Worker 绑定预登记任务，使用 Agent 专用 Token，读取 Gateway 的 Attempt、结算状态和原始 Provider 用量来源。额度耗尽时终止任务。Mock 验收覆盖真实 Agent 决策、工具、代码修改与检查链路。 [接入契约](baseline/phase4/README.md) |
+
+普通客户端沿用 New API 请求路径。商业计费负责钱包或订阅等额度，任务账本负责 Agent 任务的 Tokens。
+
+```mermaid
+flowchart LR
+    C[Coding-Agent Worker] --> A[TokenAuth 与请求限流]
+    U[普通客户端] --> A
+    A -->|普通请求| D[New API Distributor 与 Relay]
+    A -->|预登记 Agent 任务| R[Agent-aware Routing]
+    R --> D
+    D -->|Agent 尝试| B[授权事务]
+    B -->|提交确认| P[OpenAI 兼容 Provider]
+    D -->|普通请求| P
+    P -->|Agent 用量| S[收据与结算]
+    B --> DB[(共享 PostgreSQL 任务账本)]
+    S --> DB
+    W[Recovery Worker 与对账] --> DB
+```
+
+当前在线尝试在授权事务中直接进入 `DISPATCHED`。有效收据最终结算为 `SETTLED`。已派发且用量不明的记录进入 `UNKNOWN` 并保留占用。旧 `RESERVED` 记录只有在仍未派发时才能回收为 `RELEASED`。
+
+## 快速启动与 Mock 演示
+
+使用 PowerShell、Git、Python 3.12 或更新版本，以及支持 `!override` 和 `up --wait` 的 Docker Compose Linux 容器环境。以下命令构建源码镜像，启动两台网关、共享 PostgreSQL 和本地 Mock，并用 Coding-Agent Worker 跑合成编码任务。演示使用回环端口 13812、13813、13814、13817，完整回归还使用 13816、13818。临时数据库口令由脚本生成。
+
+```powershell
+git clone --branch agent-gateway/v1.0.0 https://github.com/makabakasama/LLMGateWay.git AgentGateway
+git clone --branch agent-gateway/v1.0.0 https://github.com/makabakasama/Coding-Agent.git Coding-Agent
+cd AgentGateway
+python -m pip install requests pytest -r ../Coding-Agent/requirements.txt
+./baseline/release/verify.ps1 -CodingAgentRoot ../Coding-Agent -CodingAgentPython python -DemoOnly
+```
+
+演示包含一次修复的五轮模型决策、修改前后检查、并行 Worker、共享任务、预算拒绝、重复请求和故障恢复。去掉 `-DemoOnly` 即复跑封版回归。脚本结束时停止测试容器，结果写入本地忽略目录 `baseline/.release/`。接入自己的任务时，先在 PostgreSQL 模式下由运维发放专用凭据和登记有正预算的任务，再配置 Worker 映射。 [任务登记、请求头和错误契约](baseline/phase4/README.md)
+
+## Phase 3.1 受控性能实验
+
+冻结版 A 对比合并授权事务版 B。实验使用 Intel Core i5-12400、Docker Desktop、12 个逻辑 CPU、PostgreSQL 15.20、两台 Gateway、固定 50 ms 的 Mock，以及同一任务、商业账户和请求负载。并发 25 下，每版三轮，各采样 60 秒。QPS 和 P95 取三轮中位数，错误率按三轮请求合计。
+
+| 热点任务，并发 25 | A | B |
+| --- | ---: | ---: |
+| 成功吞吐 | 4.00 QPS | 6.23 QPS（+55.8%） |
+| 错误率 | 20.82% | 4.55% |
+| 成功请求 P95 | 8.05 秒 | 7.03 秒 |
+| 授权业务 SQL 条数 | 6 | 1 |
+| 每次成功调用的预算事务提交次数 | 4 | 3 |
+
+任务行锁仍是热点。A 和 B 在并发 25 都达到错误率停止条件，B 仍发生预算存储错误。数据适用于本机、固定 Mock 与共享任务负载。 [A/B 报告](baseline/phase31/REPORT.md) · [原始数据](baseline/phase31/evidence/formal/) · [吞吐和延迟图](baseline/phase31/evidence/ab-performance.png)
+
+## 实验入口与限制
+
+- [普通请求基线与 Phase 1 路由](baseline/README.md) · [Phase 2 分布式预算](baseline/PHASE2.md) · [Phase 2.1 故障恢复](baseline/PHASE21.md)
+- [Phase 3 性能基线](baseline/phase3/REPORT.md) · [Phase 3.1 事务优化](baseline/phase31/REPORT.md) · [Phase 4 Coding-Agent 验收](baseline/phase4/REPORT.md)
+- [V1.0 版本说明与回归](baseline/release/RELEASE.md) · [AGPL-3.0 许可证](LICENSE)
+
+V1.0 的 Agent 路径覆盖直接 OpenAI 兼容渠道的非流式文本 Chat Completions 和函数工具。任务由运维预登记。正式压测最高到并发 25。真实 Provider 的端到端编码、PostgreSQL 主从切换、长期运行及更高并发尚未验证。
+
+## 上游 New API
+
+保留上游 Git 历史、AGPL-3.0 许可证及相关版权声明。Agent Gateway 的版本标签使用独立命名空间。下方保留 QuantumNous 的英文说明及多语入口。
+
+<details>
+<summary>New API 上游英文 README</summary>
+
 <div align="center">
 
 ![new-api](/web/public/logo.png)
@@ -383,7 +459,7 @@ docker run --name new-api -d --restart always \
 2. Search for **New-API** in the application store
 3. One-click installation
 
-📖 [Tutorial with images](./docs/BT.md)
+📖 [Tutorial with images](./docs/installation/BT.md)
 
 </details>
 
@@ -474,3 +550,5 @@ If this project is helpful to you, welcome to give us a ⭐️ Star！
 <sub>Built with ❤️ by QuantumNous</sub>
 
 </div>
+
+</details>

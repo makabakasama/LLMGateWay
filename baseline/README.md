@@ -20,6 +20,12 @@
 
 ## 本地复现
 
+新实验项目在启动 Compose 前，在同一个 PowerShell 会话生成隔离 PostgreSQL 口令。复用同一实验卷时需要原来的口令。
+
+```powershell
+$env:AGENT_LAB_DB_PASSWORD = python -c 'import secrets; print(secrets.token_hex(24))'
+```
+
 在仓库根目录运行 docker compose -f baseline/compose.yml up -d。管理入口只绑定 127.0.0.1:13801。运行 python baseline/check.py（需要 requests）初始化独立环境并采样。测试管理员名 baseline，随机密码位于忽略提交的 baseline/.local-password。保留此文件以复用数据库。脚本创建本地 Mock 渠道和专用令牌，核验返回内容与 usage，预热 5 次后顺序测 100 次。result.json 保存每次延迟及最近秩分位数。用 docker compose -f baseline/compose.yml stop 可停止实例并保留数据。
 
 测试覆盖本机 HTTP 客户端到网关再到 Mock 的非流式请求。串行吞吐仅供相同环境和请求负载对照。阶段内尚未验证 SSE、多实例一致性或真实 Agent 完成率。本地 Go 为 1.20.2 windows/386，源码要求 1.25.1，本次使用上游发布镜像。

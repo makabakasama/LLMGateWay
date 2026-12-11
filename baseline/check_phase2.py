@@ -24,8 +24,8 @@ OUT = Path(os.environ.get("BASELINE_OUTPUT_DIR", "baseline/.phase2"))
 REPORT = {"environment": {}, "cases": {}}
 
 
-def command(args):
-    return subprocess.check_output(args, text=True).strip()
+def command(args, *, env=None):
+    return subprocess.check_output(args, text=True, env=env).strip()
 
 
 def sql(query):
@@ -166,12 +166,13 @@ def main():
     }
     assert len(set(REPORT["environment"]["gateway_images"].values())) == 1
     assert not sql("SELECT id FROM agent_attempts LIMIT 1"), "Use a fresh Phase 2 Compose database"
+    model_dsn = f"postgres://gateway:{os.environ['AGENT_LAB_DB_PASSWORD']}@db:5432/gateway?sslmode=disable"
     REPORT["cases"]["postgres_model_idempotency"] = command([
         "docker", "run", "--rm", "--network", PROJECT + "_default",
-        "-e", "TEST_AGENT_POSTGRES_DSN=postgres://gateway:local-baseline@db:5432/gateway?sslmode=disable",
+        "-e", "TEST_AGENT_POSTGRES_DSN",
         os.environ.get("AGENT_MODEL_TEST_IMAGE", "llmgateway-phase2-model-test:local"),
         "-test.v", "-test.run", "^TestAgentBudgetPostgreSQL$",
-    ])
+    ], env={**os.environ, "TEST_AGENT_POSTGRES_DSN": model_dsn})
     print("PostgreSQL model idempotency passed", flush=True)
     with session() as admin:
         password = (OUT / ".local-password").read_text()

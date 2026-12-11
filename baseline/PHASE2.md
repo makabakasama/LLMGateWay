@@ -21,6 +21,7 @@ Phase 2.1 的周期恢复、响应头和人工对账见 [可靠性加固](PHASE2
 在仓库根目录执行以下 PowerShell 命令。每轮 Phase 2 验证使用新的 Compose 项目名和输出目录。网关端口为 13812 和 13814，Mock 端口为 13813。脚本会在测试库注入事务故障，并强制终止第二个测试网关。
 
 ```powershell
+$env:AGENT_LAB_DB_PASSWORD = python -c 'import secrets; print(secrets.token_hex(24))'
 docker build --build-arg GO_BUILDER_IMAGE=golang:1.25.1-alpine -t llmgateway-phase2:local .
 $dockerSource = Get-Content Dockerfile -Raw
 $runtimeStart = $dockerSource.IndexOf('FROM debian:')

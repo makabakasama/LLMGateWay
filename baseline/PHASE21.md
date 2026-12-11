@@ -21,6 +21,7 @@
 从仓库根目录执行以下 PowerShell。每次完整复现使用新的 Compose 项目名和输出目录，保留之前的测试数据库。PostgreSQL 故障仅注入测试库；用例会两次强制终止并重新启动测试用第二个网关。
 
 ```powershell
+$env:AGENT_LAB_DB_PASSWORD = python -c 'import secrets; print(secrets.token_hex(24))'
 docker build --build-arg GO_BUILDER_IMAGE=golang:1.25.1-alpine -t llmgateway-phase21:local .
 $src = Get-Content Dockerfile -Raw
 ($src.Substring(0, $src.IndexOf('FROM debian:')) + @'

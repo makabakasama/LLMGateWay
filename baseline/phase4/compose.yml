@@ -23,12 +23,12 @@ services:
     image: llmgateway-phase4:local
     environment:
       <<: *phase4-env
-      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent4-gateway1
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=agent4-gateway1
   gateway2:
     image: llmgateway-phase4:local
     environment:
       <<: *phase4-env
-      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent4-gateway2
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@db:5432/gateway?application_name=agent4-gateway2
   db:
     ports: ["127.0.0.1:13817:5432"]
     healthcheck:

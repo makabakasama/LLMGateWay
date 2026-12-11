@@ -1,0 +1,12 @@
+db-1  | 2026-12-11 07:13:37.011 UTC [320] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-11 07:13:37.591 UTC [509] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-11 07:13:37.793 UTC [320] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-11 07:13:40.924 UTC [320] ERROR:  phase21 injection: refusing first provider receipt
+gateway2-1  | 2026/12/11 07:13:37 [31;1m/build/model/agent_budget.go:243 [35;1mERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway2-1  | [SYS] 2026/12/11 - 07:13:37 | Agent budget recovery: Agent recovery scan updated_at: ERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | 2026/12/11 07:13:37 [31;1m/build/model/agent_budget.go:243 [35;1mERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | [ERR] 2026/12/11 - 07:13:37 | 202612110713369041297578268d9d6rQ4niiuz | Agent attempt 951e75c17df74ff467312eedc00b76e26afd56559091c48b2a1436dcae55aab7 settlement pending: ERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | 2026/12/11 07:13:37 [31;1m/build/model/agent_budget.go:243 [35;1mERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | [SYS] 2026/12/11 - 07:13:37 | Agent budget recovery: Agent recovery scan updated_at: ERROR: phase21 injection: refusing settlement update (SQLSTATE P0001)
+gateway-1   | 2026/12/11 07:13:40 [31;1m/build/model/agent_budget.go:194 [35;1mERROR: phase21 injection: refusing first provider receipt (SQLSTATE P0001)
+gateway-1   | [ERR] 2026/12/11 - 07:13:40 | 202612110713408751801588268d9d6YBIepyXS | Agent attempt c0f13f2dec255b3dd78a7c0986f2951b63ae979a915dba6f78e4e49f264437f8 receipt could not be stored; reservation retained: ERROR: phase21 injection: refusing first provider receipt (SQLSTATE P0001)

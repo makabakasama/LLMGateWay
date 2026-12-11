@@ -5,7 +5,7 @@ services:
   gateway2:
     image: ${PHASE31_SECONDARY_IMAGE:-llmgateway-phase31:b}
     environment:
-      SQL_DSN: postgres://gateway:local-baseline@commit_proxy:5432/gateway?sslmode=disable&application_name=agent21-gateway2
+      SQL_DSN: postgres://gateway:${AGENT_LAB_DB_PASSWORD:?Set an isolated lab database password}@commit_proxy:5432/gateway?sslmode=disable&application_name=agent21-gateway2
     depends_on:
       commit_proxy: {condition: service_started}
   db:

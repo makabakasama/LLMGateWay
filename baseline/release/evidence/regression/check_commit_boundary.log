@@ -1,0 +1,13 @@
+ Container agent-release-reg-ba5dfc91-gateway2-1 Killing
+ Container agent-release-reg-ba5dfc91-gateway2-1 Killed
+ Container agent-release-reg-ba5dfc91-commit_proxy-1 Running
+ Container agent-release-reg-ba5dfc91-cache-1 Running
+ Container agent-release-reg-ba5dfc91-gateway-1 Running
+ Container agent-release-reg-ba5dfc91-db-1 Running
+ Container agent-release-reg-ba5dfc91-db-1 Waiting
+ Container agent-release-reg-ba5dfc91-db-1 Healthy
+ Container agent-release-reg-ba5dfc91-gateway-1 Waiting
+ Container agent-release-reg-ba5dfc91-gateway-1 Healthy
+ Container agent-release-reg-ba5dfc91-gateway2-1 Starting
+ Container agent-release-reg-ba5dfc91-gateway2-1 Started
+Confirmed both PostgreSQL commits, zero upstream calls, replay rejection and retained UNKNOWN holds.

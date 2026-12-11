@@ -1,0 +1,1910 @@
+{
+  "postgres": "15.20 (Debian 15.20-1.pgdg13+1)",
+  "rejected": {
+    "omitted_task": {
+      "task": null,
+      "request_id": "57bb88bb-cc26-4ab3-90d5-180b10179616",
+      "node": 1,
+      "status": 400,
+      "error": "agent_task_required",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "omitted_uuid": {
+      "task": "repair",
+      "request_id": null,
+      "node": 1,
+      "status": 400,
+      "error": "invalid_agent_request",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "bad_uuid": {
+      "task": "repair",
+      "request_id": "not-a-uuid",
+      "node": 1,
+      "status": 400,
+      "error": "invalid_agent_request",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "unregistered_task": {
+      "task": "other-task",
+      "request_id": "57bb88bb-cc26-4ab3-90d5-180b10179616",
+      "node": 1,
+      "status": 403,
+      "error": "agent_task_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "unbudgeted_task": {
+      "task": "unbudgeted",
+      "request_id": "57bb88bb-cc26-4ab3-90d5-180b10179616",
+      "node": 1,
+      "status": 403,
+      "error": "agent_task_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "other_token": {
+      "task": "repair",
+      "request_id": "57bb88bb-cc26-4ab3-90d5-180b10179616",
+      "node": 1,
+      "status": 403,
+      "error": "agent_task_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "streaming": {
+      "task": "repair",
+      "request_id": "57bb88bb-cc26-4ab3-90d5-180b10179616",
+      "node": 1,
+      "status": 400,
+      "error": "invalid_agent_request",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/v1/models": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/v1/embeddings": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/v1/responses": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/v1/messages": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/v1beta/models/gpt-4o-mini:generateContent": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/v1/videos": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    },
+    "/suno/submit/music": {
+      "task": null,
+      "request_id": null,
+      "node": 1,
+      "status": 403,
+      "error": "agent_endpoint_forbidden",
+      "echo": null,
+      "attempt_id": null,
+      "budget_status": null,
+      "usage_source": null,
+      "provider_tokens": null,
+      "body_usage": null
+    }
+  },
+  "replay": {
+    "http": [
+      {
+        "task": "replay",
+        "request_id": "fe6b79c1-8480-44fa-98fe-6647788377f0",
+        "node": 1,
+        "status": 200,
+        "error": null,
+        "echo": "fe6b79c1-8480-44fa-98fe-6647788377f0",
+        "attempt_id": "393bd8b6ed4c937ed2b26f970eba069ad645f2160baede8db534ffdff292c62d",
+        "budget_status": "settled",
+        "usage_source": "provider",
+        "provider_tokens": "10",
+        "body_usage": {
+          "prompt_tokens": 8,
+          "completion_tokens": 2,
+          "total_tokens": 10
+        }
+      },
+      {
+        "task": "replay",
+        "request_id": "fe6b79c1-8480-44fa-98fe-6647788377f0",
+        "node": 2,
+        "status": 409,
+        "error": "agent_attempt_conflict",
+        "echo": "fe6b79c1-8480-44fa-98fe-6647788377f0",
+        "attempt_id": null,
+        "budget_status": null,
+        "usage_source": null,
+        "provider_tokens": null,
+        "body_usage": null
+      }
+    ],
+    "ledger": {
+      "task": {
+        "id": "replay",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 10,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "393bd8b6ed4c937ed2b26f970eba069ad645f2160baede8db534ffdff292c62d",
+          "state": "SETTLED",
+          "task_id": "replay",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:15:32.489546+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:15:32.620931+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:15:32.489546+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 265,
+          "estimated_tokens": 139
+        }
+      ]
+    }
+  },
+  "shared_budget_race": {
+    "http": [
+      {
+        "task": "shared-race",
+        "request_id": "e0f786ae-189e-4f92-8352-65f34bc97712",
+        "node": 1,
+        "status": 429,
+        "error": "agent_budget_exhausted",
+        "echo": "e0f786ae-189e-4f92-8352-65f34bc97712",
+        "attempt_id": null,
+        "budget_status": null,
+        "usage_source": null,
+        "provider_tokens": null,
+        "body_usage": null
+      },
+      {
+        "task": "shared-race",
+        "request_id": "ca17d5b4-602a-4c61-91f6-a8b77ab9499b",
+        "node": 2,
+        "status": 200,
+        "error": null,
+        "echo": "ca17d5b4-602a-4c61-91f6-a8b77ab9499b",
+        "attempt_id": "d770fbdad8090b2d46ebd80225ac7e31a25011442145b1c6ca2f044a19bef60d",
+        "budget_status": "settled",
+        "usage_source": "provider",
+        "provider_tokens": "100000",
+        "body_usage": {
+          "prompt_tokens": 99998,
+          "completion_tokens": 2,
+          "total_tokens": 100000
+        }
+      }
+    ],
+    "ledger": {
+      "task": {
+        "id": "shared-race",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 100000,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "d770fbdad8090b2d46ebd80225ac7e31a25011442145b1c6ca2f044a19bef60d",
+          "state": "SETTLED",
+          "task_id": "shared-race",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:15:33.097354+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:15:33.930338+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 100000,
+          "dispatched_at": "2026-12-11T07:15:33.097354+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 99998, \"completion_tokens\": 2, \"total_tokens\": 100000}",
+          "reserved_tokens": 100000,
+          "estimated_tokens": 157
+        }
+      ]
+    }
+  },
+  "usage_spoof_rejected": {
+    "http": {
+      "task": "missing-usage",
+      "request_id": "c1898304-b56c-4433-ba58-2e49ce0e54c0",
+      "node": 1,
+      "status": 200,
+      "error": null,
+      "echo": "c1898304-b56c-4433-ba58-2e49ce0e54c0",
+      "attempt_id": "e5187f51d7c202b818edad2a8c43fc9ab5512062479ca3127737cca940cfcd4a",
+      "budget_status": "unknown",
+      "usage_source": "estimated",
+      "provider_tokens": null,
+      "body_usage": {
+        "prompt_tokens": 14,
+        "completion_tokens": 2,
+        "total_tokens": 16,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 0,
+          "audio_tokens": 0,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "text_tokens": 0,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "input_tokens_details": null,
+        "claude_cache_creation_5_m_tokens": 0,
+        "claude_cache_creation_1_h_tokens": 0
+      }
+    },
+    "ledger": {
+      "task": {
+        "id": "missing-usage",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 272,
+        "over_budget": false,
+        "used_tokens": 0,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "e5187f51d7c202b818edad2a8c43fc9ab5512062479ca3127737cca940cfcd4a",
+          "state": "UNKNOWN",
+          "task_id": "missing-usage",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:15:34.397357+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:15:34.443859+00:00",
+          "usage_source": "estimated",
+          "actual_tokens": null,
+          "dispatched_at": "2026-12-11T07:15:34.397357+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "",
+          "reserved_tokens": 272,
+          "estimated_tokens": 146
+        }
+      ]
+    }
+  },
+  "timeout": {
+    "http": [
+      {
+        "task": "timeout",
+        "request_id": "a3174cd0-74b2-4bba-bf5a-f17b6d18370f",
+        "node": 1,
+        "status": null,
+        "error": "client_timeout"
+      },
+      {
+        "task": "timeout",
+        "request_id": "a3174cd0-74b2-4bba-bf5a-f17b6d18370f",
+        "node": 2,
+        "status": 409,
+        "error": "agent_attempt_conflict",
+        "echo": "a3174cd0-74b2-4bba-bf5a-f17b6d18370f",
+        "attempt_id": null,
+        "budget_status": null,
+        "usage_source": null,
+        "provider_tokens": null,
+        "body_usage": null
+      }
+    ],
+    "ledger": {
+      "task": {
+        "id": "timeout",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 100000,
+        "over_budget": false,
+        "used_tokens": 0,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "06986f65e1e77dc5fea7da75eef2ffabb14b86b0ec0c2228f4a77dda4596812c",
+          "state": "UNKNOWN",
+          "task_id": "timeout",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:15:34.903134+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:15:35.906758+00:00",
+          "usage_source": "unknown",
+          "actual_tokens": null,
+          "dispatched_at": "2026-12-11T07:15:34.903134+00:00",
+          "overage_tokens": 0,
+          "provider_usage": null,
+          "reserved_tokens": 100000,
+          "estimated_tokens": null
+        }
+      ]
+    }
+  },
+  "recovery": {
+    "http": {
+      "task": "recovery",
+      "request_id": "4dc0aade-80b2-42e3-b758-73e578dd60d1",
+      "node": 2,
+      "status": 200,
+      "error": null,
+      "echo": "4dc0aade-80b2-42e3-b758-73e578dd60d1",
+      "attempt_id": "2955e1f44970e448fe4fd07dda98ea480698858bbad5dc7678e2e93ed20768c4",
+      "budget_status": "pending_settlement",
+      "usage_source": "provider",
+      "provider_tokens": "10",
+      "body_usage": {
+        "prompt_tokens": 8,
+        "completion_tokens": 2,
+        "total_tokens": 10
+      }
+    },
+    "pending": {
+      "task": {
+        "id": "recovery",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 267,
+        "over_budget": false,
+        "used_tokens": 0,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "2955e1f44970e448fe4fd07dda98ea480698858bbad5dc7678e2e93ed20768c4",
+          "state": "DISPATCHED",
+          "task_id": "recovery",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:15:36.847359+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:15:36.88943+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:15:36.847359+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 267,
+          "estimated_tokens": 141
+        }
+      ]
+    },
+    "settled": {
+      "task": {
+        "id": "recovery",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 10,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "2955e1f44970e448fe4fd07dda98ea480698858bbad5dc7678e2e93ed20768c4",
+          "state": "SETTLED",
+          "task_id": "recovery",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:15:36.847359+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:15:37.938768+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:15:36.847359+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 267,
+          "estimated_tokens": 141
+        }
+      ]
+    }
+  },
+  "worker_ledger": {
+    "repair": {
+      "task": {
+        "id": "repair",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 50,
+        "budget_tokens": 500000
+      },
+      "attempts": [
+        {
+          "id": "c49c4ddf51c3a624d04ee96d88f31c7d818da3ff35de664822852e618d2023dc",
+          "state": "SETTLED",
+          "task_id": "repair",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:01.002878+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:01.128483+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:01.002878+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 16287,
+          "estimated_tokens": 15265
+        },
+        {
+          "id": "6ccbf50fb3e638fcd2c4746ba2166162bec39573c1e8b19dba38391480a7eb84",
+          "state": "SETTLED",
+          "task_id": "repair",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:09.424049+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:09.538029+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:09.424049+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 32068,
+          "estimated_tokens": 31046
+        },
+        {
+          "id": "ca3a403f001e516bccf60a520fd9a4dd8f02bb425ff33385a20514cf05cbe82f",
+          "state": "SETTLED",
+          "task_id": "repair",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:13.300763+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:13.686247+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:13.300763+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 33002,
+          "estimated_tokens": 31980
+        },
+        {
+          "id": "3042aa37e947d37fe716e5f0ef8cce5e117919426f4fba4b158a177790a94ad4",
+          "state": "SETTLED",
+          "task_id": "repair",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:16.725097+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:16.886026+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:16.725097+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 33045,
+          "estimated_tokens": 32023
+        },
+        {
+          "id": "586260a41dc9a868c8184960f0779b81e7f1408aa87d817694b9d13127f0ec5c",
+          "state": "SETTLED",
+          "task_id": "repair",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:23.53835+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:23.843503+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:23.53835+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 41170,
+          "estimated_tokens": 40148
+        }
+      ]
+    },
+    "parallel-a": {
+      "task": {
+        "id": "parallel-a",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 10,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "ff71ca93a518312121f39a5eb820fb8e5e643f08e776e06699005ae8d17ec330",
+          "state": "SETTLED",
+          "task_id": "parallel-a",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:00.826279+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:01.099408+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:00.826279+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 12698,
+          "estimated_tokens": 11676
+        }
+      ]
+    },
+    "parallel-b": {
+      "task": {
+        "id": "parallel-b",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 10,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "c58cb563b7256a7169bdf130e4173a15ff1994e751d54adb3199cd2feff82e22",
+          "state": "SETTLED",
+          "task_id": "parallel-b",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:00.930378+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:01.099317+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:00.930378+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 12698,
+          "estimated_tokens": 11676
+        }
+      ]
+    },
+    "shared-a": {
+      "task": {
+        "id": "shared-worker",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 20,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "ac70756503b8fe44ecd55d964cde9853f63f2e2ddd64ffa1cfc026e8f0a85536",
+          "state": "SETTLED",
+          "task_id": "shared-worker",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:09.044167+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:09.56782+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:09.044167+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 12696,
+          "estimated_tokens": 11674
+        },
+        {
+          "id": "62cae146968f23672b9ba83eb0314feedf1503c82bafa1351ecf55ded1c64a65",
+          "state": "SETTLED",
+          "task_id": "shared-worker",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:09.34688+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:09.502347+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:09.34688+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 12696,
+          "estimated_tokens": 11674
+        }
+      ]
+    },
+    "shared-b": {
+      "task": {
+        "id": "shared-worker",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 20,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "ac70756503b8fe44ecd55d964cde9853f63f2e2ddd64ffa1cfc026e8f0a85536",
+          "state": "SETTLED",
+          "task_id": "shared-worker",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:09.044167+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:09.56782+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:09.044167+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 12696,
+          "estimated_tokens": 11674
+        },
+        {
+          "id": "62cae146968f23672b9ba83eb0314feedf1503c82bafa1351ecf55ded1c64a65",
+          "state": "SETTLED",
+          "task_id": "shared-worker",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:09.34688+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:09.502347+00:00",
+          "usage_source": "provider",
+          "actual_tokens": 10,
+          "dispatched_at": "2026-12-11T07:16:09.34688+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "{\"prompt_tokens\": 8, \"completion_tokens\": 2, \"total_tokens\": 10}",
+          "reserved_tokens": 12696,
+          "estimated_tokens": 11674
+        }
+      ]
+    },
+    "empty-budget": {
+      "task": {
+        "id": "empty-budget",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 0,
+        "over_budget": false,
+        "used_tokens": 0,
+        "budget_tokens": 1
+      },
+      "attempts": []
+    },
+    "missing-usage-worker": {
+      "task": {
+        "id": "missing-usage-worker",
+        "user_id": 1,
+        "token_id": 40,
+        "held_tokens": 12708,
+        "over_budget": false,
+        "used_tokens": 0,
+        "budget_tokens": 100000
+      },
+      "attempts": [
+        {
+          "id": "f12b08683c2ff94a7fe3948177575c9dc6983d744349ee4aabf443671bad4d02",
+          "state": "UNKNOWN",
+          "task_id": "missing-usage-worker",
+          "channel_id": 1,
+          "created_at": "2026-12-11T07:16:19.756673+00:00",
+          "model_name": "gpt-4o-mini",
+          "updated_at": "2026-12-11T07:16:19.920326+00:00",
+          "usage_source": "estimated",
+          "actual_tokens": null,
+          "dispatched_at": "2026-12-11T07:16:19.756673+00:00",
+          "overage_tokens": 0,
+          "provider_usage": "",
+          "reserved_tokens": 12708,
+          "estimated_tokens": 11684
+        }
+      ]
+    }
+  },
+  "mock": {
+    "counts": {
+      "ordinary": 106,
+      "replay": 1,
+      "shared-race": 1,
+      "missing-usage": 1,
+      "timeout": 1,
+      "recovery": 1,
+      "parallel-a": 1,
+      "parallel-b": 1,
+      "repair": 5,
+      "shared-a": 1,
+      "shared-b": 1,
+      "missing-usage-worker": 1
+    },
+    "calls": [
+      {
+        "case": "ordinary",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973305.2107592,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973305.2107704
+      },
+      {
+        "case": "ordinary",
+        "call": 2,
+        "model": "gpt-4o-mini",
+        "started": 1796973305.4739642,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973305.4739733
+      },
+      {
+        "case": "ordinary",
+        "call": 3,
+        "model": "gpt-4o-mini",
+        "started": 1796973305.7068872,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973305.706896
+      },
+      {
+        "case": "ordinary",
+        "call": 4,
+        "model": "gpt-4o-mini",
+        "started": 1796973305.9408607,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973305.9408734
+      },
+      {
+        "case": "ordinary",
+        "call": 5,
+        "model": "gpt-4o-mini",
+        "started": 1796973306.1655364,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973306.165546
+      },
+      {
+        "case": "ordinary",
+        "call": 6,
+        "model": "gpt-4o-mini",
+        "started": 1796973306.3993666,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973306.3993835
+      },
+      {
+        "case": "ordinary",
+        "call": 7,
+        "model": "gpt-4o-mini",
+        "started": 1796973306.5733428,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973306.5733535
+      },
+      {
+        "case": "ordinary",
+        "call": 8,
+        "model": "gpt-4o-mini",
+        "started": 1796973306.798662,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973306.7986732
+      },
+      {
+        "case": "ordinary",
+        "call": 9,
+        "model": "gpt-4o-mini",
+        "started": 1796973306.973495,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973306.9735036
+      },
+      {
+        "case": "ordinary",
+        "call": 10,
+        "model": "gpt-4o-mini",
+        "started": 1796973307.2127218,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973307.2127366
+      },
+      {
+        "case": "ordinary",
+        "call": 11,
+        "model": "gpt-4o-mini",
+        "started": 1796973307.38958,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973307.3895895
+      },
+      {
+        "case": "ordinary",
+        "call": 12,
+        "model": "gpt-4o-mini",
+        "started": 1796973307.6408765,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973307.6408918
+      },
+      {
+        "case": "ordinary",
+        "call": 13,
+        "model": "gpt-4o-mini",
+        "started": 1796973307.8778644,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973307.8778787
+      },
+      {
+        "case": "ordinary",
+        "call": 14,
+        "model": "gpt-4o-mini",
+        "started": 1796973308.107066,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973308.1070766
+      },
+      {
+        "case": "ordinary",
+        "call": 15,
+        "model": "gpt-4o-mini",
+        "started": 1796973308.4282188,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973308.4282355
+      },
+      {
+        "case": "ordinary",
+        "call": 16,
+        "model": "gpt-4o-mini",
+        "started": 1796973308.6480892,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973308.648098
+      },
+      {
+        "case": "ordinary",
+        "call": 17,
+        "model": "gpt-4o-mini",
+        "started": 1796973308.873934,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973308.8739436
+      },
+      {
+        "case": "ordinary",
+        "call": 18,
+        "model": "gpt-4o-mini",
+        "started": 1796973309.0983455,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973309.0983572
+      },
+      {
+        "case": "ordinary",
+        "call": 19,
+        "model": "gpt-4o-mini",
+        "started": 1796973309.2733684,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973309.273377
+      },
+      {
+        "case": "ordinary",
+        "call": 20,
+        "model": "gpt-4o-mini",
+        "started": 1796973309.4989512,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973309.4989605
+      },
+      {
+        "case": "ordinary",
+        "call": 21,
+        "model": "gpt-4o-mini",
+        "started": 1796973309.733588,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973309.7336016
+      },
+      {
+        "case": "ordinary",
+        "call": 22,
+        "model": "gpt-4o-mini",
+        "started": 1796973310.1087594,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973310.1087682
+      },
+      {
+        "case": "ordinary",
+        "call": 23,
+        "model": "gpt-4o-mini",
+        "started": 1796973310.3595583,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973310.3595707
+      },
+      {
+        "case": "ordinary",
+        "call": 24,
+        "model": "gpt-4o-mini",
+        "started": 1796973310.5822914,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973310.5823007
+      },
+      {
+        "case": "ordinary",
+        "call": 25,
+        "model": "gpt-4o-mini",
+        "started": 1796973310.7567406,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973310.7567503
+      },
+      {
+        "case": "ordinary",
+        "call": 26,
+        "model": "gpt-4o-mini",
+        "started": 1796973311.001845,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973311.0018587
+      },
+      {
+        "case": "ordinary",
+        "call": 27,
+        "model": "gpt-4o-mini",
+        "started": 1796973311.253907,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973311.2539244
+      },
+      {
+        "case": "ordinary",
+        "call": 28,
+        "model": "gpt-4o-mini",
+        "started": 1796973311.4981139,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973311.4981227
+      },
+      {
+        "case": "ordinary",
+        "call": 29,
+        "model": "gpt-4o-mini",
+        "started": 1796973311.7507164,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973311.75074
+      },
+      {
+        "case": "ordinary",
+        "call": 30,
+        "model": "gpt-4o-mini",
+        "started": 1796973311.9861188,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973311.9861386
+      },
+      {
+        "case": "ordinary",
+        "call": 31,
+        "model": "gpt-4o-mini",
+        "started": 1796973312.1888733,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973312.1888962
+      },
+      {
+        "case": "ordinary",
+        "call": 32,
+        "model": "gpt-4o-mini",
+        "started": 1796973312.4104297,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973312.4104445
+      },
+      {
+        "case": "ordinary",
+        "call": 33,
+        "model": "gpt-4o-mini",
+        "started": 1796973312.8676662,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973312.86768
+      },
+      {
+        "case": "ordinary",
+        "call": 34,
+        "model": "gpt-4o-mini",
+        "started": 1796973313.2786198,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973313.2786329
+      },
+      {
+        "case": "ordinary",
+        "call": 35,
+        "model": "gpt-4o-mini",
+        "started": 1796973313.5232353,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973313.5232477
+      },
+      {
+        "case": "ordinary",
+        "call": 36,
+        "model": "gpt-4o-mini",
+        "started": 1796973313.762329,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973313.76235
+      },
+      {
+        "case": "ordinary",
+        "call": 37,
+        "model": "gpt-4o-mini",
+        "started": 1796973314.0617154,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973314.0617378
+      },
+      {
+        "case": "ordinary",
+        "call": 38,
+        "model": "gpt-4o-mini",
+        "started": 1796973314.3151433,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973314.3151526
+      },
+      {
+        "case": "ordinary",
+        "call": 39,
+        "model": "gpt-4o-mini",
+        "started": 1796973314.5404875,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973314.5404966
+      },
+      {
+        "case": "ordinary",
+        "call": 40,
+        "model": "gpt-4o-mini",
+        "started": 1796973314.7735217,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973314.7735357
+      },
+      {
+        "case": "ordinary",
+        "call": 41,
+        "model": "gpt-4o-mini",
+        "started": 1796973315.0216968,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973315.0217645
+      },
+      {
+        "case": "ordinary",
+        "call": 42,
+        "model": "gpt-4o-mini",
+        "started": 1796973315.297821,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973315.2978292
+      },
+      {
+        "case": "ordinary",
+        "call": 43,
+        "model": "gpt-4o-mini",
+        "started": 1796973315.5376747,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973315.5376902
+      },
+      {
+        "case": "ordinary",
+        "call": 44,
+        "model": "gpt-4o-mini",
+        "started": 1796973315.8567398,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973315.8567545
+      },
+      {
+        "case": "ordinary",
+        "call": 45,
+        "model": "gpt-4o-mini",
+        "started": 1796973316.031915,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973316.0319247
+      },
+      {
+        "case": "ordinary",
+        "call": 46,
+        "model": "gpt-4o-mini",
+        "started": 1796973316.2813654,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973316.281374
+      },
+      {
+        "case": "ordinary",
+        "call": 47,
+        "model": "gpt-4o-mini",
+        "started": 1796973316.5227113,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973316.5227194
+      },
+      {
+        "case": "ordinary",
+        "call": 48,
+        "model": "gpt-4o-mini",
+        "started": 1796973316.7180903,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973316.7181036
+      },
+      {
+        "case": "ordinary",
+        "call": 49,
+        "model": "gpt-4o-mini",
+        "started": 1796973316.9659832,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973316.966
+      },
+      {
+        "case": "ordinary",
+        "call": 50,
+        "model": "gpt-4o-mini",
+        "started": 1796973317.211057,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973317.2110722
+      },
+      {
+        "case": "ordinary",
+        "call": 51,
+        "model": "gpt-4o-mini",
+        "started": 1796973317.426257,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973317.42627
+      },
+      {
+        "case": "ordinary",
+        "call": 52,
+        "model": "gpt-4o-mini",
+        "started": 1796973317.6560297,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973317.6560388
+      },
+      {
+        "case": "ordinary",
+        "call": 53,
+        "model": "gpt-4o-mini",
+        "started": 1796973317.8569837,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973317.8569927
+      },
+      {
+        "case": "ordinary",
+        "call": 54,
+        "model": "gpt-4o-mini",
+        "started": 1796973318.0363371,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973318.036378
+      },
+      {
+        "case": "ordinary",
+        "call": 55,
+        "model": "gpt-4o-mini",
+        "started": 1796973318.2812169,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973318.2812262
+      },
+      {
+        "case": "ordinary",
+        "call": 56,
+        "model": "gpt-4o-mini",
+        "started": 1796973318.5141058,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973318.5141144
+      },
+      {
+        "case": "ordinary",
+        "call": 57,
+        "model": "gpt-4o-mini",
+        "started": 1796973318.7489972,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973318.7490058
+      },
+      {
+        "case": "ordinary",
+        "call": 58,
+        "model": "gpt-4o-mini",
+        "started": 1796973318.935253,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973318.9353313
+      },
+      {
+        "case": "ordinary",
+        "call": 59,
+        "model": "gpt-4o-mini",
+        "started": 1796973319.140936,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973319.1409466
+      },
+      {
+        "case": "ordinary",
+        "call": 60,
+        "model": "gpt-4o-mini",
+        "started": 1796973319.3155453,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973319.3155575
+      },
+      {
+        "case": "ordinary",
+        "call": 61,
+        "model": "gpt-4o-mini",
+        "started": 1796973319.5850933,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973319.5851076
+      },
+      {
+        "case": "ordinary",
+        "call": 62,
+        "model": "gpt-4o-mini",
+        "started": 1796973319.8280804,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973319.8280966
+      },
+      {
+        "case": "ordinary",
+        "call": 63,
+        "model": "gpt-4o-mini",
+        "started": 1796973320.066905,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973320.066918
+      },
+      {
+        "case": "ordinary",
+        "call": 64,
+        "model": "gpt-4o-mini",
+        "started": 1796973320.3179579,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973320.3179722
+      },
+      {
+        "case": "ordinary",
+        "call": 65,
+        "model": "gpt-4o-mini",
+        "started": 1796973320.5566478,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973320.5566583
+      },
+      {
+        "case": "ordinary",
+        "call": 66,
+        "model": "gpt-4o-mini",
+        "started": 1796973320.784509,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973320.7845223
+      },
+      {
+        "case": "ordinary",
+        "call": 67,
+        "model": "gpt-4o-mini",
+        "started": 1796973320.96895,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973320.9689834
+      },
+      {
+        "case": "ordinary",
+        "call": 68,
+        "model": "gpt-4o-mini",
+        "started": 1796973321.2269263,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973321.2269425
+      },
+      {
+        "case": "ordinary",
+        "call": 69,
+        "model": "gpt-4o-mini",
+        "started": 1796973321.4791474,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973321.4791632
+      },
+      {
+        "case": "ordinary",
+        "call": 70,
+        "model": "gpt-4o-mini",
+        "started": 1796973321.7184079,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973321.7184181
+      },
+      {
+        "case": "ordinary",
+        "call": 71,
+        "model": "gpt-4o-mini",
+        "started": 1796973321.948283,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973321.9482932
+      },
+      {
+        "case": "ordinary",
+        "call": 72,
+        "model": "gpt-4o-mini",
+        "started": 1796973322.1812224,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973322.1812308
+      },
+      {
+        "case": "ordinary",
+        "call": 73,
+        "model": "gpt-4o-mini",
+        "started": 1796973322.366961,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973322.3669744
+      },
+      {
+        "case": "ordinary",
+        "call": 74,
+        "model": "gpt-4o-mini",
+        "started": 1796973322.5936165,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973322.5936353
+      },
+      {
+        "case": "ordinary",
+        "call": 75,
+        "model": "gpt-4o-mini",
+        "started": 1796973322.8278484,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973322.8278627
+      },
+      {
+        "case": "ordinary",
+        "call": 76,
+        "model": "gpt-4o-mini",
+        "started": 1796973323.0790539,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973323.0790734
+      },
+      {
+        "case": "ordinary",
+        "call": 77,
+        "model": "gpt-4o-mini",
+        "started": 1796973323.3070347,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973323.307048
+      },
+      {
+        "case": "ordinary",
+        "call": 78,
+        "model": "gpt-4o-mini",
+        "started": 1796973323.539961,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973323.5399702
+      },
+      {
+        "case": "ordinary",
+        "call": 79,
+        "model": "gpt-4o-mini",
+        "started": 1796973323.782054,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973323.78207
+      },
+      {
+        "case": "ordinary",
+        "call": 80,
+        "model": "gpt-4o-mini",
+        "started": 1796973323.9576924,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973323.9577036
+      },
+      {
+        "case": "ordinary",
+        "call": 81,
+        "model": "gpt-4o-mini",
+        "started": 1796973324.2009623,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973324.2009773
+      },
+      {
+        "case": "ordinary",
+        "call": 82,
+        "model": "gpt-4o-mini",
+        "started": 1796973324.447218,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973324.4472263
+      },
+      {
+        "case": "ordinary",
+        "call": 83,
+        "model": "gpt-4o-mini",
+        "started": 1796973324.710735,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973324.7107515
+      },
+      {
+        "case": "ordinary",
+        "call": 84,
+        "model": "gpt-4o-mini",
+        "started": 1796973324.9724605,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973324.9724696
+      },
+      {
+        "case": "ordinary",
+        "call": 85,
+        "model": "gpt-4o-mini",
+        "started": 1796973325.4431736,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973325.4431875
+      },
+      {
+        "case": "ordinary",
+        "call": 86,
+        "model": "gpt-4o-mini",
+        "started": 1796973325.89722,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973325.8972282
+      },
+      {
+        "case": "ordinary",
+        "call": 87,
+        "model": "gpt-4o-mini",
+        "started": 1796973326.1122153,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973326.1122427
+      },
+      {
+        "case": "ordinary",
+        "call": 88,
+        "model": "gpt-4o-mini",
+        "started": 1796973326.361028,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973326.361044
+      },
+      {
+        "case": "ordinary",
+        "call": 89,
+        "model": "gpt-4o-mini",
+        "started": 1796973326.5815244,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973326.581537
+      },
+      {
+        "case": "ordinary",
+        "call": 90,
+        "model": "gpt-4o-mini",
+        "started": 1796973326.8002985,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973326.800311
+      },
+      {
+        "case": "ordinary",
+        "call": 91,
+        "model": "gpt-4o-mini",
+        "started": 1796973327.021842,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973327.0218515
+      },
+      {
+        "case": "ordinary",
+        "call": 92,
+        "model": "gpt-4o-mini",
+        "started": 1796973327.244009,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973327.244024
+      },
+      {
+        "case": "ordinary",
+        "call": 93,
+        "model": "gpt-4o-mini",
+        "started": 1796973327.417736,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973327.417751
+      },
+      {
+        "case": "ordinary",
+        "call": 94,
+        "model": "gpt-4o-mini",
+        "started": 1796973327.6423712,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973327.6423852
+      },
+      {
+        "case": "ordinary",
+        "call": 95,
+        "model": "gpt-4o-mini",
+        "started": 1796973327.8690221,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973327.8690517
+      },
+      {
+        "case": "ordinary",
+        "call": 96,
+        "model": "gpt-4o-mini",
+        "started": 1796973328.2221522,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973328.2221608
+      },
+      {
+        "case": "ordinary",
+        "call": 97,
+        "model": "gpt-4o-mini",
+        "started": 1796973328.4587536,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973328.458768
+      },
+      {
+        "case": "ordinary",
+        "call": 98,
+        "model": "gpt-4o-mini",
+        "started": 1796973328.6729057,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973328.6729147
+      },
+      {
+        "case": "ordinary",
+        "call": 99,
+        "model": "gpt-4o-mini",
+        "started": 1796973328.8437216,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973328.8437376
+      },
+      {
+        "case": "ordinary",
+        "call": 100,
+        "model": "gpt-4o-mini",
+        "started": 1796973329.063545,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973329.0635538
+      },
+      {
+        "case": "ordinary",
+        "call": 101,
+        "model": "gpt-4o-mini",
+        "started": 1796973329.2804675,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973329.2804782
+      },
+      {
+        "case": "ordinary",
+        "call": 102,
+        "model": "gpt-4o-mini",
+        "started": 1796973329.498655,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973329.4986653
+      },
+      {
+        "case": "ordinary",
+        "call": 103,
+        "model": "gpt-4o-mini",
+        "started": 1796973329.722921,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973329.722933
+      },
+      {
+        "case": "ordinary",
+        "call": 104,
+        "model": "gpt-4o-mini",
+        "started": 1796973329.9401662,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973329.9401836
+      },
+      {
+        "case": "ordinary",
+        "call": 105,
+        "model": "gpt-4o-mini",
+        "started": 1796973330.161133,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973330.1611483
+      },
+      {
+        "case": "ordinary",
+        "call": 106,
+        "model": "gpt-4o-mini",
+        "started": 1796973330.3856945,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973330.3857124
+      },
+      {
+        "case": "replay",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973332.5827386,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973332.5827618
+      },
+      {
+        "case": "shared-race",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973333.1382098,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973333.838555
+      },
+      {
+        "case": "missing-usage",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973334.4409554,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973334.440984
+      },
+      {
+        "case": "timeout",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973334.946251,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973343.9464564
+      },
+      {
+        "case": "recovery",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973336.8879747,
+        "task_header_received": false,
+        "request_header_received": false,
+        "finished": 1796973336.887987
+      },
+      {
+        "case": "parallel-a",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973360.9448671,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "finish",
+        "finished": 1796973361.0287302
+      },
+      {
+        "case": "parallel-b",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973361.0284667,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "finish",
+        "finished": 1796973361.0285475
+      },
+      {
+        "case": "repair",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973361.0621765,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "run_tests",
+        "finished": 1796973361.0622187
+      },
+      {
+        "case": "shared-a",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973369.186686,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "finish",
+        "finished": 1796973369.4285727
+      },
+      {
+        "case": "shared-b",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973369.428276,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "finish",
+        "finished": 1796973369.4283745
+      },
+      {
+        "case": "repair",
+        "call": 2,
+        "model": "gpt-4o-mini",
+        "started": 1796973369.4689472,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "read_file",
+        "finished": 1796973369.4690742
+      },
+      {
+        "case": "repair",
+        "call": 3,
+        "model": "gpt-4o-mini",
+        "started": 1796973373.521425,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "replace_lines",
+        "finished": 1796973373.5216737
+      },
+      {
+        "case": "repair",
+        "call": 4,
+        "model": "gpt-4o-mini",
+        "started": 1796973376.8478582,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "run_tests",
+        "finished": 1796973376.8484075
+      },
+      {
+        "case": "missing-usage-worker",
+        "call": 1,
+        "model": "gpt-4o-mini",
+        "started": 1796973379.9184792,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "finish",
+        "finished": 1796973379.9185147
+      },
+      {
+        "case": "repair",
+        "call": 5,
+        "model": "gpt-4o-mini",
+        "started": 1796973383.6857986,
+        "task_header_received": false,
+        "request_header_received": false,
+        "tool": "finish",
+        "finished": 1796973383.6860712
+      }
+    ]
+  },
+  "passed": true
+}

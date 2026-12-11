@@ -1,0 +1,207 @@
+{
+  "gateway_before": {
+    "release": {
+      "ref": "89464a495",
+      "paths": 468,
+      "expanded_gzip": 302,
+      "findings": [
+        {
+          "path": "baseline/check_phase2.py",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/compose.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/compose.yml",
+          "kind": "literal_postgres_password"
+        },
+        {
+          "path": "baseline/images.lock.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/images.lock.yml",
+          "kind": "literal_postgres_password"
+        },
+        {
+          "path": "baseline/phase2.compose.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/phase21.compose.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/phase3/compose.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/phase3/compose.yml",
+          "kind": "literal_postgres_password"
+        },
+        {
+          "path": "baseline/phase3/observe.py",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/phase31/regression.compose.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/phase4/compose.yml",
+          "kind": "database_uri_password"
+        },
+        {
+          "path": "baseline/phase4/verify_gateway.py",
+          "kind": "database_uri_password"
+        }
+      ]
+    },
+    "history": [
+      {
+        "ref": "72b5edbf452e033fe56e3ea10f947a888cf63261",
+        "paths": 8,
+        "expanded_gzip": 0,
+        "findings": [
+          {
+            "path": "baseline/compose.yml",
+            "kind": "database_uri_password"
+          },
+          {
+            "path": "baseline/compose.yml",
+            "kind": "literal_postgres_password"
+          },
+          {
+            "path": "baseline/images.lock.yml",
+            "kind": "database_uri_password"
+          },
+          {
+            "path": "baseline/images.lock.yml",
+            "kind": "literal_postgres_password"
+          }
+        ]
+      },
+      {
+        "ref": "2fc6e20b5d7d95c2176ca0a745e4f38a3c463efa",
+        "paths": 17,
+        "expanded_gzip": 0,
+        "findings": []
+      },
+      {
+        "ref": "4af33de44812d83218368e5bf10efa7f9668dc47",
+        "paths": 30,
+        "expanded_gzip": 0,
+        "findings": [
+          {
+            "path": "baseline/check_phase2.py",
+            "kind": "database_uri_password"
+          },
+          {
+            "path": "baseline/phase2.compose.yml",
+            "kind": "database_uri_password"
+          }
+        ]
+      },
+      {
+        "ref": "377b2b4d44ff1df97a9eb2de3b096bb11bc3871d",
+        "paths": 46,
+        "expanded_gzip": 0,
+        "findings": [
+          {
+            "path": "baseline/phase21.compose.yml",
+            "kind": "database_uri_password"
+          }
+        ]
+      },
+      {
+        "ref": "b34ecdd25f526269a5ffbf125c88a99076bbd407",
+        "paths": 266,
+        "expanded_gzip": 170,
+        "findings": [
+          {
+            "path": "baseline/phase3/compose.yml",
+            "kind": "database_uri_password"
+          },
+          {
+            "path": "baseline/phase3/compose.yml",
+            "kind": "literal_postgres_password"
+          },
+          {
+            "path": "baseline/phase3/observe.py",
+            "kind": "database_uri_password"
+          }
+        ]
+      },
+      {
+        "ref": "e5444311a1b27a0e4125144f11d04e8b427632fe",
+        "paths": 439,
+        "expanded_gzip": 302,
+        "findings": [
+          {
+            "path": "baseline/phase31/regression.compose.yml",
+            "kind": "database_uri_password"
+          }
+        ]
+      },
+      {
+        "ref": "89464a495556bdac5c3cfdc7d392f233616458b5",
+        "paths": 468,
+        "expanded_gzip": 302,
+        "findings": [
+          {
+            "path": "baseline/phase4/compose.yml",
+            "kind": "database_uri_password"
+          },
+          {
+            "path": "baseline/phase4/verify_gateway.py",
+            "kind": "database_uri_password"
+          }
+        ]
+      }
+    ]
+  },
+  "coding_before": {
+    "release": {
+      "ref": "8242616",
+      "paths": 14,
+      "expanded_gzip": 0,
+      "findings": []
+    },
+    "history": [
+      {
+        "ref": "8242616be9462451a8ff6185296ef66fa00bbe48",
+        "paths": 14,
+        "expanded_gzip": 0,
+        "findings": []
+      }
+    ]
+  },
+  "gateway_candidate": {
+    "release": {
+      "ref": "0b423c89f34b6d778650cc8d511df3ed11e951c9",
+      "paths": 472,
+      "expanded_gzip": 302,
+      "findings": []
+    }
+  },
+  "coding_candidate": {
+    "release": {
+      "ref": "6e7de8e72ff68a6df90b2cacfd33b8b0cb73c8ab",
+      "paths": 15,
+      "expanded_gzip": 0,
+      "findings": []
+    }
+  },
+  "artifact_paths": {
+    "gateway": {
+      "tracked_files": 1496,
+      "artifact_findings": []
+    },
+    "coding_agent": {
+      "tracked_files": 343,
+      "artifact_findings": []
+    }
+  }
+}

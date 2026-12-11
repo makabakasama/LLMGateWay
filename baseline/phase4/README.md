@@ -52,6 +52,7 @@ flowchart LR
 从 Gateway 仓库根目录运行。使用已有多阶段 Dockerfile，测试使用 Go 1.25.1。Gateway 脚本的 Python 需安装 requests，Coding-Agent 解释器需安装仓库依赖和 pytest。每次运行使用新的 Compose 项目和输出目录。当前脚本使用本地回环端口 13812、13813、13814、13817。
 
 ```powershell
+$env:AGENT_LAB_DB_PASSWORD = python -c 'import secrets; print(secrets.token_hex(24))'
 ./baseline/phase4/build_images.ps1
 
 $env:BASELINE_GATEWAY_URL = 'http://127.0.0.1:13812'
