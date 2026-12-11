@@ -3,6 +3,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import json
+import os
 import subprocess
 from threading import Barrier
 import time
@@ -277,9 +278,12 @@ def main():
             root_login(primary, 0)
             tokens = {row["name"]: row["id"] for row in api(primary, "GET", "token/")["items"]}
             owner = api(primary, "POST", f"token/{tokens['phase1']}/key")["key"]
-            crash_after_reservation(owner)
+            atomic_dispatch = os.environ.get("AGENT_ATOMIC_DISPATCH") == "1"
+            if not atomic_dispatch:
+                crash_after_reservation(owner)
             root_login(secondary, 1)
-            dispatch_wins(owner, primary)
+            if not atomic_dispatch:
+                dispatch_wins(owner, primary)
             roots = (primary, secondary)
             resume_settlement(owner, roots)
             reconcile_failed_receipt(owner, roots)

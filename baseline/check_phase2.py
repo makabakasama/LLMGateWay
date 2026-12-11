@@ -18,7 +18,7 @@ MOCK = "http://127.0.0.1:13813"
 MODEL = "gpt-4o-mini"
 PROJECT = os.environ.get("COMPOSE_PROJECT_NAME", "agent-gateway-phase2")
 COMPOSE = ["docker", "compose", "-p", PROJECT, "-f", "baseline/compose.yml", "-f", "baseline/phase2.compose.yml"]
-if extra_compose := os.environ.get("AGENT_EXTRA_COMPOSE"):
+for extra_compose in filter(None, os.environ.get("AGENT_EXTRA_COMPOSE", "").split(",")):
     COMPOSE.extend(["-f", extra_compose])
 OUT = Path(os.environ.get("BASELINE_OUTPUT_DIR", "baseline/.phase2"))
 REPORT = {"environment": {}, "cases": {}}
@@ -146,7 +146,7 @@ def install_database_faults():
         END $$;
         CREATE TRIGGER phase2_test_task_fault BEFORE UPDATE ON agent_tasks
           FOR EACH ROW EXECUTE FUNCTION phase2_test_task_fault();
-        CREATE TRIGGER phase2_test_dispatch_fault BEFORE UPDATE ON agent_attempts
+        CREATE TRIGGER phase2_test_dispatch_fault BEFORE INSERT OR UPDATE ON agent_attempts
           FOR EACH ROW EXECUTE FUNCTION phase2_test_dispatch_fault();
     """)
 
@@ -247,7 +247,8 @@ def main():
 
         install_database_faults()
         try:
-            for task, states in (("db-reserve", []), ("db-dispatch", ["RELEASED"])):
+            dispatch_states = [] if os.environ.get("AGENT_ATOMIC_DISPATCH") == "1" else ["RELEASED"]
+            for task, states in (("db-reserve", []), ("db-dispatch", dispatch_states)):
                 before = counters()
                 response = send(task, owner, "ping")
                 expect_status(response, 503, "agent_budget_unavailable")

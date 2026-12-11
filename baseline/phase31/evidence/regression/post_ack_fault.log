@@ -1,0 +1,3 @@
+ Container agent-gateway-phase31-post-ack-verified-gateway2-1 Killing
+ Container agent-gateway-phase31-post-ack-verified-gateway2-1 Killed
+Verified process exit after acknowledged commit, before client.Do, with zero Mock calls and retained UNKNOWN.

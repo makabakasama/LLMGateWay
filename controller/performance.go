@@ -1,6 +1,7 @@
 package controller
 
 import (
+	"database/sql"
 	"fmt"
 	"net/http"
 	"os"
@@ -28,8 +29,20 @@ type PerformanceStats struct {
 	// 磁盘空间信息
 	DiskSpaceInfo common.DiskSpaceInfo `json:"disk_space_info"`
 	// 配置信息
-	Config      PerformanceConfig `json:"config"`
-	AgentBudget map[string]any    `json:"agent_budget,omitempty"`
+	Config       PerformanceConfig `json:"config"`
+	AgentBudget  map[string]any    `json:"agent_budget,omitempty"`
+	DatabasePool *sql.DBStats      `json:"database_pool,omitempty"`
+}
+
+func databasePoolStats() *sql.DBStats {
+	if model.DB == nil {
+		return nil
+	}
+	if db, err := model.DB.DB(); err == nil {
+		snapshot := db.Stats()
+		return &snapshot
+	}
+	return nil
 }
 
 // MemoryStats 内存统计
@@ -134,6 +147,7 @@ func GetPerformanceStats(c *gin.Context) {
 		DiskSpaceInfo: diskSpaceInfo,
 		Config:        config,
 		AgentBudget:   model.AgentBudgetPerformanceStats(c.Request.Context()),
+		DatabasePool:  databasePoolStats(),
 	}
 
 	c.JSON(http.StatusOK, gin.H{

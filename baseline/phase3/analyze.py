@@ -90,7 +90,7 @@ def summarize_round(raw):
     memory = defaultdict(list)
     for snap in docker:
         for container in snap["containers"]:
-            role = container["Name"].split("-phase3-", 1)[-1].rsplit("-", 1)[0]
+            role = container["Name"].rsplit("-", 2)[-2]
             cpu[role].append(float(container["CPUPerc"].rstrip("%")))
             memory[role].append(mib(container["MemUsage"]))
     transactions = Counter()

@@ -39,35 +39,15 @@ func BeginAgentDispatch(c *gin.Context, modelName string, channelID int) *types.
 	id := fmt.Sprintf("%x", key)
 	ctx, cancel := context.WithTimeout(c.Request.Context(), 5*time.Second)
 	defer cancel()
-	created, err := model.ReserveAgentAttempt(ctx, budget.Owner, model.AgentAttempt{
+	if err := model.AuthorizeAgentDispatch(ctx, budget.Owner, model.AgentAttempt{
 		ID: id, TaskID: budget.Owner.ID, ReservedTokens: budget.ReserveTokens, ModelName: modelName, ChannelID: channelID,
-	})
-	if err != nil {
-		return agentBudgetError(c, err)
-	}
-	if !created {
-		return agentBudgetError(c, model.ErrAgentAttempt)
-	}
-	if err := ctx.Err(); err != nil {
-		releaseUndispatchedAgentAttempt(c, id)
-		return agentBudgetError(c, err)
-	}
-	if err := model.DispatchAgentAttempt(ctx, id); err != nil {
-		releaseUndispatchedAgentAttempt(c, id)
+	}); err != nil {
 		return agentBudgetError(c, err)
 	}
 	budget.attemptID = id
 	c.Header("X-Agent-Attempt-ID", id)
 	c.Header("X-Agent-Budget-Status", "unknown")
 	return nil
-}
-
-func releaseUndispatchedAgentAttempt(c *gin.Context, id string) {
-	ctx, cancel := context.WithTimeout(context.WithoutCancel(c.Request.Context()), 5*time.Second)
-	defer cancel()
-	if err := model.ReleaseAgentAttempt(ctx, id); err != nil {
-		logger.LogError(c, fmt.Sprintf("Agent attempt %s retained after dispatch update failure: %v", id, err))
-	}
 }
 
 func agentBudgetError(c *gin.Context, err error) *types.NewAPIError {

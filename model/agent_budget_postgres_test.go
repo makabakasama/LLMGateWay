@@ -81,4 +81,25 @@ func TestAgentBudgetPostgreSQL(t *testing.T) {
 	if _, err := ReserveAgentAttempt(ctx, wrong, attempt); !errors.Is(err, ErrAgentOwner) {
 		t.Fatalf("wrong owner reservation: %v", err)
 	}
+	if err := AuthorizeAgentDispatch(ctx, wrong, attempt); !errors.Is(err, ErrAgentOwner) {
+		t.Fatalf("wrong owner authorization: %v", err)
+	}
+	if err := AuthorizeAgentDispatch(ctx, task, attempt); err != nil {
+		t.Fatal(err)
+	}
+	var authorized AgentAttempt
+	if err := db.First(&authorized, "id = ?", attempt.ID).Error; err != nil || authorized.State != AgentDispatched || authorized.DispatchedAt == nil {
+		t.Fatalf("authorization: %+v, %v", authorized, err)
+	}
+	if err := AuthorizeAgentDispatch(ctx, task, attempt); !errors.Is(err, ErrAgentAttempt) {
+		t.Fatalf("duplicate authorization: %v", err)
+	}
+	denied := AgentAttempt{ID: uuid.NewString(), TaskID: task.ID, ReservedTokens: 300000}
+	if err := AuthorizeAgentDispatch(ctx, task, denied); !errors.Is(err, ErrAgentBudget) {
+		t.Fatalf("oversized authorization: %v", err)
+	}
+	if err := db.First(&AgentAttempt{}, "id = ?", denied.ID).Error; !errors.Is(err, gorm.ErrRecordNotFound) {
+		t.Fatalf("denied attempt persisted: %v", err)
+	}
+	assertTask(100000, 23000)
 }

@@ -1,0 +1,17 @@
+db-1  | The default database encoding has accordingly been set to "UTF8".
+db-1  | The default text search configuration will be set to "english".
+db-1  | selecting default max_connections ... 100
+db-1  | selecting default shared_buffers ... 128MB
+db-1  | selecting default time zone ... Etc/UTC
+db-1  | 2026-12-11 02:56:04.675 UTC [169] CONTEXT:  PL/pgSQL function phase2_test_task_fault() line 5 at RAISE
+db-1  | 2026-12-11 02:56:05.095 UTC [169] CONTEXT:  PL/pgSQL function phase2_test_dispatch_fault() line 4 at RAISE
+db-1  | 2026-12-11 02:56:05.621 UTC [169] CONTEXT:  PL/pgSQL function phase2_test_task_fault() line 5 at RAISE
+db-1  | 2026-12-11 02:56:05.753 UTC [168] CONTEXT:  PL/pgSQL function phase2_test_task_fault() line 5 at RAISE
+db-1  | 2026-12-11 02:56:19.314 UTC [353] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-11 02:56:19.314 UTC [353] CONTEXT:  PL/pgSQL function phase21_test_settle_fault() line 4 at RAISE
+db-1  | 2026-12-11 02:56:19.752 UTC [353] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-11 02:56:19.752 UTC [353] CONTEXT:  PL/pgSQL function phase21_test_settle_fault() line 4 at RAISE
+db-1  | 2026-12-11 02:56:19.765 UTC [542] ERROR:  phase21 injection: refusing settlement update
+db-1  | 2026-12-11 02:56:19.765 UTC [542] CONTEXT:  PL/pgSQL function phase21_test_settle_fault() line 4 at RAISE
+db-1  | 2026-12-11 02:56:23.210 UTC [353] ERROR:  phase21 injection: refusing first provider receipt
+db-1  | 2026-12-11 02:56:23.210 UTC [353] CONTEXT:  PL/pgSQL function phase21_test_attempt_fault() line 13 at RAISE

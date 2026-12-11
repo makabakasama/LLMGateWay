@@ -10,10 +10,14 @@ import (
 )
 
 type agentTransactionStats struct {
-	Count   uint64  `json:"count"`
-	Errors  uint64  `json:"errors"`
-	TotalMS float64 `json:"total_ms"`
-	MaxMS   float64 `json:"max_ms"`
+	Count         uint64  `json:"count"`
+	Errors        uint64  `json:"errors"`
+	TotalMS       float64 `json:"total_ms"`
+	MaxMS         float64 `json:"max_ms"`
+	BeginTotalMS  float64 `json:"begin_total_ms"`
+	WorkTotalMS   float64 `json:"work_total_ms"`
+	CommitCount   uint64  `json:"commit_count"`
+	CommitTotalMS float64 `json:"commit_total_ms"`
 }
 
 var agentBudgetMetrics = struct {
@@ -24,21 +28,55 @@ var agentBudgetMetrics = struct {
 	transactions                              map[string]agentTransactionStats
 }{transactions: make(map[string]agentTransactionStats)}
 
-func agentBudgetTransaction(ctx context.Context, operation string, fn func(*gorm.DB) error) error {
+func agentBudgetTransaction(ctx context.Context, operation string, fn func(*gorm.DB) error) (err error) {
 	start := time.Now()
-	err := DB.WithContext(ctx).Transaction(fn)
-	elapsed := float64(time.Since(start)) / float64(time.Millisecond)
-	agentBudgetMetrics.mu.Lock()
-	stats := agentBudgetMetrics.transactions[operation]
-	stats.Count++
-	if err != nil {
-		stats.Errors++
+	tx := DB.WithContext(ctx).Begin()
+	begin := time.Since(start)
+	var work, commit time.Duration
+	var commitAttempted, committed bool
+	defer func() {
+		elapsed := durationMS(time.Since(start))
+		agentBudgetMetrics.mu.Lock()
+		stats := agentBudgetMetrics.transactions[operation]
+		stats.Count++
+		if !committed {
+			stats.Errors++
+		}
+		stats.TotalMS += elapsed
+		stats.MaxMS = max(stats.MaxMS, elapsed)
+		stats.BeginTotalMS += durationMS(begin)
+		stats.WorkTotalMS += durationMS(work)
+		if commitAttempted {
+			stats.CommitCount++
+			stats.CommitTotalMS += durationMS(commit)
+		}
+		agentBudgetMetrics.transactions[operation] = stats
+		agentBudgetMetrics.mu.Unlock()
+	}()
+	if tx.Error != nil {
+		return tx.Error
 	}
-	stats.TotalMS += elapsed
-	stats.MaxMS = max(stats.MaxMS, elapsed)
-	agentBudgetMetrics.transactions[operation] = stats
-	agentBudgetMetrics.mu.Unlock()
+	defer func() {
+		if !committed {
+			_ = tx.Rollback().Error
+		}
+	}()
+	workStart := time.Now()
+	err = fn(tx)
+	work = time.Since(workStart)
+	if err != nil {
+		return err
+	}
+	commitStart := time.Now()
+	commitAttempted = true
+	err = tx.Commit().Error
+	commit = time.Since(commitStart)
+	committed = err == nil
 	return err
+}
+
+func durationMS(duration time.Duration) float64 {
+	return float64(duration) / float64(time.Millisecond)
 }
 
 func EnableAgentBudgetMonitoring() {

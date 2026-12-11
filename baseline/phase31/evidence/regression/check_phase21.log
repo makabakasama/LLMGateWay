@@ -1,0 +1,6 @@
+Phase 2.1 verified: settlement_recovers_without_restart
+Phase 2.1 verified: receipt_failure_and_controlled_reconciliation
+Phase 2.1 verified: concurrent_recovery
+Phase 2.1 verified: balanced_budget_admission
+Phase 2.1 verified: monitoring
+NOTICE:  trigger "phase21_test_settle_fault" for relation "agent_tasks" does not exist, skipping

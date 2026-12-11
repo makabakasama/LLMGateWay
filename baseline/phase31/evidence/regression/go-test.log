@@ -1,0 +1,6 @@
+#21 2.153 go version go1.25.1 linux/amd64
+#21 13.66 ok  	github.com/QuantumNous/new-api/middleware	0.030s
+#21 14.04 ok  	github.com/QuantumNous/new-api/service	0.413s
+#21 14.26 ok  	github.com/QuantumNous/new-api/controller	0.031s
+#21 14.26 ?   	github.com/QuantumNous/new-api/relay	[no test files]
+#21 14.26 ?   	github.com/QuantumNous/new-api/relay/channel/openai	[no test files]

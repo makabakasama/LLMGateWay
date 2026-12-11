@@ -1,0 +1,2 @@
+commit_proxy-1  | {"mode": "drop", "postgres_reply": "COMMIT", "withheld": true, "time": "2026-12-11T02:56:34.377275+00:00"}
+commit_proxy-1  | {"mode": "hold", "postgres_reply": "COMMIT", "withheld": true, "time": "2026-12-11T02:56:43.818285+00:00"}

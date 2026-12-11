@@ -1,0 +1,293 @@
+{
+  "scope": "isolated serial probe, outside formal windows",
+  "observations": [
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:43.645631+00:00",
+      "pid": 22216,
+      "after_commit_seen_at": "2026-12-11T04:18:43.806169+00:00",
+      "trigger_to_observation_ms": 160.53799999999998
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:43.808459+00:00",
+      "pid": 22216,
+      "after_commit_seen_at": "2026-12-11T04:18:43.926318+00:00",
+      "trigger_to_observation_ms": 117.85900000000001
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:44.133604+00:00",
+      "pid": 22216,
+      "after_commit_seen_at": "2026-12-11T04:18:44.181125+00:00",
+      "trigger_to_observation_ms": 47.521
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:44.182621+00:00",
+      "pid": 22216,
+      "after_commit_seen_at": "2026-12-11T04:18:44.246934+00:00",
+      "trigger_to_observation_ms": 64.31299999999999
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:44.489841+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:44.538751+00:00",
+      "trigger_to_observation_ms": 48.910000000000004
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:44.539889+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:44.657270+00:00",
+      "trigger_to_observation_ms": 117.381
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:44.949362+00:00",
+      "pid": 22216,
+      "after_commit_seen_at": "2026-12-11T04:18:44.998263+00:00",
+      "trigger_to_observation_ms": 48.901
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:45.000035+00:00",
+      "pid": 22216,
+      "after_commit_seen_at": "2026-12-11T04:18:45.125105+00:00",
+      "trigger_to_observation_ms": 125.07
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:45.307966+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:45.355868+00:00",
+      "trigger_to_observation_ms": 47.902
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:45.357158+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:45.424034+00:00",
+      "trigger_to_observation_ms": 66.876
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:45.658427+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:45.705875+00:00",
+      "trigger_to_observation_ms": 47.448
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:45.707777+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:45.773391+00:00",
+      "trigger_to_observation_ms": 65.614
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:45.958549+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:46.005454+00:00",
+      "trigger_to_observation_ms": 46.905
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:46.006942+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:46.157190+00:00",
+      "trigger_to_observation_ms": 150.248
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:46.41688+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:46.455441+00:00",
+      "trigger_to_observation_ms": 38.561
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:46.456964+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:46.523106+00:00",
+      "trigger_to_observation_ms": 66.14200000000001
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:46.771905+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:46.823004+00:00",
+      "trigger_to_observation_ms": 51.099
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:46.824853+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:46.940660+00:00",
+      "trigger_to_observation_ms": 115.80699999999999
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:47.174961+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:47.222413+00:00",
+      "trigger_to_observation_ms": 47.452
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:47.22373+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:47.290054+00:00",
+      "trigger_to_observation_ms": 66.324
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:47.532088+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:47.582250+00:00",
+      "trigger_to_observation_ms": 50.162
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:47.585823+00:00",
+      "pid": 22196,
+      "after_commit_seen_at": "2026-12-11T04:18:47.707086+00:00",
+      "trigger_to_observation_ms": 121.26299999999999
+    },
+    {
+      "version": "a",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:18:47.941935+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:47.997894+00:00",
+      "trigger_to_observation_ms": 55.959
+    },
+    {
+      "version": "a",
+      "phase": "legacy_dispatch",
+      "row_lock_held_at": "2026-12-11T04:18:47.999601+00:00",
+      "pid": 22215,
+      "after_commit_seen_at": "2026-12-11T04:18:48.063672+00:00",
+      "trigger_to_observation_ms": 64.071
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:04.038178+00:00",
+      "pid": 22352,
+      "after_commit_seen_at": "2026-12-11T04:19:04.164105+00:00",
+      "trigger_to_observation_ms": 125.927
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:04.424201+00:00",
+      "pid": 22353,
+      "after_commit_seen_at": "2026-12-11T04:19:04.487918+00:00",
+      "trigger_to_observation_ms": 63.717
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:04.75197+00:00",
+      "pid": 22351,
+      "after_commit_seen_at": "2026-12-11T04:19:04.796378+00:00",
+      "trigger_to_observation_ms": 44.408
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:05.035592+00:00",
+      "pid": 22352,
+      "after_commit_seen_at": "2026-12-11T04:19:05.079396+00:00",
+      "trigger_to_observation_ms": 43.804
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:05.279694+00:00",
+      "pid": 22351,
+      "after_commit_seen_at": "2026-12-11T04:19:05.330738+00:00",
+      "trigger_to_observation_ms": 51.044
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:05.531676+00:00",
+      "pid": 22352,
+      "after_commit_seen_at": "2026-12-11T04:19:05.580173+00:00",
+      "trigger_to_observation_ms": 48.497
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:05.782629+00:00",
+      "pid": 22351,
+      "after_commit_seen_at": "2026-12-11T04:19:05.830097+00:00",
+      "trigger_to_observation_ms": 47.468
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:06.043958+00:00",
+      "pid": 22352,
+      "after_commit_seen_at": "2026-12-11T04:19:06.213895+00:00",
+      "trigger_to_observation_ms": 169.937
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:06.466413+00:00",
+      "pid": 22351,
+      "after_commit_seen_at": "2026-12-11T04:19:06.514381+00:00",
+      "trigger_to_observation_ms": 47.967999999999996
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:06.74804+00:00",
+      "pid": 22351,
+      "after_commit_seen_at": "2026-12-11T04:19:06.796704+00:00",
+      "trigger_to_observation_ms": 48.664
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:07.004867+00:00",
+      "pid": 22353,
+      "after_commit_seen_at": "2026-12-11T04:19:07.046338+00:00",
+      "trigger_to_observation_ms": 41.471000000000004
+    },
+    {
+      "version": "b",
+      "phase": "reserve_or_authorize",
+      "row_lock_held_at": "2026-12-11T04:19:07.250141+00:00",
+      "pid": 22351,
+      "after_commit_seen_at": "2026-12-11T04:19:07.295799+00:00",
+      "trigger_to_observation_ms": 45.657999999999994
+    }
+  ]
+}

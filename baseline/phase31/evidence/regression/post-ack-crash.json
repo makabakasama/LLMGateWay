@@ -1,0 +1,95 @@
+{
+  "transport_error": "ConnectionError",
+  "process_exit_code": 137,
+  "marker": "phase31: dispatch authorization acknowledged before client.Do",
+  "image": "sha256:c6414fa822f71d565b7fc086f3fed38f591ad83999db2fdd769aec27dab59997",
+  "committed": {
+    "task": {
+      "id": "2.1-reserved-crash",
+      "user_id": 1,
+      "token_id": 2,
+      "budget_tokens": 100000,
+      "held_tokens": 100000,
+      "used_tokens": 0,
+      "over_budget": false
+    },
+    "attempts": [
+      {
+        "id": "c305b7983c2082345e421963d50180d874cb8530af2a5503df9fadb573066337",
+        "task_id": "2.1-reserved-crash",
+        "model_name": "gpt-4o-mini",
+        "channel_id": 1,
+        "state": "DISPATCHED",
+        "reserved_tokens": 100000,
+        "actual_tokens": null,
+        "overage_tokens": 0,
+        "usage_source": "",
+        "provider_usage": null,
+        "estimated_tokens": null,
+        "created_at": "2026-12-11T04:25:07.119623+00:00",
+        "dispatched_at": "2026-12-11T04:25:07.119623+00:00",
+        "updated_at": "2026-12-11T04:25:07.119623+00:00"
+      }
+    ]
+  },
+  "after_recovery": {
+    "task": {
+      "id": "2.1-reserved-crash",
+      "user_id": 1,
+      "token_id": 2,
+      "budget_tokens": 100000,
+      "held_tokens": 100000,
+      "used_tokens": 0,
+      "over_budget": false
+    },
+    "attempts": [
+      {
+        "id": "c305b7983c2082345e421963d50180d874cb8530af2a5503df9fadb573066337",
+        "task_id": "2.1-reserved-crash",
+        "model_name": "gpt-4o-mini",
+        "channel_id": 1,
+        "state": "UNKNOWN",
+        "reserved_tokens": 100000,
+        "actual_tokens": null,
+        "overage_tokens": 0,
+        "usage_source": "unknown",
+        "provider_usage": null,
+        "estimated_tokens": null,
+        "created_at": "2026-12-11T04:25:07.119623+00:00",
+        "dispatched_at": "2026-12-11T04:25:07.119623+00:00",
+        "updated_at": "2026-12-11T04:25:15.583183+00:00"
+      }
+    ]
+  },
+  "replay": {
+    "instance": 1,
+    "elapsed_ms": 8.9,
+    "status": 409,
+    "body": {
+      "error": {
+        "message": "agent attempt already exists or has changed state (request id: 20261211042510884423528268d9d6kY3aHTg8)",
+        "type": "new_api_error",
+        "param": "",
+        "code": "agent_attempt_conflict"
+      }
+    },
+    "attempt_id": null,
+    "budget_status": null
+  },
+  "independent_request": {
+    "instance": 1,
+    "elapsed_ms": 4.0,
+    "status": 429,
+    "body": {
+      "error": {
+        "message": "agent token budget unavailable (request id: 20261211042510960483378268d9d6mSH262iM)",
+        "type": "new_api_error",
+        "param": "",
+        "code": "agent_budget_exhausted"
+      }
+    },
+    "attempt_id": null,
+    "budget_status": null
+  },
+  "upstream_call_delta": 0
+}

@@ -71,7 +71,8 @@ def budget_metrics(services):
                                        "Authorization": "Bearer " + (LOCAL / ".monitor-key").read_text(encoding="utf-8")})
                 res = client.get(base(service) + "/api/performance/stats", timeout=8)
                 res.raise_for_status()
-                result[service] = res.json()["data"]["agent_budget"]
+                data = res.json()["data"]
+                result[service] = {**data["agent_budget"], "database_pool": data.get("database_pool")}
         except (KeyError, RuntimeError, OSError) as error:
             response = getattr(error, "response", None)
             result[service] = {"sampling_error": type(error).__name__,
@@ -86,7 +87,9 @@ def task_totals(db, task_ids):
                COALESCE(SUM(a.reserved_tokens) FILTER (WHERE a.state IN ('RESERVED','DISPATCHED','UNKNOWN')), 0)::bigint AS calculated_held,
                COALESCE(SUM(a.actual_tokens) FILTER (WHERE a.state = 'SETTLED'), 0)::bigint AS calculated_used,
                COUNT(a.id) FILTER (WHERE a.state = 'SETTLED') AS settled,
-               COUNT(a.id) FILTER (WHERE a.state = 'UNKNOWN') AS unknown
+               COUNT(a.id) FILTER (WHERE a.state = 'UNKNOWN') AS unknown,
+               COUNT(a.id) FILTER (WHERE a.state = 'RELEASED') AS released,
+               COUNT(a.id) FILTER (WHERE a.state IN ('DISPATCHED','UNKNOWN') AND a.actual_tokens IS NOT NULL) AS pending_settlement
         FROM agent_tasks t LEFT JOIN agent_attempts a ON a.task_id = t.id
         WHERE t.id = ANY(%s) GROUP BY t.id ORDER BY t.id
     """, (task_ids,)).fetchall()
@@ -106,12 +109,15 @@ def database_snapshot(db, recovery_ids):
 
 
 class Observer:
-    def __init__(self, services, recovery_ids):
+    def __init__(self, services, recovery_ids, *, pool_probe=False):
+        self.services = services
         self.container_ids = command(COMPOSE + ["ps", "-q", *services, "db", "cache", "mock"]).splitlines()
         self.recovery_ids = recovery_ids
         self.pg = []
         self.resources = []
         self.errors = []
+        self.pool = []
+        self.pool_probe = pool_probe
         self.stopping = threading.Event()
         self.started = 0
 
@@ -121,11 +127,22 @@ class Observer:
         self.stats_thread = threading.Thread(target=self.stats_loop, daemon=True)
         self.pg_thread.start()
         self.stats_thread.start()
+        if self.pool_probe:
+            self.pool_thread = threading.Thread(target=self.pool_loop, daemon=True)
+            self.pool_thread.start()
 
     def finish(self):
         self.stopping.set()
         self.pg_thread.join(8)
         self.stats_thread.join(8)
+        if self.pool_probe:
+            self.pool_thread.join(10)
+
+    def pool_loop(self):
+        while not self.stopping.wait(8):
+            snapshots = budget_metrics(self.services)
+            self.pool.append({"second": round(time.perf_counter() - self.started, 3),
+                              "gateways": {name: fields.get("database_pool") for name, fields in snapshots.items()}})
 
     def pg_loop(self):
         try:

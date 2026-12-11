@@ -1,0 +1,12 @@
+{
+  "frozen_source": "b34ecdd25f526269a5ffbf125c88a99076bbd407",
+  "go": "go1.25.1 linux/amd64",
+  "processor": "12th Gen Intel(R) Core(TM) i5-12400",
+  "optimized_go_files_sha256": {
+    "model/agent_budget_authorize.go": "64b6c4e75e205615ffa91bb2fbafb7233aab12bd6c4c2ace761b710bca623920",
+    "model/agent_budget_metrics.go": "a9f21d067e770770087a4caedb743040dff5c4c3cfc1c15f2129bea3a6c5bec1",
+    "model/agent_budget_postgres_test.go": "3058b94f862a2407fd9548a9d345f8b3fbbfc4376aab2467eee1c9001e408bfe",
+    "service/agent_budget.go": "2f1bc62cb0b1062af1d7cbde8ea002942f92580c3f98b94d7f0b24e04040141c",
+    "controller/performance.go": "0491e16313332d9e0b95b5a2c70f8c915a782104a523081ceff5f7641e798a9e"
+  }
+}

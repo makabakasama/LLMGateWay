@@ -58,7 +58,7 @@ def active_services(services):
     compose("up", "-d", "--wait", "--wait-timeout", "90", *services)
 
 
-async def load_window(services, mode, token, concurrency, seconds, *, body=BODY, once=False):
+async def load_window(services, mode, token, concurrency, seconds, *, body=BODY, once=False, identity=None):
     records = []
     limits = httpx.Limits(max_connections=max(1, concurrency), max_keepalive_connections=max(1, concurrency))
     async with httpx.AsyncClient(timeout=18, limits=limits, trust_env=False) as client:
@@ -69,8 +69,9 @@ async def load_window(services, mode, token, concurrency, seconds, *, body=BODY,
 
         async def worker(i):
             service = services[i % len(services)]
-            headers = {"Authorization": "Bearer " + token}
             task = task_for(mode, i) if mode != "contest" else "contest"
+            key, task = identity(i) if identity else (token, task)
+            headers = {"Authorization": "Bearer " + key}
             if task:
                 headers["X-Agent-Task-ID"] = task
             await ready.wait()
@@ -148,13 +149,14 @@ def verify_ledger(before, after, summary, budgeted):
     return result
 
 
-def run_round(output, db, token, name, services, mode, concurrency, seconds, repeat, warmup, *, recovery=None, seed=None):
+def run_round(output, db, token, name, services, mode, concurrency, seconds, repeat, warmup, *,
+              recovery=None, seed=None, identity=None, pool_probe=False, allow_pending=False):
     round_id = f"{name}-c{concurrency:03}-r{repeat}"
     if warmup and concurrency:
-        warm, _, _ = asyncio.run(load_window(services, mode, token, concurrency, warmup))
+        warm, _, _ = asyncio.run(load_window(services, mode, token, concurrency, warmup, identity=identity))
         if not any(row[5] == "ok" for row in warm):
             raise RuntimeError(f"{round_id}: no valid response during warmup")
-    ids = sorted({task_for(mode, i) for i in range(concurrency)} - {None})
+    ids = sorted({identity(i)[1] if identity else task_for(mode, i) for i in range(concurrency)} - {None})
     budgeted = mode in ("independent", "hot")
     tracked_ids = ids if budgeted else ["hot", "requester-0"]
     before = task_totals(db, tracked_ids)
@@ -164,11 +166,14 @@ def run_round(output, db, token, name, services, mode, concurrency, seconds, rep
     counters_before = database_counters(db)
     if seed:
         seed()
-    observer = Observer(services, recovery or [])
+    observer = Observer(services, recovery or [], pool_probe=pool_probe)
     start_stamp = datetime.now(TIME_ZONE).isoformat(timespec="milliseconds")
     observer.start()
     try:
-        records, wall, cpu = asyncio.run(load_window(services, mode, token, concurrency, seconds)) if concurrency else ([], sleep_wall(seconds), 0)
+        records, wall, cpu = (
+            asyncio.run(load_window(services, mode, token, concurrency, seconds, identity=identity))
+            if concurrency else ([], sleep_wall(seconds), 0)
+        )
     finally:
         observer.finish()
     pg_statements = statements(db)
@@ -192,14 +197,20 @@ def run_round(output, db, token, name, services, mode, concurrency, seconds, rep
     with gzip.open(output / f"{round_id}.json.gz", "wt", encoding="utf-8") as raw:
         json.dump({"result": result, "pg_samples": observer.pg, "docker_samples": observer.resources,
                    "statements": pg_statements, "ledger_before": before, "ledger_after": after,
-                   "metrics_before": metrics_before, "metrics_after": metrics_after}, raw, default=str, separators=(",", ":"))
+                   "metrics_before": metrics_before, "metrics_after": metrics_after,
+                   "pool_samples": observer.pool}, raw, default=str, separators=(",", ":"))
     json_dump(output / f"{round_id}.summary.json", result)
     print(f"{round_id} {summary['qps']:.2f} QPS p95={summary['p95_ms']} ms "
           f"errors={summary['errors']} ledger_consistent={ledger['consistent']} "
           f"clean_path_usage_match={ledger['normal_usage_matches']}", flush=True)
     if summary["outcomes"].get("agent_budget_exhausted") or summary["http_status"].get(429):
         raise RuntimeError(f"{round_id}: saw HTTP 429; excluded from performance interpretation")
-    if not ledger["consistent"] or (not summary["errors"] and not ledger["normal_usage_matches"]):
+    delayed = allow_pending and (
+        any(row["pending_settlement"] for row in before + after)
+        or any(summary["budget_response_status"].get(status) for status in
+               ("pending_settlement", "unknown", "receipt_unconfirmed"))
+    )
+    if not ledger["consistent"] or (not summary["errors"] and not delayed and not ledger["normal_usage_matches"]):
         raise RuntimeError(f"{round_id}: ledger or usage delta mismatch")
     return result
 

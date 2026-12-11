@@ -1,0 +1,29 @@
+{
+  "windows": 54,
+  "requests": 17729,
+  "observer_errors": 0,
+  "rounds_exact_success_accounting": 48,
+  "rounds_matching_mock_usage": 54,
+  "rounds_with_pending_receipts_at_snapshot": 0,
+  "outcomes": {
+    "ok": 17463,
+    "agent_budget_unavailable": 264,
+    "ReadTimeout": 2
+  },
+  "budget_response_statuses": {
+    "settled": 17367,
+    "pending_settlement": 96
+  },
+  "stopping_conditions_at_25": {
+    "a_hot_task": [
+      "At least two rounds reached 1% non-budget errors."
+    ],
+    "a_multi_account": [],
+    "a_single_account": [],
+    "b_hot_task": [
+      "At least two rounds reached 1% non-budget errors."
+    ],
+    "b_multi_account": [],
+    "b_single_account": []
+  }
+}

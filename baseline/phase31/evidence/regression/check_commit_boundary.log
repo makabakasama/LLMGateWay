@@ -1,0 +1,13 @@
+ Container agent-gateway-phase31-final-gateway2-1 Killing
+ Container agent-gateway-phase31-final-gateway2-1 Killed
+ Container agent-gateway-phase31-final-db-1 Running
+ Container agent-gateway-phase31-final-cache-1 Running
+ Container agent-gateway-phase31-final-commit_proxy-1 Running
+ Container agent-gateway-phase31-final-gateway-1 Running
+ Container agent-gateway-phase31-final-db-1 Waiting
+ Container agent-gateway-phase31-final-db-1 Healthy
+ Container agent-gateway-phase31-final-gateway-1 Waiting
+ Container agent-gateway-phase31-final-gateway-1 Healthy
+ Container agent-gateway-phase31-final-gateway2-1 Starting
+ Container agent-gateway-phase31-final-gateway2-1 Started
+Confirmed both PostgreSQL commits, zero upstream calls, replay rejection and retained UNKNOWN holds.

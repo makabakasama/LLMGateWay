@@ -1,0 +1,216 @@
+{
+  "committed_but_reply_lost": {
+    "committed_before_delivery": {
+      "task": {
+        "id": "2.1-reserved-crash",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "3a10ac90a50ee895e643c1bd7b2ee8a997090e327556918548f5bc523a29f363",
+          "task_id": "2.1-reserved-crash",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "DISPATCHED",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-11T02:56:34.34377+00:00",
+          "dispatched_at": "2026-12-11T02:56:34.34377+00:00",
+          "updated_at": "2026-12-11T02:56:34.34377+00:00"
+        }
+      ]
+    },
+    "response": {
+      "instance": 2,
+      "elapsed_ms": 43.6,
+      "status": 503,
+      "body": {
+        "error": {
+          "message": "Agent budget storage unavailable (request id: 202612110256343389442238268d9d6K7bP8ZyF)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_budget_unavailable"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "replay": {
+      "instance": 1,
+      "elapsed_ms": 9.2,
+      "status": 409,
+      "body": {
+        "error": {
+          "message": "agent attempt already exists or has changed state (request id: 202612110256349885289168268d9d6XJfWdD2S)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_attempt_conflict"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "independent_request": {
+      "instance": 1,
+      "elapsed_ms": 5.5,
+      "status": 429,
+      "body": {
+        "error": {
+          "message": "agent token budget unavailable (request id: 202612110256349967636418268d9d6PoiuQC9Q)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_budget_exhausted"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "after_recovery": {
+      "task": {
+        "id": "2.1-reserved-crash",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "3a10ac90a50ee895e643c1bd7b2ee8a997090e327556918548f5bc523a29f363",
+          "task_id": "2.1-reserved-crash",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "UNKNOWN",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "unknown",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-11T02:56:34.34377+00:00",
+          "dispatched_at": "2026-12-11T02:56:34.34377+00:00",
+          "updated_at": "2026-12-11T02:56:42.754192+00:00"
+        }
+      ]
+    },
+    "upstream_delta": 0,
+    "proxy_observation": {
+      "mode": "drop",
+      "postgres_reply": "COMMIT",
+      "withheld": true,
+      "time": "2026-12-11T02:56:34.377275+00:00"
+    }
+  },
+  "gateway_killed_after_commit_before_http": {
+    "committed_before_delivery": {
+      "task": {
+        "id": "2.1-dispatch-race",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "660d950a995771ba90f826d563ef81be8d22fcf49d1854a1dbf0dbc4eeda97cc",
+          "task_id": "2.1-dispatch-race",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "DISPATCHED",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-11T02:56:43.771553+00:00",
+          "dispatched_at": "2026-12-11T02:56:43.771553+00:00",
+          "updated_at": "2026-12-11T02:56:43.771553+00:00"
+        }
+      ]
+    },
+    "response": {
+      "instance": 2,
+      "status": null,
+      "connection_error": "ConnectionError"
+    },
+    "replay": {
+      "instance": 1,
+      "elapsed_ms": 6.4,
+      "status": 409,
+      "body": {
+        "error": {
+          "message": "agent attempt already exists or has changed state (request id: 202612110256458557294728268d9d6htYLrApY)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_attempt_conflict"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "independent_request": {
+      "instance": 1,
+      "elapsed_ms": 4.9,
+      "status": 429,
+      "body": {
+        "error": {
+          "message": "agent token budget unavailable (request id: 202612110256458612663638268d9d64KMX1N7a)",
+          "type": "new_api_error",
+          "param": "",
+          "code": "agent_budget_exhausted"
+        }
+      },
+      "attempt_id": null,
+      "budget_status": null
+    },
+    "after_recovery": {
+      "task": {
+        "id": "2.1-dispatch-race",
+        "user_id": 1,
+        "token_id": 2,
+        "budget_tokens": 100000,
+        "held_tokens": 100000,
+        "used_tokens": 0,
+        "over_budget": false
+      },
+      "attempts": [
+        {
+          "id": "660d950a995771ba90f826d563ef81be8d22fcf49d1854a1dbf0dbc4eeda97cc",
+          "task_id": "2.1-dispatch-race",
+          "model_name": "gpt-4o-mini",
+          "channel_id": 1,
+          "state": "UNKNOWN",
+          "reserved_tokens": 100000,
+          "actual_tokens": null,
+          "overage_tokens": 0,
+          "usage_source": "unknown",
+          "provider_usage": null,
+          "estimated_tokens": null,
+          "created_at": "2026-12-11T02:56:43.771553+00:00",
+          "dispatched_at": "2026-12-11T02:56:43.771553+00:00",
+          "updated_at": "2026-12-11T02:56:52.753439+00:00"
+        }
+      ]
+    },
+    "upstream_delta": 0,
+    "proxy_observation": {
+      "mode": "hold",
+      "postgres_reply": "COMMIT",
+      "withheld": true,
+      "time": "2026-12-11T02:56:43.818285+00:00"
+    }
+  }
+}

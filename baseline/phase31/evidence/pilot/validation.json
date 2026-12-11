@@ -1,0 +1,15 @@
+{
+  "windows": 12,
+  "requests": 566,
+  "observer_errors": 0,
+  "rounds_exact_success_accounting": 12,
+  "rounds_matching_mock_usage": 12,
+  "rounds_with_pending_receipts_at_snapshot": 0,
+  "outcomes": {
+    "ok": 566
+  },
+  "budget_response_statuses": {
+    "settled": 566
+  },
+  "stopping_conditions_at_25": {}
+}
