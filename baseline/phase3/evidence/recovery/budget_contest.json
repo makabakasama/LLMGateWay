@@ -1,0 +1,130 @@
+{
+  "seconds_including_drain": 0.51706879993435,
+  "records": [
+    [
+      8600,
+      163154,
+      429,
+      "gateway_b",
+      7,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      1904,
+      203592,
+      429,
+      "gateway_a",
+      2,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      5128,
+      234866,
+      429,
+      "gateway_a",
+      4,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      2993,
+      239537,
+      429,
+      "gateway_b",
+      3,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      7211,
+      236109,
+      429,
+      "gateway_b",
+      5,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      7915,
+      235770,
+      429,
+      "gateway_a",
+      6,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      9291,
+      236320,
+      429,
+      "gateway_a",
+      8,
+      "agent_budget_exhausted",
+      ""
+    ],
+    [
+      1075,
+      414574,
+      200,
+      "gateway_b",
+      1,
+      "ok",
+      "settled"
+    ],
+    [
+      88,
+      448336,
+      200,
+      "gateway_a",
+      0,
+      "ok",
+      "settled"
+    ],
+    [
+      9987,
+      507000,
+      200,
+      "gateway_b",
+      9,
+      "ok",
+      "settled"
+    ]
+  ],
+  "record_fields": [
+    "start_offset_us",
+    "latency_us",
+    "status",
+    "gateway",
+    "worker",
+    "outcome",
+    "budget_status"
+  ],
+  "ledger": [
+    {
+      "id": "contest",
+      "budget_tokens": 300000,
+      "held_tokens": 0,
+      "used_tokens": 300000,
+      "over_budget": false,
+      "attempts": 3,
+      "calculated_held": 0,
+      "calculated_used": 300000,
+      "settled": 3,
+      "unknown": 0
+    }
+  ],
+  "upstream_calls": 3,
+  "payload": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "phase3-budget-contest"
+      }
+    ],
+    "stream": false,
+    "max_completion_tokens": 99827,
+    "model": "gpt-4o-mini"
+  }
+}

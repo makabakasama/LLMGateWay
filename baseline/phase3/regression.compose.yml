@@ -1,0 +1,18 @@
+name: agent-gateway-phase3-regression
+services:
+  gateway:
+    image: llmgateway-phase3:377b2b4
+    pull_policy: never
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/api/status"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  db:
+    image: docker.io/library/postgres:15@sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "gateway", "-d", "gateway"]
+  cache:
+    image: docker.io/library/redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+  mock:
+    image: docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612

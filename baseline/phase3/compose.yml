@@ -1,0 +1,87 @@
+name: agent-gateway-phase3
+
+x-gateway: &gateway
+  environment: &gateway-env
+    REDIS_CONN_STRING: redis://cache:6379
+    SQL_MAX_OPEN_CONNS: "64"
+    SQL_MAX_IDLE_CONNS: "32"
+    SQL_MAX_LIFETIME: "300"
+    SYNC_FREQUENCY: "15"
+    RELAY_TIMEOUT: "15"
+    AGENT_RECOVERY_INTERVAL_SECONDS: "1"
+    AGENT_RECOVERY_BATCH_SIZE: "100"
+  depends_on:
+    db: {condition: service_healthy}
+    cache: {condition: service_started}
+    mock: {condition: service_started}
+  healthcheck:
+    test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/api/status"]
+    interval: 2s
+    timeout: 2s
+    retries: 30
+
+services:
+  original:
+    <<: *gateway
+    image: docker.io/calciumion/new-api:v0.13.2@sha256:0c6aa7afce4747f0fc4fab9c7934d7c2e4b69fda6844065acca6a5e1bf258506
+    environment:
+      <<: *gateway-env
+      SQL_DSN: postgres://gateway:local-benchmark@db:5432/gateway?application_name=benchmark-original
+      NODE_TYPE: slave
+    ports: ["127.0.0.1:13830:3000"]
+  gateway_a:
+    <<: *gateway
+    image: llmgateway-phase3:377b2b4
+    pull_policy: never
+    env_file: ["../.phase3/benchmark.env"]
+    environment:
+      <<: *gateway-env
+      SQL_DSN: postgres://gateway:local-benchmark@db:5432/gateway?application_name=benchmark-a
+    ports: ["127.0.0.1:13831:3000"]
+  gateway_b:
+    <<: *gateway
+    image: llmgateway-phase3:377b2b4
+    pull_policy: never
+    env_file: ["../.phase3/benchmark.env"]
+    environment:
+      <<: *gateway-env
+      SQL_DSN: postgres://gateway:local-benchmark@db:5432/gateway?application_name=benchmark-b
+      NODE_TYPE: slave
+    ports: ["127.0.0.1:13832:3000"]
+  db:
+    image: docker.io/library/postgres:15@sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd
+    command:
+      - postgres
+      - -c
+      - max_connections=200
+      - -c
+      - shared_preload_libraries=pg_stat_statements
+      - -c
+      - track_io_timing=on
+      - -c
+      - log_lock_waits=on
+      - -c
+      - deadlock_timeout=100ms
+    environment:
+      POSTGRES_DB: gateway
+      POSTGRES_USER: gateway
+      POSTGRES_PASSWORD: local-benchmark
+    ports: ["127.0.0.1:13834:5432"]
+    volumes: ["dbdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U gateway -d gateway"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  cache:
+    image: docker.io/library/redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+  mock:
+    image: docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+    environment:
+      MOCK_DELAY_MS: "50"
+    volumes: ["./mock.py:/mock.py:ro"]
+    command: ["python", "/mock.py"]
+    ports: ["127.0.0.1:13833:8080"]
+
+volumes:
+  dbdata:

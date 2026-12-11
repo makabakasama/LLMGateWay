@@ -1,0 +1,42 @@
+{
+  "sampled_at": "2026-12-11T09:34:02.067031+08:00",
+  "hot": [
+    {
+      "id": "hot",
+      "budget_tokens": 1000000000000,
+      "held_tokens": 2561,
+      "used_tokens": 47800,
+      "over_budget": false,
+      "attempts": 5059,
+      "calculated_held": 2561,
+      "calculated_used": 47800,
+      "settled": 4780,
+      "unknown": 13
+    }
+  ],
+  "hot_state_breakdown": [
+    {
+      "state": "RELEASED",
+      "usage_source": "",
+      "attempts": 266,
+      "reserved_tokens": 52402
+    },
+    {
+      "state": "SETTLED",
+      "usage_source": "provider",
+      "attempts": 4780,
+      "reserved_tokens": 941660
+    },
+    {
+      "state": "UNKNOWN",
+      "usage_source": "unknown",
+      "attempts": 13,
+      "reserved_tokens": 2561
+    }
+  ],
+  "initial_recovery_pilot": {
+    "tasks": 96,
+    "held": 0,
+    "used": 120000
+  }
+}

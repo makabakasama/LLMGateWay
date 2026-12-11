@@ -1,0 +1,1969 @@
+{
+  "stage": "main",
+  "created_at": "2026-12-11T09:45:37.206166+08:00",
+  "source_commit": "377b2b4d4",
+  "filesystem_host": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "host_logical_cpus": 12,
+  "python": "3.13.13",
+  "httpx": "0.28.1",
+  "docker": {
+    "cpus": 12,
+    "memory": 8328585216,
+    "server": "29.9.3"
+  },
+  "postgres": [
+    {
+      "name": "deadlock_timeout",
+      "setting": "100",
+      "unit": "ms"
+    },
+    {
+      "name": "log_lock_waits",
+      "setting": "on",
+      "unit": null
+    },
+    {
+      "name": "max_connections",
+      "setting": "200",
+      "unit": null
+    },
+    {
+      "name": "server_version",
+      "setting": "15.20 (Debian 15.20-1.pgdg13+1)",
+      "unit": null
+    },
+    {
+      "name": "shared_buffers",
+      "setting": "16384",
+      "unit": "8kB"
+    },
+    {
+      "name": "shared_preload_libraries",
+      "setting": "pg_stat_statements",
+      "unit": null
+    },
+    {
+      "name": "synchronous_commit",
+      "setting": "on",
+      "unit": null
+    },
+    {
+      "name": "track_io_timing",
+      "setting": "on",
+      "unit": null
+    }
+  ],
+  "seconds": 60,
+  "repeats": 3,
+  "levels": [
+    25
+  ],
+  "model": "gpt-4o-mini",
+  "payload": {
+    "model": "gpt-4o-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "phase3-benchmark"
+      }
+    ],
+    "max_completion_tokens": 32,
+    "stream": false
+  },
+  "config": {
+    "models": [
+      {
+        "model": "gpt-4o-mini",
+        "context_window": 200000,
+        "supports_tool_calls": true
+      }
+    ],
+    "tasks": {
+      "route-only": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32
+      },
+      "hot": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "contest": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 300000
+      },
+      "requester-0": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-1": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-2": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-3": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-4": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-5": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-6": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-7": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-8": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-9": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-10": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-11": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-12": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-13": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-14": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-15": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-16": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-17": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-18": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-19": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-20": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-21": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-22": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-23": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-24": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-25": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-26": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-27": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-28": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-29": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-30": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-31": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-32": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-33": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-34": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-35": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-36": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-37": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-38": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-39": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-40": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-41": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-42": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-43": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-44": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-45": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-46": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-47": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-48": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-49": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-50": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-51": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-52": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-53": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-54": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-55": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-56": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-57": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-58": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-59": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-60": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-61": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-62": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-63": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-64": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-65": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-66": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-67": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-68": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-69": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-70": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-71": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-72": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-73": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-74": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-75": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-76": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-77": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-78": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-79": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-80": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-81": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-82": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-83": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-84": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-85": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-86": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-87": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-88": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-89": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-90": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-91": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-92": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-93": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-94": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-95": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-96": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-97": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-98": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-99": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-100": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-101": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-102": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-103": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-104": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-105": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-106": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-107": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-108": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-109": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-110": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-111": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-112": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-113": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-114": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-115": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-116": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-117": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-118": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-119": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-120": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-121": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-122": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-123": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-124": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-125": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-126": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-127": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-128": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-129": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-130": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-131": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-132": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-133": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-134": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-135": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-136": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-137": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-138": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-139": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-140": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-141": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-142": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-143": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-144": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-145": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-146": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-147": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-148": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-149": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-150": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-151": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-152": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-153": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-154": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-155": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-156": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-157": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-158": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-159": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-160": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-161": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-162": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-163": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-164": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-165": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-166": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-167": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-168": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-169": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-170": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-171": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-172": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-173": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-174": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-175": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-176": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-177": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-178": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-179": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-180": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-181": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-182": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-183": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-184": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-185": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-186": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-187": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-188": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-189": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-190": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-191": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-192": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-193": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-194": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-195": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-196": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-197": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-198": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      },
+      "requester-199": {
+        "user_id": 1,
+        "token_id": 1,
+        "candidates": [
+          "gpt-4o-mini"
+        ],
+        "reserved_output_tokens": 32,
+        "budget_tokens": 1000000000000
+      }
+    }
+  },
+  "mock_delay_ms": 50,
+  "images": {
+    "llmgateway-phase3:377b2b4": "sha256:3edd49916f7ddfe5ae864919747cb69c8352ea281de117c9bb3ebba9a526c20b",
+    "calciumion/new-api:v0.13.2": "sha256:0c6aa7afce4747f0fc4fab9c7934d7c2e4b69fda6844065acca6a5e1bf258506"
+  },
+  "connection_limits": {
+    "open_per_gateway": 64,
+    "idle_per_gateway": 32,
+    "lifetime_seconds": 300
+  },
+  "scenarios": {
+    "original": [
+      [
+        "original"
+      ],
+      "ordinary"
+    ],
+    "source_ordinary": [
+      [
+        "gateway_a"
+      ],
+      "ordinary"
+    ],
+    "agent_routing": [
+      [
+        "gateway_a"
+      ],
+      "route"
+    ],
+    "full_single_independent": [
+      [
+        "gateway_a"
+      ],
+      "independent"
+    ],
+    "full_single_hot": [
+      [
+        "gateway_a"
+      ],
+      "hot"
+    ],
+    "full_dual_independent": [
+      [
+        "gateway_a",
+        "gateway_b"
+      ],
+      "independent"
+    ],
+    "full_dual_hot": [
+      [
+        "gateway_a",
+        "gateway_b"
+      ],
+      "hot"
+    ]
+  },
+  "clock": "Asia/Shanghai",
+  "observer": "PostgreSQL approx. 1 s, Docker stats approx. 4 s"
+}

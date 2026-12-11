@@ -1,0 +1,2 @@
+{"scenario": "full_dual_independent", "concurrency": 25, "stop_reason": null, "rounds": ["full_dual_independent-c025-r1", "full_dual_independent-c025-r2", "full_dual_independent-c025-r3"]}
+{"scenario": "full_dual_hot", "concurrency": 25, "stop_reason": "At least two repeats reached 1% non-budget errors.", "rounds": ["full_dual_hot-c025-r1", "full_dual_hot-c025-r2", "full_dual_hot-c025-r3"]}

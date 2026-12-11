@@ -1,0 +1,21 @@
+{"scenario": "original", "concurrency": 1, "stop_reason": null, "rounds": ["original-c001-r1", "original-c001-r2", "original-c001-r3"]}
+{"scenario": "source_ordinary", "concurrency": 1, "stop_reason": null, "rounds": ["source_ordinary-c001-r1", "source_ordinary-c001-r2", "source_ordinary-c001-r3"]}
+{"scenario": "agent_routing", "concurrency": 1, "stop_reason": null, "rounds": ["agent_routing-c001-r1", "agent_routing-c001-r2", "agent_routing-c001-r3"]}
+{"scenario": "full_single_independent", "concurrency": 1, "stop_reason": null, "rounds": ["full_single_independent-c001-r1", "full_single_independent-c001-r2", "full_single_independent-c001-r3"]}
+{"scenario": "full_single_hot", "concurrency": 1, "stop_reason": null, "rounds": ["full_single_hot-c001-r1", "full_single_hot-c001-r2", "full_single_hot-c001-r3"]}
+{"scenario": "full_dual_independent", "concurrency": 1, "stop_reason": null, "rounds": ["full_dual_independent-c001-r1", "full_dual_independent-c001-r2", "full_dual_independent-c001-r3"]}
+{"scenario": "full_dual_hot", "concurrency": 1, "stop_reason": null, "rounds": ["full_dual_hot-c001-r1", "full_dual_hot-c001-r2", "full_dual_hot-c001-r3"]}
+{"scenario": "original", "concurrency": 10, "stop_reason": null, "rounds": ["original-c010-r1", "original-c010-r2", "original-c010-r3"]}
+{"scenario": "source_ordinary", "concurrency": 10, "stop_reason": null, "rounds": ["source_ordinary-c010-r1", "source_ordinary-c010-r2", "source_ordinary-c010-r3"]}
+{"scenario": "agent_routing", "concurrency": 10, "stop_reason": null, "rounds": ["agent_routing-c010-r1", "agent_routing-c010-r2", "agent_routing-c010-r3"]}
+{"scenario": "full_single_independent", "concurrency": 10, "stop_reason": null, "rounds": ["full_single_independent-c010-r1", "full_single_independent-c010-r2", "full_single_independent-c010-r3"]}
+{"scenario": "full_single_hot", "concurrency": 10, "stop_reason": null, "rounds": ["full_single_hot-c010-r1", "full_single_hot-c010-r2", "full_single_hot-c010-r3"]}
+{"scenario": "full_dual_independent", "concurrency": 10, "stop_reason": null, "rounds": ["full_dual_independent-c010-r1", "full_dual_independent-c010-r2", "full_dual_independent-c010-r3"]}
+{"scenario": "full_dual_hot", "concurrency": 10, "stop_reason": null, "rounds": ["full_dual_hot-c010-r1", "full_dual_hot-c010-r2", "full_dual_hot-c010-r3"]}
+{"scenario": "original", "concurrency": 25, "stop_reason": "Throughput grew less than 10% while P95 at least doubled and reached 100 ms.", "rounds": ["original-c025-r1", "original-c025-r2", "original-c025-r3"]}
+{"scenario": "source_ordinary", "concurrency": 25, "stop_reason": "Throughput grew less than 10% while P95 at least doubled and reached 100 ms.", "rounds": ["source_ordinary-c025-r1", "source_ordinary-c025-r2", "source_ordinary-c025-r3"]}
+{"scenario": "agent_routing", "concurrency": 25, "stop_reason": "Throughput grew less than 10% while P95 at least doubled and reached 100 ms.", "rounds": ["agent_routing-c025-r1", "agent_routing-c025-r2", "agent_routing-c025-r3"]}
+{"scenario": "full_single_independent", "concurrency": 25, "stop_reason": "Throughput grew less than 10% while P95 at least doubled and reached 100 ms.", "rounds": ["full_single_independent-c025-r1", "full_single_independent-c025-r2", "full_single_independent-c025-r3"]}
+{"scenario": "full_single_hot", "concurrency": 25, "stop_reason": "At least two repeats reached 1% non-budget errors.", "rounds": ["full_single_hot-c025-r1", "full_single_hot-c025-r2", "full_single_hot-c025-r3"]}
+{"scenario": "full_dual_independent", "concurrency": 25, "stop_reason": "Throughput grew less than 10% while P95 at least doubled and reached 100 ms.", "rounds": ["full_dual_independent-c025-r1", "full_dual_independent-c025-r2", "full_dual_independent-c025-r3"]}
+{"scenario": "full_dual_hot", "concurrency": 25, "stop_reason": "At least two repeats reached 1% non-budget errors.", "rounds": ["full_dual_hot-c025-r1", "full_dual_hot-c025-r2", "full_dual_hot-c025-r3"]}

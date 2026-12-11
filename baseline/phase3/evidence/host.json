@@ -1,0 +1,14 @@
+{
+  "processor": "12th Gen Intel(R) Core(TM) i5-12400",
+  "logical_processors": 12,
+  "windows_product": "Windows 10 Pro",
+  "windows_release": "23H2",
+  "windows_build": "22631",
+  "packages": {
+    "requests": "2.33.1",
+    "httpx": "0.28.1",
+    "psycopg": "3.2.13",
+    "matplotlib": "3.11.1"
+  },
+  "compose": "5.7.0"
+}

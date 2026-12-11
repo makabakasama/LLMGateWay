@@ -1,0 +1,6 @@
+{"scenario": "original", "concurrency": 1, "stop_reason": null, "rounds": ["original-c001-r1"]}
+{"scenario": "original", "concurrency": 10, "stop_reason": null, "rounds": ["original-c010-r1"]}
+{"scenario": "agent_routing", "concurrency": 1, "stop_reason": null, "rounds": ["agent_routing-c001-r1"]}
+{"scenario": "agent_routing", "concurrency": 10, "stop_reason": null, "rounds": ["agent_routing-c010-r1"]}
+{"scenario": "full_dual_hot", "concurrency": 1, "stop_reason": null, "rounds": ["full_dual_hot-c001-r1"]}
+{"scenario": "full_dual_hot", "concurrency": 10, "stop_reason": null, "rounds": ["full_dual_hot-c010-r1"]}

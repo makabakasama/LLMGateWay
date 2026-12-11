@@ -1,0 +1,596 @@
+gateway_a-1  | [ERR] 2026/12/10 - 08:33:58 | 202612100833539865680358268d9d6Jpjgggzt | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:33:59 | 202612100833539881397178268d9d6rkriNv82 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:00 | 202612100833539869971368268d9d6wsNsoXYf | Agent attempt 657bfbe0c8a011412a6d7fd8f26780976c669d0fd1e3b316d17841316691f4fa settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:01 | 202612100833539867430908268d9d6OrVw34Zt | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:01 | 202612100833539865825828268d9d6WLVMzC25 | Agent attempt b6ef94a18350b26017c62913d653c7b15f540c173a24ec1bdda2704f5a83e43a settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:02 | 202612100833539870657668268d9d6uSbidthq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:02 | 202612100833547546334908268d9d6podcVMac | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:03 | 20261210083358965770118268d9d61gOcFBeJ | Agent attempt 3fcd49e73a3e4443f96752770e39e3d765cebb0728247919a3f8cd975ebd3491 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:03 | 20261210083358965770118268d9d61gOcFBeJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:03 | 202612100833539872209698268d9d67yO0zAgY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:04 | 202612100833591621826038268d9d6Et7Je7tX | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:06 | 202612100834001388886268268d9d65tl5mtCU | Agent attempt 457c0ced0eec99590164c608870d2e4745b57fae2aa3fd08b17acc6fa21518e1 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:06 | 202612100834012626357048268d9d6udazifTk | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:07 | 202612100834023642749258268d9d6MYsxQzxB | Agent attempt db1f29906fc316883a444242019766cfd6f849bc153558e2407fe6668e8fa96c retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:07 | 202612100834023642749258268d9d6MYsxQzxB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:08 | 202612100834007789997178268d9d62XUSSpQB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:10 | 202612100834028332223708268d9d6M6rBmJiz | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:10 | 202612100834055211143338268d9d6pK0NpgRJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:10 | 20261210083405708126358268d9d618nQA6eO | Agent attempt 114f2172777b2cf4399cc1f6ed5c2f09e89ab69577abe80193192f85c5c9a4b3 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:11 | 202612100834022300426308268d9d6O21wJ3qs | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:11 | 202612100834019379981758268d9d6aUtSBz7p | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:11 | 202612100834058628131278268d9d6YETRgPT1 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:27 | 202612100841223452361638268d9d6Vt3HeZZL | Agent attempt 9fdaf05c6e7f22d024f2b3e170d385c3abd906c24ca4b6c4b7daab4d11a35cb7 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:27 | 202612100841223452361638268d9d6Vt3HeZZL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:12 | 202612100834073839930118268d9d6FH0MTZU4 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:28 | 202612100841223458706608268d9d6U6qgo2IE | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:13 | 202612100834082870871608268d9d6EilOmHfs | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:28 | 202612100841223442743088268d9d6Nl3Mqfdo | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:15 | 202612100834103971491608268d9d6hzDeUxlv | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:15 | 202612100834105291040058268d9d6uqGEZXTu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:15 | 202612100834059792118538268d9d6i8in7vHi | Agent attempt fa22b87de84836595b038ec59b4e240d09d9a70b9f39730d68c04a521553907b settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:16 | 20261210083411732206368268d9d6sDxDtU8N | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:16 | 202612100834111402106338268d9d6uaKpvKf3 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:16 | 202612100834063147113318268d9d6JVOOgybG | Agent attempt 0b116cbf070368e87db7866fbc079b50257eea2d93a006182057d339e8b6dfac retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:16 | 202612100834063147113318268d9d6JVOOgybG | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:17 | 2026121008341273026478268d9d6v8ITjg5A | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:17 | 202612100834107461854978268d9d6g6EvGzPj | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:35 | 202612100841307454237498268d9d6t0tWTu2E | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:19 | 202612100834102617304588268d9d6eqdd087k | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:37 | 202612100841321276619068268d9d6A0iAHaaJ | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:38 | 202612100841307449609148268d9d6FKXWHtPU | Agent attempt d3f0844a6ba386ecb6475197fbfaa75f7b345c54c922051039b207e41e69e506 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:20 | 202612100834155365665188268d9d6M0CjRMfN | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:40 | 202612100841307458646338268d9d62oHeHaOD | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:42 | 202612100841362934272378268d9d6sFz4Zpz7 | Agent attempt ec6a4bfa42fddd8d7527a4f4ebcee777aff0928423d7d87669aa012783a87106 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:21 | 202612100834167532872088268d9d6qYtBhrx5 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:22 | 202612100834134452172138268d9d6f84I8yXs | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:44 | 202612100841396363579998268d9d6IkTy1rzf | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:44 | 202612100841355858721768268d9d6qybxZEh8 | Agent attempt fbf76586f03da57134186cbee1cf555a6b2879ab8cf6c3db534f5b458c711129 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:45 | 202612100841405178123948268d9d6RK1cLW6U | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:45 | 202612100841408932644528268d9d6m7rEppR7 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:46 | 202612100841414845312848268d9d6yG24cFDq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:23 | 202612100834158206284268268d9d6c3ehoL3Y | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:25 | 202612100834175787940678268d9d6xeix9Zrv | Agent attempt e630f7a360666d1388687f16f1db8315ba7b476db939355900d7ba6e284f1521 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:49 | 202612100841436855039378268d9d6D9lpS9Sw | Agent attempt 378620125d4d184b59ef42861bb1d10a01acfac4035d26a3cfa19abcaec705ec settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:25 | 202612100834191574003088268d9d6LLp6u4Kq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:26 | 202612100834211123029838268d9d6JjLhYMwQ | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:50 | 202612100841431693653688268d9d64SvBf9d6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:26 | 202612100834205547341238268d9d6I7c9SZdr | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:51 | 202612100841455268512668268d9d6UvkzzpDc | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:51 | 202612100841464924423438268d9d6fMG6YcLk | Agent attempt a47a8e137f248efa8a06c873bdf06ce29f0f774e276ed8e68a7046f5e7dd4bc3 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:51 | 202612100841464924423438268d9d6fMG6YcLk | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:53 | 202612100841444680806488268d9d6vzL0J5PE | Agent attempt e1eb20ed8fa48f8bb74701bb6895d61f6cd42cb58a21c18e16c6861c35c04b57 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:27 | 20261210083420371694108268d9d6LmeuhDRI | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:53 | 202612100841469105318178268d9d6jK9OgI21 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:28 | 202612100834232781633478268d9d6iiSpZsrG | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:28 | 202612100834235448008848268d9d6MCXkUmqo | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:56 | 202612100841498856893698268d9d6kU6BBkSr | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:56 | 202612100841513274364348268d9d6YmXUUohb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:28 | 202612100834218776976768268d9d6HRnnvP5S | Agent attempt 546d4f532a36a37487faa6f0546623f6fdf3a4c8c7798f0e0df0c3f8eb110300 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:57 | 20261210084152428535858268d9d6nqchO5wJ | Agent attempt bb3167f4934de969f66ddf1728d347c281fba7c712423391527684d45f7a8725 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:29 | 202612100834217679642708268d9d69aiq0IXx | Agent attempt 838155dc3db492c3ede4f0abf31f6493d1ea8a758bb0049c56765159788bdf27 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:58 | 202612100841537484849118268d9d6AkRSNgxL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:30 | 202612100834218281936828268d9d6T2MvlWst | Agent attempt 943ef6335c64913a89b617f32e7fe7c25bc5e3f46b09cee79557982db4bd538a settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:41:59 | 202612100841522178687388268d9d6jX6jANif | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:00 | 202612100841539505776278268d9d61NaH9f4g | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:01 | 202612100841542939803768268d9d6MWhmmoGv | Agent attempt 4a773f0b0a8ed8cd1a0f19cdadac3e9fef86d3e590350c2196fb611bede5d591 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:03 | 202612100841587554899348268d9d6HsGym1K1 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:31 | 202612100834267787010098268d9d6eia68ZJM | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:04 | 202612100841595444325448268d9d6juUczMMf | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:06 | 20261210084201254019668268d9d6cTRG2PP8 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:32 | 202612100834248960174708268d9d6BsIEOPph | Agent attempt 0f75d4cb9b5630449d9fb9bcce66cc9dce3536a143be4a82c860af9811793e89 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:07 | 202612100842002292455808268d9d6DOcAY7l0 | Agent attempt c1307a671b3fad6f6168219053ec8afcc29d25cea57101900939258f588a5a2b settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:33 | 202612100834284526456588268d9d6EOy54QGJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:34 | 202612100834294192297408268d9d6lmyEPTf2 | Agent attempt dd17f924478f467a325c04b68b88bd564d29d9be337e74135c0d8bfec7bcf38e retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:34 | 202612100834294192297408268d9d6lmyEPTf2 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:10 | 202612100842037735687328268d9d6xQcHhsP9 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:11 | 20261210084206335118878268d9d6O7sb4Bvh | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:35 | 202612100834285204731178268d9d6WbBp7vZf | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:12 | 202612100842069094037688268d9d6NnebdDuy | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:12 | 202612100842078585877448268d9d65dmHvo85 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:36 | 202612100834261443386428268d9d6owui7UYX | Agent attempt 8af17b909b1d86fe76226964a2cdcd831b1c8098c08f4ffeca066721bffd4363 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:36 | 202612100834261443386428268d9d6owui7UYX | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:36 | 202612100834312526430588268d9d6fw9eR7m4 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:13 | 202612100842077257874808268d9d6vhbQIcG1 | Agent attempt b94f566315224d89e9f78f042508b97da23df1670fb69b161ccd942fc008c8de settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:36 | 202612100834292023549468268d9d68Ts8n2OV | Agent attempt 55615b215211c8c868a906c076b36cfb60c736bf5df4ebc60ca4c63d7a081955 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:37 | 202612100834286187507918268d9d67E7CaX1K | Agent attempt ea462a0828137a6fda8d27f76800fed65e8d48600db21714e48f70cfd37058c4 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:15 | 202612100842108413800328268d9d6f5a1tClm | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:16 | 202612100842117418698758268d9d6XBX8hUxd | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:18 | 202612100842114922942778268d9d6mHKJULA9 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:21 | 202612100842123047496758268d9d6m6Z2z9YP | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:21 | 202612100842167527205238268d9d65kF1TeB0 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:23 | 202612100842186094132778268d9d6QVt5GowL | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:24 | 202612100842173243264418268d9d6mD4cyVte | Agent attempt dec98e3ec4975e08a84e84711f6b8aa1bb2d070771962a8dd8c6d6d78bff2dfc settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:39 | 202612100834342773616918268d9d6hxs9DGhO | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:39 | 202612100834299200761368268d9d62pRErfSm | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:25 | 20261210084217840671788268d9d6JpdLxZpe | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:28 | 202612100842229997767178268d9d6Nlia1Gq6 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:28 | 202612100842183595632298268d9d6HDOksint | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:41 | 202612100834357603327988268d9d6xNARFisd | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:30 | 202612100842254159088258268d9d6cIprGhyB | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:30 | 202612100842254819169228268d9d6b87igiRF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:41 | 202612100834321534360068268d9d6PLp8IRAC | Agent attempt 7fe3456522f10f386375f67434bca4dadd4581c471a56d78db8371bd928ea6cb settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:33 | 202612100842238494112878268d9d6YeY2AqIP | Agent attempt 21446889e55995aaa10bb03a4d1f596f9bd662ec565fd778772ae43950ba947d settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:33 | 20261210084228582713108268d9d6GMwhY1pY | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:33 | 20261210084228129903838268d9d61sRyOX1k | Agent attempt 0ad920b963db9ec0e6d452568fee08de4f705b64b266c2d9f3bd8e892949c00a settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:34 | 20261210084228685468448268d9d6YPNLgBNI | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:42 | 202612100834379702917648268d9d6BtX0pTdL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:43 | 202612100834334022365848268d9d63aEDgViS | Agent attempt 7e94fadcb5b57c393df6ea143563c5dd1cbd29afc1591bc75f3eaaf93c1f6579 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:43 | 202612100834334022365848268d9d63aEDgViS | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:43 | 202612100834361643478288268d9d6iEqzRAR3 | Agent attempt 6d95dc84d9ff087452f3b3ba1e9ab8b9e10e8eb5eed0a97280c52a4520ca8837 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:40 | 202612100842355926309048268d9d605E2CiJq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:44 | 202612100834376191580668268d9d6e7EVXo7L | Agent attempt 86804702b2cac56a0d0b936b55d2b7fc3ab2de94e1fdc342f9c65d863ea11428 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:44 | 202612100834393942813638268d9d69qDlJ2ni | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:44 | 202612100834389267132008268d9d6p4XCiymj | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:45 | 202612100834394431610288268d9d6O1jsu5CO | Agent attempt 9691af2152c1ecae437c6b87a140ca55aa80d2837dd432394e8d0036a33bd9f4 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:45 | 202612100834366270393698268d9d6A14zBBt6 | Agent attempt 27206372507ad217e37615c906b3491ef6233102b40f23d2a86d082289616a94 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:45 | 202612100834403102418218268d9d6cVBeZRbv | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:43 | 202612100842385244655738268d9d6b9GbzUmx | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:46 | 202612100834388267488798268d9d69SaBgJBb | Agent attempt 8ae155acf6eb1b7ca41f3aba365e03a728171f9f3b74f46012bef9e3a108f522 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:47 | 202612100834405347529158268d9d6KjzplDy2 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:48 | 202612100834396431929678268d9d6CrZMO3HT | Agent attempt 62f9d65f842838c2de479e2bf8aa63c06e52ee9da94e3d7ba9e59d852597f55a settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:48 | 202612100834434089921818268d9d6NA7ZnrPE | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:49 | 202612100842446656741748268d9d6SyLUCeop | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:49 | 202612100842446662030428268d9d6tCt72Kfw | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:49 | 202612100834437778592198268d9d6IZu5Bexd | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:49 | 202612100834449857338708268d9d63T5eOKkp | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:50 | 202612100834455762981008268d9d6T71BbsnY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:51 | 202612100834461283305098268d9d6zG55rj7u | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:51 | 20261210083444106092178268d9d62sAhJWDB | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:53 | 202612100842482807618748268d9d6ll98PVoD | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:51 | 202612100834426599793358268d9d6DIPTy4Z3 | Agent attempt 53493db75658115912a97367f1c706f7c485bdb3b7f4e3a82deab18891bbab62 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:54 | 202612100842486407484588268d9d673TraW9I | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:54 | 202612100842493140756288268d9d6RiXcjJG8 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:52 | 20261210083447527516618268d9d6FBlxYjZH | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:52 | 202612100834471564943848268d9d66GQ6r7Ag | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:55 | 202612100842508395899688268d9d60kZIO4Lm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:52 | 202612100834464446147568268d9d6WiG8Lpte | Agent attempt f45d5671480057a7cdfe7fba3aa2b372c4b19ff1de3842e31f7cad56e40d25d9 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:52 | 202612100834469429331718268d9d6HOhck0iL | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:56 | 202612100842512060343528268d9d6B6ObFYrQ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:53 | 202612100834466265217738268d9d6PKTk2kap | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:57 | 20261210084252736410908268d9d6Q5rVLh1p | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:59 | 202612100842535886777908268d9d68vJX8B8g | Agent attempt 55af8430db7e8575f04e0b2e472783b4ab27d53d3a23185de26ea1c82089ddd3 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:54 | 202612100834485768678208268d9d6ZM4SrSY5 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:54 | 202612100834447020856578268d9d65nk4RHVW | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:54 | 202612100834459441632738268d9d6wRJHCOQU | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:55 | 202612100834499972110138268d9d6dVGpnpYC | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:42:59 | 202612100842539824797118268d9d6Ll5B53dl | Agent attempt 8e580d989212002654eb972d8f1c23da934227879ab04627d6f3492a14a7ac16 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:56 | 202612100834505849525568268d9d6rpOW24Bw | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:34:56 | 202612100834501099862898268d9d6qkLbEfFO | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:00 | 202612100842556646234218268d9d62L7YDnDI | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:01 | 202612100842541821919818268d9d6ELXuKqd6 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:01 | 202612100842562207399048268d9d6rLHsCj7J | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:03 | 202612100842586219512088268d9d63kGTUKC8 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:06 | 2026121008430047716698268d9d6gM4KWaxZ | Agent attempt 1f372c8b83dde0e09eb964472204a4f1a69c362ff55595d6125964cf1dc4a208 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:07 | 202612100843027130387908268d9d6hDxrWs20 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:08 | 20261210084303967239378268d9d61SC9Udam | Agent attempt dc161b4ef7ef15b613eb28be1599da991d1b095df01db9041c27540ed7904b07 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:12 | 202612100843075212656748268d9d6VMzOvmag | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:13 | 202612100843047724910728268d9d6vjyJP6Xf | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:14 | 202612100843068054225628268d9d6GGRX0Cpp | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:14 | 202612100843043212160668268d9d62jb5Tyz9 | Agent attempt ae4d3755ff428f7893f9ff75ba1803656ddf60474b2fc6bb373d951a1775e012 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:14 | 202612100843043212160668268d9d62jb5Tyz9 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:14 | 202612100843089384553008268d9d6BXKME2id | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:15 | 202612100843109623283728268d9d6lfASlv5v | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:16 | 202612100843071968680288268d9d6LRflt9mO | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:18 | 202612100843135817878518268d9d6ciHbIAvr | Agent attempt 26174d0d41f29d892e5d3909c9b6bff98563d7f008f3417ce5986745f6275080 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:18 | 202612100843135817878518268d9d6ciHbIAvr | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:18 | 202612100843127179293658268d9d6DIAHsTBc | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:18 | 202612100843117798728858268d9d6BA0Phjmc | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:20 | 20261210084314723530308268d9d6Rv3Fuk3c | Agent attempt 48924fa18bf9c9b5714a281c7c06d79902949dc872900a790f30336e5fcd3325 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:20 | 202612100843159536677978268d9d6FCCmPqAF | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:21 | 20261210084312294956788268d9d6Xo2NZLNl | Agent attempt 147b0ae07ed5eb47916cd0626fb50aa5d0af7b32cbbe718847edbe4abc79d1fc settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:03 | 202612100834586117989098268d9d6T1b0g5JO | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:04 | 202612100834586093423758268d9d6clNKfXej | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:05 | 202612100834586089507178268d9d6IUZoKp7W | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:05 | 202612100834586123418108268d9d649OWAdWK | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:23 | 202612100843188369890838268d9d6NIgipmVa | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:27 | 202612100843214875827388268d9d6QfsmKOPE | Agent attempt 6f9350a55a3acf3c42a2be66391df5aab6a71109ee6c393aa769bf16b96100bb settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:27 | 202612100843181789588628268d9d6ayrp0EOy | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:28 | 202612100843238517709718268d9d6OHuT7fIr | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:30 | 202612100843234623502988268d9d6lkZiV3PB | Agent attempt a2b84e3cc5eed80ae4a48f24e8947ce515b67daba24d2887971e736d8f1a448a settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:31 | 20261210084325211173128268d9d6zV2mH5Zi | Agent attempt 8070c28525209cd9381c38a92b8bceac0fe9cfc4a455e020f380dd8fd6fa2e04 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:32 | 202612100843268540665888268d9d6vmp0s5R1 | Agent attempt 79ab78fd31468ad318f061e17c8f4b3dfee9d284fb007a2ed7e8680e024bb171 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:35 | 202612100843288686674088268d9d6p1nlTsZg | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:37 | 202612100843282377348258268d9d6sEEhJ2pg | Agent attempt 06c43132f265bd5a7c917b94c096a0d790f2dadb9bdf368bbcfe496e40d54e3f settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:39 | 20261210084333702109398268d9d6BL0F65oM | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:39 | 202612100843335280087118268d9d6n9Bb2gUW | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:41 | 202612100843322628801528268d9d69bvDPFwY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:12 | 202612100835073292507908268d9d6LY5ofalm | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:44 | 202612100843387529002488268d9d6VYed8qmK | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:44 | 202612100843392014207498268d9d61pF52YDa | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:46 | 202612100843401368586748268d9d6poSCZkma | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:13 | 202612100835073278474668268d9d6OBOshaDv | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:13 | 202612100835073288196908268d9d6wv47cWYb | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:47 | 20261210084342864850688268d9d6l4C31Eqb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:14 | 202612100835073289412008268d9d6o8VZUPSA | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:14 | 202612100835099750280678268d9d6dyjUDLkv | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:15 | 202612100835099259928618268d9d6tAR25etv | Agent attempt caed5e2812de3e7102839afd5772f133c52019d1f12ff9b8931378fc0efa247b settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:15 | 202612100835086003719318268d9d6QVVAYPDo | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:16 | 20261210083511500565208268d9d6OlRoFRi4 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:54 | 202612100843493252722448268d9d6xf97zzHY | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:54 | 202612100843493266322108268d9d6SPKAj6Ph | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:55 | 202612100843493263729728268d9d6sg0CNUxt | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:55 | 202612100843493239346718268d9d695JB3dNm | Agent attempt 2d56c5b3f6765bc1d2ed112525ee4efe70eddaaa2bada10cc7820f65eadceb6e settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:43:56 | 202612100843493255061488268d9d6ESyo6L2p | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:17 | 202612100835073284500808268d9d64MYsS1ZF | Agent attempt 39361c8648bee0a783f9662ff302a7de0d07578f88b3b42c450a83801ad4e3b8 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:17 | 202612100835073284500808268d9d64MYsS1ZF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:17 | 202612100835097254627118268d9d6uJT5h3Ol | Agent attempt e68afab24dbb92d686f5a7dfb5c17b568ced203654198681e8792d9581109147 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:19 | 202612100835134452698588268d9d6HpVNFgUz | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:04 | 202612100843573226789238268d9d6Q2V6zA9n | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:05 | 202612100843573205684808268d9d6wKEqNGwS | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:05 | 202612100844009021022708268d9d6Bw1L787q | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:06 | 202612100844011012225328268d9d6pD1OhoKJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:20 | 202612100835156329690168268d9d6B1x0XGUN | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:20 | 202612100835157090598638268d9d6bFlpl8gT | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:21 | 202612100835161503336998268d9d6J84zO67o | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:21 | 202612100835168248005818268d9d6Sy50nG0W | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:22 | 20261210083517333918428268d9d6KJRKQMJK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:22 | 202612100835132173078778268d9d6awwMQ8q5 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:09 | 202612100844045363793308268d9d6542Oml1l | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:10 | 202612100844032179573548268d9d6DSHVCj3c | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:23 | 202612100835173441615018268d9d6yGDWofjX | Agent attempt 145fe05441ea4a8caadbee4702b4a9674b013da62f8972baad3104a09d7ebc27 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:23 | 202612100835187001151758268d9d6HJYfdKCN | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:13 | 202612100844082439509278268d9d6LkgCypCj | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:25 | 202612100835174079681068268d9d692mKMVat | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:15 | 202612100844096343307658268d9d6w07HzxdH | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:26 | 20261210083516571426278268d9d6Qn0vBMsr | Agent attempt e277db5793d323aebc574baf7718d487e47d179d8ffef11b72bc837a7b446e01 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:26 | 20261210083516571426278268d9d6Qn0vBMsr | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:26 | 202612100835217169524028268d9d6vchIMzVR | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:27 | 202612100835223107841838268d9d6dwhhPeq6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:27 | 202612100835212162876418268d9d6z3qkLfMu | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:19 | 202612100844123515660858268d9d6zvLS63Ll | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:19 | 202612100844149189143918268d9d6qHP0Doxy | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:23 | 202612100844172758320088268d9d6chVsQKSY | Agent attempt baab51529e73c7ec7799e23752d17d1ad096c512ae4329590eee0f0059ee71e6 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:23 | 202612100844139669732838268d9d6kbLSfRg6 | Agent attempt 3bf222696a2de7fc8f427abdf325aeabe10aa49dc7391115dccde48798fa2b48 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:23 | 202612100844139669732838268d9d6kbLSfRg6 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:25 | 202612100844199340911478268d9d60dbSatCa | Agent attempt 905eb470c1edde5d93264904162a6c22a1a509cc38cd03abe9130df4f9820a32 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:26 | 202612100844211766515098268d9d6uqkayof6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:31 | 20261210083526741961848268d9d6yZI3hUDN | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:28 | 202612100844197796852598268d9d6OXX53B3r | Agent attempt 07e46d940ae40e7489650c0ba48cc1172661f362cfbd542bee6979ea1b1d30ff settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:32 | 202612100835232751181338268d9d6PICR7MYJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:32 | 202612100835271416844008268d9d6ii4Zn0m6 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:33 | 202612100844278759166898268d9d668BFxHHV | Agent attempt a6e204bde8298be9490bf47d0c1f01d407b9ce486de935afc4dee66e1a5c3fe1 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:33 | 202612100844286094668138268d9d6ffAySG8l | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:33 | 202612100844286578750258268d9d68dTDrZQP | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:32 | 202612100835273239283888268d9d6738NxdG7 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:36 | 202612100844319082184198268d9d6HRbcAogx | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:37 | 202612100844325418299648268d9d6QNi8swWP | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:33 | 202612100835265589039458268d9d6uPxnAA0n | Agent attempt 401262265cc3d32dea90ad610277d0147eb80d9852c8944a265705c522e4ea34 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:33 | 202612100835268905277668268d9d6n1bQDt13 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:34 | 202612100835278829154628268d9d6GZQEfD16 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:34 | 202612100835263088494658268d9d6Egx7rql9 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:34 | 202612100835284511319888268d9d6B40cMkKN | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:35 | 202612100835285655207108268d9d6uCDkCzSp | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:41 | 202612100844326420253938268d9d62MOBHs3u | Agent attempt 5b628c60889094e44bffcf2bdda82bd9dcaf362a2f7778e2347872d5b4d84a02 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:36 | 202612100835308989802988268d9d67kGIAHmI | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:36 | 202612100835315168469258268d9d6QY8MBZCI | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:36 | 202612100835304335360918268d9d6RzDoVDRD | Agent attempt 7299871339983274849e6c431c3e814357603d6af762cd74555c5829ccc59f60 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:36 | 202612100835318980899958268d9d64d6as2Kk | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:45 | 202612100844386823096198268d9d6ieABNABL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:38 | 202612100835313101886088268d9d6UmlUnY6o | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:46 | 20261210084439245503018268d9d6xwwOg4bG | Agent attempt 7b757bdb5a512adedd3e09e4de47c092a7858ae166e7aa87661f45f6da72efec settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:38 | 202612100835335413406758268d9d6qEXuX2Bp | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:38 | 202612100835301835118448268d9d6uDNrCJ3Z | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:49 | 202612100844443996238918268d9d6VZmMOrTG | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:38 | 202612100835336074875028268d9d6tvE8nCLb | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:50 | 202612100844416587727768268d9d6DZdoAjVB | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:51 | 202612100844463161213598268d9d674qXaZgy | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:40 | 202612100835342404396928268d9d6nHrVsDxK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:40 | 202612100835329506824928268d9d6kEehi8fN | Agent attempt f8f7044a58950188d844b00d80bb18e54de1681c13e5cb84b456ef8df668f519 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:51 | 202612100844446489721228268d9d66S4KYmB3 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:52 | 202612100844468485342148268d9d6tdFRWpq6 | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:54 | 202612100844478946237008268d9d6oQhX9y1e | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:54 | 202612100844473995083848268d9d6AWlRdSyx | Agent attempt 621031236260ac078e1b1467c095359d7fbb0139c579f51c748fd615d1a67001 settlement pending: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:55 | 202612100844504158494498268d9d6SGH4jbn3 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:42 | 20261210083536897180298268d9d6YU8DRXNI | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:43 | 202612100835359848093378268d9d6ZUBaclIn | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:57 | 202612100844508573427298268d9d6p56tGymn | Agent budget storage: timeout: context deadline exceeded
+gateway_b-1  | [ERR] 2026/12/10 - 08:44:59 | 202612100844536074885418268d9d6lMqc7msm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:45 | 202612100835402157881008268d9d67VPWr599 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:45 | 202612100835393738231888268d9d6yjm52zbz | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:45 | 202612100835403660082428268d9d6XxgAVP5h | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:46 | 202612100835365293967778268d9d60PmlEvAM | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:46 | 202612100835401504770628268d9d6mIZSGfUf | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:48 | 202612100835431571999468268d9d67ZXHyQ2U | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:48 | 202612100835429823765778268d9d6cMGk0gg2 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:48 | 202612100835405654190938268d9d6IHPIbbDe | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:49 | 202612100835438984567758268d9d6kLGz8f4V | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:50 | 202612100835451481078508268d9d6C8RiecuT | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:52 | 202612100835472647226758268d9d6RJQbsetu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:52 | 202612100835422815653448268d9d65kO9lodb | Agent attempt 6b51c24bbf19f4bac2063c74190b9c5472f28534c28f856dcf52308a68e45314 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:52 | 202612100835422815653448268d9d65kO9lodb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:52 | 202612100835455282850948268d9d6sgGuQ3jh | Agent attempt 535ead25cdc35515ce2c4d771dc7c167e2c0987aa32f8e8208854d6a9c4a9abd settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:54 | 202612100835491319003138268d9d69aylhnKU | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:54 | 202612100835489304703688268d9d6INFeMQFp | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:56 | 202612100835501585756728268d9d6zuJ22994 | Agent attempt 51a12ca899649412c5457fa890901b8c576ca01a4c9f60c506f7fdfbb288e8c3 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:56 | 202612100835509473905878268d9d61BdU3Wfz | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:56 | 202612100835508977386348268d9d6bylLt3LS | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:56 | 202612100835499731064668268d9d65sYvdZwO | Agent attempt 639fccb6c565204fc630061d896bb51aee16929a9afc6cfa464236b4f8e6576b settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:56 | 202612100835517240905318268d9d6fADKN5S6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:57 | 202612100835503229732638268d9d6Kwrzh8Tl | Agent attempt d917d5520cb35d37ae28501046975e9c1932afa339e17561939a8544543ec676 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:57 | 202612100835522731435898268d9d67yKdaOBE | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:57 | 202612100835527160452498268d9d6qGkzV0Fb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:58 | 202612100835533140562218268d9d61sESWJss | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:58 | 202612100835539058514528268d9d6diNFefYX | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:59 | 202612100835521388043228268d9d6cFyEMJ7B | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:35:59 | 202612100835546388239538268d9d6ER7tG7BV | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:00 | 202612100835543141830238268d9d64Xv2kmSj | Agent attempt 3b3578efe317e43e9e001adf1f4b9f83db9308c31a12b9c1c26eb3d573d62746 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:01 | 202612100835564775736618268d9d6X8be8ctZ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:02 | 202612100835573315818758268d9d6inEWPTqs | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:02 | 202612100835574382480428268d9d67ldk9gtR | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:02 | 202612100835563530661138268d9d6QqpfSADg | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:03 | 20261210083558230422908268d9d6Fb6M7NhF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:04 | 202612100835593727022348268d9d6rpQyfL2b | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:05 | 202612100836005973843218268d9d63F4gvDFN | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:06 | 20261210083556642837248268d9d63XeuScWR | Agent attempt dcf6caf4c2a54abc771de20f872e08383d663ea2a4647fffa21a2fe939f32c53 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:06 | 20261210083556642837248268d9d63XeuScWR | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:06 | 202612100835596495120778268d9d601iSt523 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:08 | 202612100836022881659438268d9d66s6YJ0ku | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:08 | 202612100836011054233308268d9d69KazZSCg | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:08 | 202612100836039134500368268d9d688AbW57V | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:09 | 202612100836043788349328268d9d6l39z9BZu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:10 | 202612100836014917675468268d9d6AYjrkHAZ | Agent attempt d5e88afa9705711f2aff4691913ea3a5d79181fe62b6dc0756abcd8bbaa6a98f settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:10 | 202612100836044548620088268d9d64cBHahLA | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:17 | 202612100836121541121188268d9d6OzXDd6kP | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:17 | 202612100836121548628128268d9d6gmLoiEpF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:17 | 202612100836121553306268268d9d6kasqoQR4 | Agent attempt 65aaae3be0e4b56f007193182eb5f43541914da030affd31a0a0e0aaee4ea5e3 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:17 | 202612100836121553306268268d9d6kasqoQR4 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:18 | 202612100836132123426838268d9d6KbyOD39z | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:18 | 202612100836121555530188268d9d6Egd46gPO | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:19 | 202612100836121547331848268d9d6ocTtDEgC | Agent attempt ec3156e2ac17bc8289eb0235a71c769b80161baeb2219ea9c98504d49d3496c2 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:19 | 202612100836121541842158268d9d6UtNUl7Na | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:19 | 20261210083614718304528268d9d6X1MykrBK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:19 | 202612100836121539560498268d9d6RB4UrDgF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:26 | 202612100836211865425238268d9d6tWbw1PGW | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:26 | 202612100836211868055268268d9d6ZgbMpxuF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:26 | 202612100836211871486848268d9d6ihVrH91p | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:26 | 202612100836211859961018268d9d6x2pQG2Jz | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:26 | 202612100836211857813758268d9d6YBEaI6CJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:26 | 202612100836211875302168268d9d6hyI9E4vG | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:29 | 202612100836235383548188268d9d6w80rhE42 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:29 | 202612100836249288988268268d9d6TnLww6Ab | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:30 | 20261210083625302182898268d9d63Xpt9sET | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:30 | 202612100836258552190798268d9d6EUQCLj6U | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:31 | 202612100836262089794428268d9d6nzrWIk5F | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:31 | 202612100836262093751658268d9d6ODU089uT | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:35 | 202612100836291218826758268d9d6yDLKkXRq | Agent attempt 969281866262837fb9fac4b5ac96cd34aa013df5e61f2f0c6978be6b6dbaf66e settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:35 | 202612100836267018871818268d9d6CSeCP8Rd | Agent attempt 50c96fa61a83a6da3346d081d1c08925495f8a12e15d06674fc7d30d90557625 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:36 | 202612100836264132786798268d9d6iGAHTi7l | Agent attempt 8161e3f5a80b93f32592abd8cd2aab454864994fad3798f50e89042f870f40b3 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:36 | 202612100836267701466948268d9d6dZSKE4PK | Agent attempt bf1fd15212b5ffabdb3a3d75fc7da49c97614ac3e3022ce6f695d9c33e699d2f settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:36 | 202612100836312283669658268d9d6eTgR8Z6C | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:36 | 202612100836282207599828268d9d6rXKvv55O | Agent attempt 93ce84e45cfd95bef0ff7fcea654e659be933286e3af9e96e3a8d5db878b414d settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:36 | 202612100836299389578728268d9d6hQIO2w9z | Agent attempt 81083f6a0821fbed95c7e0168c9a2b3376b814db2643996a678036240c460e5c settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:37 | 202612100836293620622208268d9d6K8sevuaC | Agent attempt da7e06e8f125eb404b23ea086e97f919fbde51fed4cbcd4a24550b21a1a395cb settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:37 | 202612100836326720400448268d9d6ajW6g84H | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:37 | 202612100836297550018388268d9d6ABM5593d | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:39 | 202612100836348279930308268d9d6MrnwdTki | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:39 | 202612100836336802087668268d9d6379bJol0 | Agent attempt f6d26346301f73be92d511421cdb45766ed2b988860bac8c294897f7684df2ca settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:40 | 202612100836316292615918268d9d6lVPpatvo | Agent attempt c563ddd1fec88e34a4ff5bf355ac203a8dfb32fc1ebd844435b5d670df3754a5 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:41 | 202612100836365863560178268d9d6opSiszuU | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:41 | 202612100836355871549618268d9d6euExWfi8 | Agent attempt e729b4426dd117005e9091362300cc69ab18d65e9978b6760bff5bb99bed990d settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:44 | 202612100836367697147858268d9d6ebdXtkLa | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:44 | 202612100836381461570978268d9d6IMYyIjWs | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:45 | 202612100836352032017928268d9d6ZSLGrdX6 | Agent attempt 7b0ee738095bfd3af15ab139383f0c49da4acffa548f23ef6273045095892558 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:45 | 202612100836352032017928268d9d6ZSLGrdX6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:45 | 2026121008363849786108268d9d6J2jp6TKb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:46 | 202612100836411871384988268d9d64Yk6k9KZ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:46 | 202612100836399193471368268d9d6l35iAUHJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:46 | 202612100836416016699728268d9d6QmdRrMFu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:47 | 202612100836421116586608268d9d6YTqGeK71 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:47 | 202612100836376878084208268d9d6Njj6IWbc | Agent attempt 4cd9597609d4224e0ce764ae765789c1cc2f8bb0d88209d37b6a35921ada8a86 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:47 | 202612100836376878084208268d9d6Njj6IWbc | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:49 | 202612100836392453647778268d9d6uavlEPDX | Agent attempt 85fa894df108166bb4e2392dd2722cb4d9cab770d15810c6cf703a4bb0a022a6 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:49 | 202612100836392453647778268d9d6uavlEPDX | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:49 | 202612100836443528347978268d9d6q5ZxrkN2 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:49 | 202612100836431951777358268d9d6UQiHzVyW | Agent attempt da775cf60d9546f3c5986262f2ad3454ee359a725885e5e7c00b14b0a68c07ee settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:49 | 202612100836425959363408268d9d6DZfsnMCs | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:51 | 202612100836464058955918268d9d6wg4rIlcI | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:52 | 202612100836461965894548268d9d6XYHMidN1 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:52 | 202612100836471027002658268d9d6FPHRq7GH | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:52 | 202612100836476978248668268d9d6Utvt1iRC | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:53 | 20261210083648453607778268d9d6sY6S6XRW | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:54 | 20261210083649776855238268d9d6AhhfoRs6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:54 | 202612100836491441003268268d9d6ot85YmBY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:54 | 202612100836496858865148268d9d6VicuVvyJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:56 | 202612100836515862533498268d9d6j7ZBiIz9 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:57 | 202612100836512437215808268d9d6hB9UVIlK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:58 | 202612100836523940905548268d9d6mMxoikiJ | Agent attempt 7b9dda2e18c69beb7ffaf7efbe20465a08a2dcd886c21c224fe3f0b8e2aae445 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:58 | 20261210083653611984288268d9d6b7um7A5O | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:58 | 202612100836527120716488268d9d6P05sltzl | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:58 | 202612100836521137710188268d9d6ecfDQ01v | Agent attempt d784a77ff77f2f678f69d936028f36c6ea170455714c5a72b4367337961b621c settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:59 | 202612100836495021839448268d9d6xycxsQ5U | Agent attempt 243a7281bc537970cf218c89db7ac33551f02bdafb29fb98a8aeac51d1bdbc10 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:59 | 202612100836495021839448268d9d6xycxsQ5U | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:59 | 202612100836497521776368268d9d65YZFFnsZ | Agent attempt 945eb2fa386ffc933db602acc285cc183f0850aed9c67c7e0b6d57f43723b062 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:36:59 | 202612100836497521776368268d9d65YZFFnsZ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:00 | 20261210083655285064728268d9d6avv3mj8Y | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:00 | 202612100836513110191798268d9d6NX2XaoHR | Agent attempt 07dbb39e88e9aaa10d430f147a7155e7e5d99ecf0def0e247cf2bdab80af150b settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:04 | 202612100836592187671658268d9d6HZ0zj4ad | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:04 | 20261210083658747959228268d9d6YQqV6vwC | Agent attempt cc7af2547270782bc5818ac2098b86169c549ce810b4c6be9075161f0a500aca settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:04 | 202612100836588691802008268d9d64NhLJ7tu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:05 | 20261210083700409696968268d9d6UF8j6NP8 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:05 | 202612100836596192287668268d9d6XvcGP0Ow | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:05 | 202612100837002686553668268d9d68hV1qIFB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:05 | 202612100836571449191618268d9d6vtIncX39 | Agent attempt 2cdc157d9f9a2d8f25da87603a7f07e1aac3ad25907a6d3e4540cfa7f1ec3c74 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:08 | 202612100837009181030138268d9d6AQjwTrtb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:09 | 202612100837035021956168268d9d6PgdUHPCU | Agent attempt dbf838a70a7339c265b44e942e71728dae0cc367a5c0c962e3f46d8d80408fea settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:10 | 202612100837052783332438268d9d63ldvr8It | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:10 | 20261210083705683778158268d9d6CLL838WH | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:10 | 202612100837055180104888268d9d6DD3Lw0j3 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:11 | 202612100837053189128698268d9d6NATv7QjJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:12 | 202612100837064763207058268d9d6QvlsbajM | Agent attempt 6ac8db05b728b6cefa725df707b50b8ea7146af209749d239befd45b5f533fc0 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:13 | 202612100837081375689588268d9d63N7fI591 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:13 | 202612100837082016719338268d9d65Nc9aB87 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:14 | 202612100837081011584678268d9d6cuWPJjyx | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:14 | 202612100837094517063108268d9d6UfbQv3HS | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:16 | 2026121008371157020518268d9d608Oyix52 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:17 | 202612100837104361609168268d9d6qFoB4Ft0 | Agent attempt 0a621b617939fa4f9d09749b39bcb234117582daef042e6d7ac42700ff3b5c00 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:17 | 202612100837105289365988268d9d6Vo6jc1Og | Agent attempt c0944085b9f7ec7a74d039015cf7588492b0596eeb3b9da09bc3f0f7c9469679 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:19 | 202612100837141257700588268d9d6TKnZq4NB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:19 | 202612100837132510559328268d9d6gZO0lcho | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:19 | 202612100837137848166428268d9d6yVLjXVd5 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:19 | 202612100837149011618158268d9d6Wp8pKeKV | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:20 | 202612100837131435985398268d9d6Yt6YWfgD | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:20 | 202612100837109758408088268d9d6AvtSj77T | Agent attempt 610d05c1c830c457f633a0c9855460d569b13e057454a549a8faa58eb0332b55 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:20 | 202612100837109758408088268d9d6AvtSj77T | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:21 | 202612100837165020959568268d9d6rL2PoFOq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:22 | 202612100837172761631528268d9d65Ur5Jxqj | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:22 | 202612100837131169839438268d9d6TQbJzGfF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:22 | 202612100837132132269198268d9d6VjiIonlx | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:23 | 202612100837187859717738268d9d6ImKoFiKX | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:24 | 202612100837191330657688268d9d6CA172Zvu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:24 | 202612100837175922271088268d9d6RVINezXm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:37:24 | 202612100837184685943288268d9d6Lg1qwUhK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:27 | 202612100841223513584628268d9d6HARfdr55 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:27 | 202612100841223501816858268d9d67wDLEgRt | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:27 | 202612100841223444870198268d9d6X0wOVOUP | Agent attempt eb92a89274ad3572d7cb62c9b02ee817ffcb1634c31dbb2bfc9ca13fdbf4fe65 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:28 | 202612100841223469495588268d9d6GOqFhvar | Agent attempt 710fc11ac4ea5a1ea9a166e9b0ff2ef3642659e53ed0e2c3596fd1ab65d0e481 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:28 | 202612100841223457000848268d9d63SInfJON | Agent attempt e2d52abe28336028c4882f8ab97a347cd6a29032f84ada6211297de3846df9f3 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:29 | 202612100841242105088618268d9d6SFR1t9hJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:35 | 202612100841307455302638268d9d6kjCEVLN7 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:35 | 202612100841307450820838268d9d6vpyhEUIY | Agent attempt ddacacf201a351eb0d24b6d1b07b9c25657f55376f70030e51e25e26f2346eb1 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:35 | 202612100841307450820838268d9d6vpyhEUIY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:38 | 202612100841328527831908268d9d69Y13RTmH | Agent attempt d55be1ee80244fa3f017afaccd075881c07f566b30f9efc5aeacde3e755401d9 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:39 | 202612100841345268074918268d9d6B8fnXiYA | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:40 | 202612100841357718567318268d9d6m37OyT6L | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:40 | 202612100841357928643138268d9d6XNZHooiN | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:42 | 20261210084135942333188268d9d6hzBQ6CA7 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:43 | 202612100841384850583098268d9d65ApakbEE | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:44 | 202612100841384364365438268d9d6MOg7qp3I | Agent attempt af43f1395369caf9dfa18eb338615ca7bdc0a56f36a205c8583235236f2a29d2 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:46 | 202612100841407939778648268d9d6Y0yt5n1F | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:46 | 202612100841414347706898268d9d66BQNY0Ux | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:46 | 202612100841408021519978268d9d65qZ24M7w | Agent attempt c8de519b8c9c58a4dc94393db4499592d9f054e04170f50ac54d3a265e25f9c7 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:47 | 202612100841421679616658268d9d6RxcdPR0L | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:51 | 202612100841466258881628268d9d69KyKKSKm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:52 | 202612100841452429507978268d9d6G4trqYPm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:52 | 202612100841474460487488268d9d6yUsFz5f2 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:57 | 20261210084150348312648268d9d6mCkeUphT | Agent attempt 414b76a7b387c49aafc2f8c3933e80c0e2d11e1fa59db44b0b66f3d41997cdfe settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:58 | 202612100841535253053828268d9d6nyZAV56N | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:59 | 20261210084154853776048268d9d6O8HIvIRa | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:41:59 | 202612100841542258907508268d9d67ztlIspf | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:00 | 202612100841552683617888268d9d6H0LArcio | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:00 | 202612100841552013888698268d9d6uuljvr76 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:02 | 202612100841524605661248268d9d6knt3q1uf | Agent attempt 49aa7e9cf406c9f6337c41f68cd428aedc687029bdc4ab7e5a1008c00e765919 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:03 | 202612100841578265216478268d9d6yDOvcd5M | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:04 | 20261210084159978649418268d9d6IA2yIws6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:07 | 202612100842026016349718268d9d6UB4wPPnd | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:08 | 202612100841585378398208268d9d63JUv6aMj | Agent attempt 44e190c361cfd73d0a5270266b21f36e4351927b0c7ff8594e34bfd357de42fa settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:09 | 20261210084201933037288268d9d6xGaHPX3c | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:10 | 202612100842054512011448268d9d6USK4BAxH | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:12 | 202612100842076177257618268d9d6x6QS8yBU | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:16 | 20261210084211181961948268d9d6QBuu11qi | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:20 | 202612100842148245263548268d9d6w7gMWekb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:21 | 202612100842138333949898268d9d6T30FIoE6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:24 | 202612100842161830591648268d9d60sp4qbU1 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:24 | 202612100842197257700678268d9d664gddvKD | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:25 | 20261210084218835610198268d9d6Tk12ifMN | Agent attempt 9361116bd105fb669b67a344cc81709d93202160397f2016ecf941eeb6288e2c settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:28 | 202612100842222827109018268d9d6vtVunQit | Agent attempt 7513e0cd4a9dc1af4575b15b32e47317cfd6cf0d06a7024729c605c715c9a90e settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:29 | 202612100842243045990638268d9d6wvZakAkR | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:29 | 202612100842241669434058268d9d6ck5tupeg | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:29 | 202612100842246743220518268d9d65m0MMfZy | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:31 | 202612100842216259212788268d9d6WmFVf5Z4 | Agent attempt 54ac82132c8633b88edcc86a41cf0b9f5e3256abee0dea8bccaa37498835d99f settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:31 | 202612100842249909480888268d9d62SEgLXy2 | Agent attempt 448ae3cbfb6f1f004d34f0f425f8f81fa767e58ba1e3d26b9f0bb6e2ccba6500 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:32 | 202612100842246084792188268d9d6bIF36egQ | Agent attempt 5c65dcdc01f942fc6718b3bec9322cd7f6a3e37ba16d154d1da4b223d148b0a1 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:32 | 202612100842234323699248268d9d6xB2uiokp | Agent attempt aad0ed479d6b73438355f0f05f5f1d06b920e5bb3351a81a6833826ec91d0e2b settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:34 | 202612100842293195142618268d9d63ewKK25b | Agent attempt de6e5f47bd506db0a0db6b74abb7092199f60b2e06fe9d19f46854d797c47bbe retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:34 | 202612100842293195142618268d9d63ewKK25b | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:49 | 202612100842446653322098268d9d6pH8Xvajf | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:49 | 202612100842446658068358268d9d6Mp5UOmtk | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:49 | 202612100842446667576158268d9d6ltUyvoeO | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:54 | 202612100842458152222878268d9d6ph09peBG | Agent attempt 1fa8a395168838673d7602718777505d8e88229f07bea7e907e1e62faf764d20 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:54 | 202612100842497383468488268d9d6ZzywxMjn | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:56 | 202612100842499966793138268d9d6meqzEEV4 | Agent attempt 1a5467d536586d570dfea823ff6a91cd33e7882d6b6396b93e623942809d3474 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:56 | 202612100842499428293698268d9d62jAM8IZL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:56 | 202612100842488485734358268d9d6w0ITNTMd | Agent attempt d87e7f4204ebde5c10ef089ea9ff34dd07e93727f2a8a5507e4b77b6a102406a settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:42:56 | 202612100842516646389068268d9d6k0Apx5rY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:00 | 202612100842546894719338268d9d6yERz9Jqu | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:01 | 202612100842529068586898268d9d6xx8S5E0t | Agent attempt 912d16f28340810e5a004c277dce6b234def47bfb1329a2f692fb1815303aa86 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:01 | 202612100842563342012978268d9d6P2ZBH8BK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:01 | 202612100842563474788918268d9d6VjXVhocV | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:03 | 202612100842583982632738268d9d6h90G8Onl | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:05 | 20261210084300342369808268d9d6uWVPZUGh | Agent attempt 552d829f22578dcee64f041fdc181e0caad8dd8b36a017314bb4e1abfd362429 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:06 | 202612100843013136301828268d9d64PAgZnt6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:06 | 202612100843013530421438268d9d6mn27Nol8 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:06 | 20261210084301143799298268d9d6CdhfmfKd | Agent attempt 9a7e56e7455bd107492690935a02cc9336dbbdfa1b6d606fc6f09f66f03ce674 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:08 | 202612100843017385525928268d9d6YeNSMFsN | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:09 | 202612100843025224541568268d9d6REia4PjB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:11 | 202612100843063276748128268d9d6ABgQhgRL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:11 | 202612100843058551246818268d9d6h6dA8TAB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:11 | 202612100843064641100638268d9d6A39yUQXm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:13 | 202612100843086888174638268d9d6QGqYN8sF | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:15 | 202612100843104885342468268d9d6NQSjUl9T | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:16 | 202612100843114443633968268d9d6uRw3uyNJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:16 | 202612100843078050580708268d9d6iTX6NX39 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:17 | 202612100843113447164978268d9d6O85XDQgk | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:19 | 20261210084310889765578268d9d6pk7uhm9H | Agent attempt 16f5e1ef9715450f752e190283c36b086c00a24f037a36a091641a98ad7c4c9c settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:19 | 202612100843099575620738268d9d6hkdGnSiS | Agent attempt 1c6a9a262cc3541fcd9ff085d632d0eaff80ccb247fbf9b0b37965ed5728a9f9 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:19 | 202612100843099575620738268d9d6hkdGnSiS | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:20 | 202612100843143634362248268d9d6S6KzoYno | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:21 | 202612100843135389302618268d9d60rbV5Sy9 | Agent attempt 186a17026ff44acbc5ec40a1a419208c817aa3903b428563e72839257a2f0cee settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:23 | 202612100843155021212138268d9d6QrdPm1jx | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:23 | 202612100843175725708568268d9d6ESXCBn1m | Agent attempt 649a5cbe1ae4a37f481f67ffd51cd4eeebb30c4a651dd8a3260397fa306336fe settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:25 | 202612100843199665777108268d9d6feMtgn3X | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:25 | 202612100843208055205528268d9d6RBAHaGUZ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:28 | 202612100843231461579838268d9d6mOUcPAUK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:28 | 202612100843235289017358268d9d6SlhwrLln | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:30 | 202612100843251680406698268d9d69GS98ybq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:30 | 202612100843258143214198268d9d6MDf7UVmv | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:31 | 202612100843232535522218268d9d6RQSh0nQh | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:33 | 202612100843247451216898268d9d6o0eLHX5s | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:37 | 202612100843308302428538268d9d6IZ6gLlNK | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:37 | 202612100843323285300068268d9d62qPJwTMq | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:38 | 202612100843287965457088268d9d6YvemV1na | Agent attempt 38680a0f2c10f7fab83acb75b5fc72aadab579f72a5852e74d613986301d35c8 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:38 | 202612100843287965457088268d9d6YvemV1na | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:39 | 202612100843329702706838268d9d6g4ughkEt | Agent attempt 477326fd6c34056a648a40afd634b0cb8f248660016f4bb201ff914463de1c7f settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:41 | 202612100843361785455628268d9d6zwyeO0Zd | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:41 | 202612100843369113299598268d9d6ecwZbhTn | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:43 | 202612100843382198875348268d9d6o9yDmXTG | Agent attempt b97cc1e88123dd9685dbca51f2efbc33ed677b51aa6ece25b5a50779bb1c34eb retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:43 | 202612100843382198875348268d9d6o9yDmXTG | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:44 | 202612100843386196362698268d9d61TUpzttt | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:45 | 202612100843371280525808268d9d6pLaTiIQm | Agent attempt b588902f2306075ae1705c4369b9d11c2d5c2153185788c53adc9046446973b2 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:54 | 202612100843493246920678268d9d6Db5AbGos | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:54 | 202612100843493257562478268d9d6SaijoANa | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:54 | 202612100843493265429218268d9d6ZZoXUigO | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:56 | 202612100843504617202268268d9d6AHIde6wx | Agent budget storage: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:43:56 | 202612100843514949951958268d9d6EbTWIbNm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:02 | 202612100843573231515388268d9d6YvYDK9Sr | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:03 | 202612100843573197386408268d9d6fIZRDZVd | Agent attempt 0d74951aa215fa65de682faa2ec84cbec6a1f843b0ad1b2f45802d7e6c96e28d settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:03 | 202612100843573220177928268d9d67GHF9CJf | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:04 | 202612100843591845728918268d9d6wkAv6ldm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:06 | 202612100844014443519328268d9d6KyvL4dnP | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:08 | 202612100844025429982298268d9d62g6v4GKm | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:08 | 202612100844035262907758268d9d6Enlxoojc | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:08 | 202612100844034765734408268d9d69vcnSyze | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:09 | 20261210084402527423818268d9d6Nh7zmADY | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:14 | 202612100844092601712348268d9d6ROl0AEe4 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:15 | 2026121008440994722298268d9d6e6M7vSzd | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:19 | 202612100844142701804318268d9d6PYyPc7Bl | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:21 | 202612100844158521831888268d9d6hJccaMEA | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:21 | 202612100844132773013118268d9d6o8g9tU01 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:22 | 202612100844147008185488268d9d6oCwoZoYg | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:23 | 202612100844134756179838268d9d6Jn5FHynh | Agent attempt 42cae9b49689b5838e0d5fe249e908292059072cc11f3ebb40f5261fe16e03fc retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:23 | 202612100844134756179838268d9d6Jn5FHynh | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:25 | 202612100844203506942768268d9d69w9syEul | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:26 | 202612100844211106553118268d9d6m6xB5jyB | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:26 | 202612100844179344264228268d9d6pPQfiUZL | Agent attempt 1e09ea28eeeb635050041fe823c881df31af3e370d09edb17b1a9a951ce73785 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:30 | 202612100844233176413788268d9d6mNBaDaLN | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:32 | 202612100844276176714248268d9d6oYCvJeqb | Agent attempt 802bc4480a03b0c1dddbdf1b3373c1a85bc600936f17bf38bea5cad582137948 retained after dispatch update failure: agent attempt already exists or has changed state
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:32 | 202612100844276176714248268d9d6oYCvJeqb | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:32 | 202612100844272249180238268d9d6df9cZCuQ | Agent attempt 5c46a498a7a178ce6f4f60ac08699f4204043b0349a49aaf09948766bd2a3a7e settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:34 | 202612100844298502265988268d9d6SpBzxPjx | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:36 | 202612100844313009267188268d9d6OZfwb2xG | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:41 | 202612100844364416144838268d9d61oVXvlae | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:43 | 202612100844381836001598268d9d6z8L48CQL | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:45 | 202612100844355910117558268d9d6Wrlv7Zqe | Agent attempt 1b11d2211e1ec088171224406268158a76567ef812cd57e6b8edc269580e2f1e retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:45 | 202612100844355910117558268d9d6Wrlv7Zqe | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:46 | 20261210084441581543248268d9d6xG2WAPMJ | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:47 | 202612100844415579225978268d9d6KFTexpho | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:50 | 202612100844452740363618268d9d6fuZfViId | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:50 | 202612100844456070609488268d9d6SiDrYQHa | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:51 | 20261210084446687924028268d9d6q2wSy7Jc | Agent attempt 42469832aa1666d46fe669c5804c3fa0bfbbbf6a576e5605a01fecff79e654d4 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:53 | 202612100844431087600448268d9d6IadE1ed6 | Agent attempt 8a61d0f93922c1ef1f05c692c08c1f360d0d128af84698b8eb5b537e579fac26 retained after dispatch update failure: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:53 | 202612100844431087600448268d9d6IadE1ed6 | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:53 | 20261210084448826085618268d9d6t2hdPx4C | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:54 | 202612100844491829692398268d9d6KHCZVI8r | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:55 | 202612100844499242898158268d9d6NSBpzMGg | Agent budget storage: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:56 | 202612100844493649778598268d9d6NEdqYZv0 | Agent attempt 503914141414557d76b30ea173249e4529af3921fc60bbc35c39d4f28f1cccb0 settlement pending: timeout: context deadline exceeded
+gateway_a-1  | [ERR] 2026/12/10 - 08:44:58 | 202612100844531204971518268d9d6Xszt0yjv | Agent attempt 4d1ce36d72b33db02da15bf0669b6ae92b66ffa7127bfb25e5c565e38557be9f settlement pending: timeout: context deadline exceeded
