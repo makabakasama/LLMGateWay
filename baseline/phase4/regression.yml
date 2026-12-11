@@ -1,0 +1,9 @@
+services:
+  gateway:
+    image: llmgateway-phase4:local
+  gateway2:
+    image: llmgateway-phase4:local
+  db:
+    ports: ["127.0.0.1:13817:5432"]
+  cache:
+    ports: ["127.0.0.1:13818:6379"]

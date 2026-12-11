@@ -247,6 +247,9 @@ func TokenAuthReadOnly() func(c *gin.Context) {
 			return
 		}
 
+		if !authorizeAgentToken(c, token.Key, true) {
+			return
+		}
 		userCache, err := model.GetUserCache(token.UserId)
 		if err != nil {
 			common.SysLog(fmt.Sprintf("TokenAuthReadOnly GetUserCache error for user %d: %v", token.UserId, err))
@@ -348,6 +351,9 @@ func TokenAuth() func(c *gin.Context) {
 			return
 		}
 
+		if !authorizeAgentToken(c, token.Key, false) {
+			return
+		}
 		allowIps := token.GetIpLimits()
 		if len(allowIps) > 0 {
 			clientIp := c.ClientIP()

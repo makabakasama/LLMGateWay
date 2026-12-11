@@ -1,0 +1,37 @@
+name: agent-gateway-phase4
+x-phase4-env: &phase4-env
+  RELAY_TIMEOUT: "15"
+  AGENT_ATTEMPT_STALE_SECONDS: "8"
+  AGENT_RECOVERY_INTERVAL_SECONDS: "1"
+  AGENT_ROUTING_CONFIG: >-
+    {"models":[{"model":"gpt-4o-mini","context_window":200000,"supports_tool_calls":true}],
+    "tasks":{
+    "repair":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":500000},
+    "parallel-a":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "parallel-b":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "shared-worker":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "empty-budget":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":1},
+    "replay":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "shared-race":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "timeout":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "missing-usage":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "missing-usage-worker":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "recovery":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32,"budget_tokens":100000},
+    "unbudgeted":{"user_id":1,"token_id":40,"candidates":["gpt-4o-mini"],"reserved_output_tokens":32}}}
+services:
+  gateway:
+    image: llmgateway-phase4:local
+    environment:
+      <<: *phase4-env
+      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent4-gateway1
+  gateway2:
+    image: llmgateway-phase4:local
+    environment:
+      <<: *phase4-env
+      SQL_DSN: postgres://gateway:local-baseline@db:5432/gateway?application_name=agent4-gateway2
+  db:
+    ports: ["127.0.0.1:13817:5432"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "gateway"]
+  mock:
+    volumes: !override ["./phase4/mock.py:/mock.py:ro"]

@@ -1,0 +1,25 @@
+PostgreSQL model idempotency passed
+parallel: 10 responses, upstream {'gpt-4o-mini': 3}, used 300000, held 0
+duplicate_and_surplus: 2 responses, upstream {'gpt-4o-mini': 1}, used 10, held 0
+missing-usage: 2 responses, upstream {'gpt-4o-mini': 1}, used 0, held 100000
+timeout: 2 responses, upstream {'gpt-4o-mini': 1}, used 0, held 100000
+forbidden: 1 responses, upstream {}, used 0, held 0
+overage: 2 responses, upstream {'gpt-4o-mini': 1}, used 350000, held 0
+retry: 1 responses, upstream {'gpt-4o-mini': 2}, used 0, held 200000
+retry-blocked: 1 responses, upstream {'gpt-4o-mini': 1}, used 0, held 100000
+db-reserve: 1 responses, upstream {}, used 0, held 0
+db-dispatch: 1 responses, upstream {}, used 0, held 0
+db-settle-pending: 1 responses, upstream {'gpt-4o-mini': 1}, used 0, held 100000
+ Container agent-gateway-phase4-regression-gateway2-1 Killing
+ Container agent-gateway-phase4-regression-gateway2-1 Killed
+ Container agent-gateway-phase4-regression-db-1 Running
+ Container agent-gateway-phase4-regression-cache-1 Running
+ Container agent-gateway-phase4-regression-gateway-1 Running
+ Container agent-gateway-phase4-regression-commit_proxy-1 Running
+ Container agent-gateway-phase4-regression-db-1 Waiting
+ Container agent-gateway-phase4-regression-db-1 Healthy
+ Container agent-gateway-phase4-regression-gateway-1 Waiting
+ Container agent-gateway-phase4-regression-gateway-1 Healthy
+ Container agent-gateway-phase4-regression-gateway2-1 Starting
+ Container agent-gateway-phase4-regression-gateway2-1 Started
+crash_recovery: 2 responses, upstream {'gpt-4o-mini': 1}, used 0, held 100000

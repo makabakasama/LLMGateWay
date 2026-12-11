@@ -12,7 +12,8 @@ func CORS() gin.HandlerFunc {
 	config.AllowCredentials = true
 	config.AllowMethods = []string{"GET", "POST", "PUT", "DELETE", "OPTIONS"}
 	config.AllowHeaders = []string{"*"}
-	config.ExposeHeaders = []string{"X-Agent-Attempt-ID", "X-Agent-Budget-Status"}
+	config.ExposeHeaders = []string{"X-Agent-Request-ID", "X-Agent-Attempt-ID", "X-Agent-Budget-Status",
+		"X-Agent-Usage-Source", "X-Agent-Provider-Tokens"}
 	return cors.New(config)
 }
 

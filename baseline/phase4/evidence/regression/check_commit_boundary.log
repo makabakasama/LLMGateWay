@@ -1,0 +1,13 @@
+ Container agent-gateway-phase4-regression-gateway2-1 Killing
+ Container agent-gateway-phase4-regression-gateway2-1 Killed
+ Container agent-gateway-phase4-regression-commit_proxy-1 Running
+ Container agent-gateway-phase4-regression-cache-1 Running
+ Container agent-gateway-phase4-regression-gateway-1 Running
+ Container agent-gateway-phase4-regression-db-1 Running
+ Container agent-gateway-phase4-regression-db-1 Waiting
+ Container agent-gateway-phase4-regression-db-1 Healthy
+ Container agent-gateway-phase4-regression-gateway-1 Waiting
+ Container agent-gateway-phase4-regression-gateway-1 Healthy
+ Container agent-gateway-phase4-regression-gateway2-1 Starting
+ Container agent-gateway-phase4-regression-gateway2-1 Started
+Confirmed both PostgreSQL commits, zero upstream calls, replay rejection and retained UNKNOWN holds.

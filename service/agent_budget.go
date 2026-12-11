@@ -8,6 +8,7 @@ import (
 	"fmt"
 	"math"
 	"net/http"
+	"strconv"
 	"time"
 
 	"github.com/QuantumNous/new-api/common"
@@ -47,6 +48,8 @@ func BeginAgentDispatch(c *gin.Context, modelName string, channelID int) *types.
 	budget.attemptID = id
 	c.Header("X-Agent-Attempt-ID", id)
 	c.Header("X-Agent-Budget-Status", "unknown")
+	c.Header("X-Agent-Usage-Source", "unknown")
+	c.Writer.Header().Del("X-Agent-Provider-Tokens")
 	return nil
 }
 
@@ -87,12 +90,21 @@ func RecordAgentCompletion(c *gin.Context, upstreamHeaders http.Header, original
 	// The response copier must only forward gateway-authored budget metadata.
 	upstreamHeaders.Del("X-Agent-Attempt-ID")
 	upstreamHeaders.Del("X-Agent-Budget-Status")
+	upstreamHeaders.Del("X-Agent-Request-ID")
+	upstreamHeaders.Del("X-Agent-Usage-Source")
+	upstreamHeaders.Del("X-Agent-Provider-Tokens")
 	var response struct {
 		Usage json.RawMessage `json:"usage"`
 	}
 	_ = common.Unmarshal(originalBody, &response)
 	actual := providerAgentTokens(response.Usage)
 	estimate := budget.PromptEstimate + int64(max(0, completionEstimate))
+	if actual != nil {
+		c.Header("X-Agent-Usage-Source", "provider")
+		c.Header("X-Agent-Provider-Tokens", strconv.FormatInt(*actual, 10))
+	} else {
+		c.Header("X-Agent-Usage-Source", "estimated")
+	}
 	id := budget.attemptID
 	ctx, cancel := context.WithTimeout(context.WithoutCancel(c.Request.Context()), 5*time.Second)
 	defer cancel()

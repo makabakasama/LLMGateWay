@@ -12,6 +12,7 @@ import (
 	"github.com/QuantumNous/new-api/common"
 	"github.com/QuantumNous/new-api/constant"
 	"github.com/QuantumNous/new-api/dto"
+	"github.com/QuantumNous/new-api/logger"
 	"github.com/QuantumNous/new-api/model"
 	"github.com/QuantumNous/new-api/service"
 	"github.com/QuantumNous/new-api/setting/ratio_setting"
@@ -81,13 +82,17 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 	}
 	return func(c *gin.Context) {
 		taskHeaders := c.Request.Header.Values("X-Agent-Task-ID")
-		if c.Request.Method != http.MethodPost || c.Request.URL.Path != "/v1/chat/completions" || len(taskHeaders) == 0 {
+		if c.Request.Method != http.MethodPost || c.Request.URL.Path != agentChatPath || len(taskHeaders) == 0 {
 			c.Next()
 			return
 		}
 		task, found := config.Tasks[c.GetHeader("X-Agent-Task-ID")]
 		if len(taskHeaders) != 1 || !found || task.UserID != c.GetInt("id") || task.TokenID != c.GetInt("token_id") {
 			abortWithOpenAiMessage(c, http.StatusForbidden, "Agent task is unavailable to this token", "agent_task_forbidden")
+			return
+		}
+		if c.GetBool(agentOnlyContextKey) && task.BudgetTokens <= 0 {
+			abortWithOpenAiMessage(c, http.StatusForbidden, "Agent-only token requires a registered budgeted task", "agent_task_forbidden")
 			return
 		}
 		if _, pinned := common.GetContextKey(c, constant.ContextKeyTokenSpecificChannelId); pinned {
@@ -143,13 +148,19 @@ func AgentRouting(configJSON string) (gin.HandlerFunc, error) {
 		if budgeted {
 			requestID := uuid.New()
 			if headers := c.Request.Header.Values("X-Agent-Request-ID"); len(headers) > 0 {
-				id, err := uuid.Parse(headers[0])
-				if len(headers) != 1 || err != nil || id == uuid.Nil {
+				id, ok := agentRequestUUID(headers)
+				if !ok {
 					abortWithOpenAiMessage(c, http.StatusBadRequest, "X-Agent-Request-ID must be a UUID", "invalid_agent_request")
 					return
 				}
 				requestID = id
 			}
+			c.Header("X-Agent-Request-ID", requestID.String())
+			defer func() {
+				logger.LogInfo(c, fmt.Sprintf("agent_request task=%q request_id=%s attempt_id=%s budget_status=%s status=%d",
+					task.ID, requestID, c.Writer.Header().Get("X-Agent-Attempt-ID"),
+					c.Writer.Header().Get("X-Agent-Budget-Status"), c.Writer.Status()))
+			}()
 			common.SetContextKey(c, constant.ContextKeyAgentBudget, &service.AgentBudgetRequest{
 				Owner:     model.AgentTask{ID: task.ID, UserID: task.UserID, TokenID: task.TokenID},
 				RequestID: requestID, ReserveTokens: int64(input) + int64(output), PromptEstimate: int64(input),
